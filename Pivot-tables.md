@@ -1,0 +1,1 @@
+The [[count filter]] performs the same function as a _pivot table_ in a spreadsheet like Excel: it allows you to aggregate your data to a higher-level, combining (and counting/summing/etc.) rows with similar values.
