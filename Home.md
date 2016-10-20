@@ -1,1 +1,10 @@
-Welcome to the hxl-proxy wiki!
+# The HXL Proxy
+
+## Functionality
+* [[Sources]]
+* [[Recipes]]
+* [[Tagger]]
+* [[Short links]]
+* [[Caching]]
+* [[Downloading]]
+* [[Visualising]]
