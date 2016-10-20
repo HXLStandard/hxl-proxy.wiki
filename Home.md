@@ -1,7 +1,7 @@
 # The HXL Proxy
 
 ## Functionality
-* [[Sources]]
+* [[Data source]]
 * [[Recipes]]
 * [[Tagger]]
 * [[Short links]]
