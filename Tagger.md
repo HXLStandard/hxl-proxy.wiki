@@ -4,6 +4,8 @@ The HXL Proxy's **Tagger** opens automatically when you choose a data source wit
 1. Select the last header row.
 2. Define hashtags (and optionally, attributes) for some or all of the columns, based on the header text.
 
+When you are done tagging, the HXL Proxy will take you to the [[Recipe]] page.
+
 ## Selecting the last header row
 
 You need to let the tagger know which is the last row of headers in the data, by selecting the button beside that row in the preview. The Tagger will use that row as the template for tagging the dataset, and will redirect you to the main Tagger form.
