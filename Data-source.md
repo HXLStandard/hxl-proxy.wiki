@@ -1,5 +1,6 @@
 # Data source
 
+<img src="http://www.clipular.com/c/4761936025878528.png?k=Ki7xmtbtxMoagt1CitKbOV4KiVc" alt="HXL Proxy data source page" width="300" align="right"/>
 The HXL Proxy can read from any publicly-accessible online data source. It understands data in two formats:
 
 1. Comma-separated values (expects "," as the separator, and UTF-8 as the character encoding).
