@@ -4,6 +4,7 @@
 * [[Source]]
 * [[Tagger]]
 * [[Recipe]]
+* [[View]]
 
 ## Features
 * [[Short links]]
