@@ -1,9 +1,11 @@
 # The HXL Proxy
 
-## Functionality
-* [[Data source]]
-* [[Recipes]]
+## Core functionality
+* [[Source]]
 * [[Tagger]]
+* [[Recipe]]
+
+## Features
 * [[Short links]]
 * [[Caching]]
 * [[Downloading]]
