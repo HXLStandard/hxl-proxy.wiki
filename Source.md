@@ -6,7 +6,7 @@ The HXL Proxy can read from any publicly-accessible online data source. It under
 
 The [HXL Proxy home page](https://proxy.hxlstandard.org) allows you to enter a URL directly (e.g. for CSV data from an API), or to choose from HDX, Google Drive, or Dropbox using an interactive browser.
 
-If you select a dataset that does not yet contain HXL hashtags, the HXL Proxy will redirect you to the [[Tagger]].
+If you select a dataset that does not yet contain HXL hashtags, the HXL Proxy will redirect you to the [[Tagger]]; otherwise, it will take you directly to the [[Recipe]] page.
 
 ## Special link handling
 
