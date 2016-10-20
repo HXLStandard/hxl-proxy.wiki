@@ -6,6 +6,8 @@ The HXL Proxy's **Tagger** opens automatically when you choose a data source wit
 
 When you are done tagging, the HXL Proxy will take you to the [[Recipe]] page.
 
+**Demo link:** https://dev.proxy.hxlstandard.org/data/tagger?url=https%3A//data.hdx.rwlabs.org/dataset/d1154122-e7c1-4623-9313-bdf358ebb32b/resource/a7268861-3c49-43d5-8e5e-dd07112e3f4a
+
 ## Selecting the last header row
 
 You need to let the tagger know which is the last row of headers in the data, by selecting the button beside that row in the preview. The Tagger will use that row as the template for tagging the dataset, and will redirect you to the main Tagger form.
