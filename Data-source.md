@@ -1,4 +1,4 @@
-# Data sources
+# Data source
 
 The HXL Proxy can read from any publicly-accessible online data source. It understands data in two formats:
 
