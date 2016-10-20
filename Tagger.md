@@ -1,5 +1,3 @@
-# HXL Tagger
-
 <img src="http://www.clipular.com/c/5930484773421056.png?k=iRkRjFA57ZZnwRbz6dv8rHfcyws" alt="HXL Proxy tagger" width="300" align="right"/>
 The HXL Proxy's **Tagger** opens automatically when you choose a data source without HXL tags on the initial [[Source]] page. There are two steps:
 
