@@ -8,7 +8,7 @@ The [HXL Proxy home page](https://proxy.hxlstandard.org) allows you to enter a U
 
 If you select a dataset that does not yet contain HXL hashtags, the HXL Proxy will redirect you to the [[Tagger]]; otherwise, it will take you directly to the [[Recipe]] page.
 
-**Demo link:** https://proxy.hxlstandard.org/data/source
+[Live demo](https://proxy.hxlstandard.org/data/source)
 
 ## Special link handling
 
