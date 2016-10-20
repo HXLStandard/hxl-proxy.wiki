@@ -5,6 +5,10 @@ The HXL Proxy can read from any publicly-accessible online data source. It under
 1. Comma-separated values (expects "," as the separator, and UTF-8 as the character encoding).
 2. Excel .xls or .xlsx format (allows specifying a tab by number).
 
+The [HXL Proxy home page](https://proxy.hxlstandard.org) allows you to enter a URL directly (e.g. for CSV data from an API), or to choose from HDX, Google Drive, or Dropbox using an interactive browser.
+
+If you select a dataset that does not yet contain HXL hashtags, the HXL Proxy will redirect you to the [[Tagger]].
+
 ## Special link handling
 
 ### Humanitarian Data Exchange (HDX)
