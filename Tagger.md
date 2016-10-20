@@ -1,7 +1,7 @@
 # HXL Tagger
 
 <img src="http://www.clipular.com/c/5930484773421056.png?k=iRkRjFA57ZZnwRbz6dv8rHfcyws" alt="HXL Proxy tagger" width="300" align="right"/>
-The HXL Proxy's **Tagger** opens automatically when you choose a data source without HXL tags on the initial [[Data source]] page. There are two steps:
+The HXL Proxy's **Tagger** opens automatically when you choose a data source without HXL tags on the initial [[Source]] page. There are two steps:
 
 1. Select the last header row.
 2. Define hashtags (and optionally, attributes) for some or all of the columns, based on the header text.
