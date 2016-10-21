@@ -10,7 +10,9 @@ When you're using the HXL Proxy, you'll generally follow these steps:
 4. [[View]] &mdash; browse the transformed data, and download in CSV or JSON format.
 
 ## Extra features
+
 * [[Short links]]
 * [[Caching]]
-* [[Downloading]]
-* [[Visualising]]
+* [[Download]]
+* [[Visualisation]]
+* [[Validation]]
