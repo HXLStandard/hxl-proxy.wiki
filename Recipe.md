@@ -19,18 +19,18 @@ When you are finished editing the recipe, the _Done filters_ button will take yo
 
 Each transformation step is a filter that reads the data from the previous step (or the original source), changes it in some way, then passes it on to the next step (or final output). You can rearrange the steps using the drag handles to the left of each one, or delete steps using the [x] box to the right.
 
-The following options are available for each step:
+The following filter types are available for each step (select a filter type for typical use cases):
 
-* [[Add column]]
-* [[Append datasets]]
-* [[Clean data]]
-* [[Count rows]]
-* [[Cut columns]]
-* [[Deduplicate rows]]
-* [[Explode data]]
-* [[Merge columns]]
-* [[Rename columns]]
-* [[Replace data]]
-* [[Replace data (mapping table)]]
-* [[Select rows]]
-* [[Sort rows]]
+* **[[Add column filter]]:** add a new column with a fixed value to the left or right side of the dataset.
+* **[[Append datasets filter]]:** combine multiple source datasets into a single output dataset (even if the columns don't exactly match).
+* **[[Clean data filter]]:** perform automated cleanup of dates, numbers, whitespace, and character case.
+* **[[Count rows filter]]:** 
+* **[[Cut columns filter]]:** 
+* **[[Deduplicate rows filter]]:** 
+* **[[Explode data filter]]:** 
+* **[[Merge columns filter]]:** 
+* **[[Rename columns filter]]:** 
+* **[[Replace data filter]]:** 
+* **[[Replace data (mapping table) filter]]:** 
+* **[[Select rows filter]]:** 
+* **[[Sort rows filter]]:** 
