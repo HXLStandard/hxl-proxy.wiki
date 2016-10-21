@@ -5,7 +5,7 @@ The HXL Proxy lets you perform many operations that would normally require a dat
 
 You create a recipe that contains a series of steps for transforming the data. The result is a download link that you can share with people or post to services like the [Humanitarian Data Exchange](https://data.humdata.org) (HDX), and the output will update automatically whenever the source dataset changes.
 
-The HXL Proxy is designed for higher performance, and has been tested with source datasets up to 500,000 rows.
+The HXL Proxy is designed for high performance, works anonymously, and has been tested with source datasets up to 500,000 rows.
 
 More details are available in the [[Use cases]].
 
