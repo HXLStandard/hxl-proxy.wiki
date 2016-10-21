@@ -1,0 +1,40 @@
+<img src="http://www.clipular.com/c/6284716412239872.png?k=d08h4gNRm_J-jdvnOxDWjbgp5S8" alt="Add column filter dialog." width="300" align="right"/>
+The **Add column filter** in a [[Recipe]] adds a column with a fixed value to the left or right side of a dataset.
+
+If you want to add multiple columns, create multiple steps using this filter.
+
+## Options
+
+**Tag for new column:** the HXL hashtag (and optional attributes) that will appear at the top of the new column, e.g. "Source".
+
+**Fixed value for new column:** (optional) the value that will appear in every cell of the new column, e.g. "United Nations Development Programme".
+
+**Display header for new column:** (optional) the text header that will appear above the new HXL hashtag, e.g. "Source".
+
+**Add new column to front:** if checked, the HXL Proxy will add the new column to the left side of the dataset; if unchecked, it will append it to the right side.
+
+## Typical use cases
+
+This filter is mainly useful for making implied information explicit to improve interoperability. 
+
+For example, if organisations collect a humanitarian dataset for Burundi, they won't likely have a _Country_ column with "Burundi" in every row underneath, but that information is important if you want to combine it with data from other countries. This filter lets you add that information after the fact. 
+
+Other examples of fixed values include a dataset from a single source (e.g. the UNDP), a dataset describing a single organisation (e.g. World Vision), or a dataset applying to a single sector/cluster (e.g. WASH).
+
+## Examples
+
+### Before
+
+| #org         | #sector   | #output+activities   |
+| ------------ | --------- | -------------------- |
+| Red Cross    | Shelter   | 15                   |
+| UNICEF       | Education | 23                   |
+| MSF          | Health    | 12                   |
+
+### After
+
+| #org         | #sector   | #output+activities   | #country  |
+| ------------ | --------- | -------------------- | --------- |
+| Red Cross    | Shelter   | 15                   | Foolandia |
+| UNICEF       | Education | 23                   | Foolandia |
+| MSF          | Health    | 12                   | Foolandia |
