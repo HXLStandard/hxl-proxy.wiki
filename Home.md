@@ -11,7 +11,7 @@ When you're using the HXL Proxy, you'll generally follow these steps:
 
 ## Extra features
 
-* [[Short links]]
+* [[Saving short links]]
 * [[Caching]]
 * [[Downloading]]
 * [[Visualising]]
