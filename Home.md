@@ -25,3 +25,9 @@ When you're using the HXL Proxy, you'll generally start at https://proxy.hxlstan
 * [[Downloading]]
 * [[Visualising]]
 * [[Validating]]
+
+## Other topics
+
+* [[HXL schemas]]
+* [[Tag patterns]]
+* [[Row queries]]
