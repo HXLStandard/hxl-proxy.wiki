@@ -25,16 +25,16 @@ Other examples of fixed values include a dataset from a single source (e.g. the 
 
 ### Before
 
-| #org         | #sector   | #output+activities   |
-| ------------ | --------- | -------------------- |
-| Red Cross    | Shelter   | 15                   |
-| UNICEF       | Education | 23                   |
-| MSF          | Health    | 12                   |
+| #org         | #sector   | #output+activities |
+| ------------ | --------- | ------------------ |
+| Red Cross    | Shelter   | 15                 |
+| UNICEF       | Education | 23                 |
+| MSF          | Health    | 12                 |
 
 ### After
 
-| #org         | #sector   | #output+activities   | #country  |
-| ------------ | --------- | -------------------- | --------- |
-| Red Cross    | Shelter   | 15                   | Foolandia |
-| UNICEF       | Education | 23                   | Foolandia |
-| MSF          | Health    | 12                   | Foolandia |
+| #org         | #sector   | #output+activities | #country  |
+| ------------ | --------- | ------------------ | --------- |
+| Red Cross    | Shelter   | 15                 | Foolandia |
+| UNICEF       | Education | 23                 | Foolandia |
+| MSF          | Health    | 12                 | Foolandia |
