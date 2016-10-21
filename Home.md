@@ -7,7 +7,7 @@ More details are available in the [[Use cases]].
 
 ## Core workflow
 
-When you're using the HXL Proxy, you'll generally follow these steps:
+When you're using the HXL Proxy, you'll generally start at https://proxy.hxlstandard.org and then follow these steps:
 
 1. **[[Source]]:** select the online data source by entering a URL directly, or choosing from HDX, Google Drive, or Dropbox.
 2. **[[Tagger]]:** (optional) if the source is not HXL-tagged, define the tags to add automatically.
