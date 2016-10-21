@@ -24,13 +24,13 @@ The following filter types are available for each step (select a filter type for
 * **[[Add column filter]]:** add a new column with a fixed value to the left or right side of the dataset.
 * **[[Append datasets filter]]:** combine multiple source datasets into a single output dataset (even if the columns don't exactly match).
 * **[[Clean data filter]]:** perform automated cleanup of dates, numbers, whitespace, and character case.
-* **[[Count rows filter]]:** 
-* **[[Cut columns filter]]:** 
-* **[[Deduplicate rows filter]]:** 
-* **[[Explode data filter]]:** 
-* **[[Merge columns filter]]:** 
-* **[[Rename columns filter]]:** 
-* **[[Replace data filter]]:** 
-* **[[Replace data (mapping table) filter]]:** 
-* **[[Select rows filter]]:** 
-* **[[Sort rows filter]]:** 
+* **[[Count rows filter]]:** aggregate data, like in a spreadsheet pivot table.
+* **[[Cut columns filter]]:** remove columns from a dataset.
+* **[[Deduplicate rows filter]]:** remove duplicate rows from a dataset.
+* **[[Explode data filter]]:** normalise data by converting "wide" data (e.g. time series) to "long" data.
+* **[[Merge columns filter]]:** combine data from multiple datasets (similar to SQL "join").
+* **[[Rename columns filter]]:** change the hashtags and headers on a dataset column.
+* **[[Replace data filter]]:** replace data selectively, using string or regular expression patterns.
+* **[[Replace data (mapping table) filter]]:** replace data selectively, driven by an external data table (useful for larger collections of replacements).
+* **[[Select rows filter]]:** Filter rows out of a dataset (e.g. every row with a date before 2015).
+* **[[Sort rows filter]]:** Sort a dataset based on one or more columns.
