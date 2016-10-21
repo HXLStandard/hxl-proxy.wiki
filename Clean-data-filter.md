@@ -14,3 +14,30 @@ Each of the options takes a list of [[tag patterns|Tag pattern]], separated by c
 **Standardise dates:** attempt to convert any dates found in the matching column(s) to standard ISO 8601 date format YYYY-MM-DD, so that (for example) "5/13/16" becomes "2016-05-13". If the HXL Proxy cannot convert the date, it leaves the original contents unchanged. **Note:** some dates, such as "5/6/2013", are ambiguous ("2013-05-06" or "2013-06-05"?). The HXL Proxy will take its best guess, but it is best to review the data afterwards.
 
 **Standardise numbers:** attempt to convert any numbers found in the matching column(s) to machine-readable format, so that (for example) "2, 000" becomes "2000".  If the HXL Proxy cannot convert the number, it leaves the original contents unchanged.
+
+## Typical use cases
+
+A dataset is inconsistent in the way it represents organisation names, sometimes adding whitespace and sometimes using mixed case, so that (for example) "World Vision" can appear as "&#x2423;&#x2423;world&#x2423;vision", "World&#x2423;&#x2423;Vision", "WORLD&#x2423;VISION&#x2423;&#x2423;", etc. Using the _Convert to uppercase_ and _Normalise whitespace_ filters, you can convert all _#org_ columns to have consistent values like "WORLD VISION".
+
+A dataset contains dates in several different formats, copy-pasted from different sources, so that May 31, 2015 can appear as "31/5/2015", "May 31, 2015", "5/31/15", etc.  Use the _Normalise dates_ filter to change all values in _#date_ columns to ISO 8601 format (e.g. "2015-05-31") for easier sorting, analysis, and visualisation.
+
+## Example
+
+This example shows the _Normalise dates_ option.
+
+### Input
+
+| #org         | #output+activities | #date+reported |
+| ------------ | ------------------ | -------------- |
+| Red Cross    | 15                 | 7/13/2016      |
+| UNICEF       | 23                 | July 1, 2016   |
+| MSF          | 12                 | 21-07-16       |
+
+
+### Output
+
+| #org         | #output+activities | #date+reported |
+| ------------ | ------------------ | -------------- |
+| Red Cross    | 15                 | 2016-07-13     |
+| UNICEF       | 23                 | 2016-07-01     |
+| MSF          | 12                 | 2016-07-21     |
