@@ -1,4 +1,8 @@
-Welcome to the **[HXL Proxy](https://proxy.hxlstandard.org)**, a tool for working with data tagged using the [Humanitarian Exchange Language](http://hxlstandard.org) (HXL) standard. The HXL Proxy lets you perform many database-like operations live on dataset distributed across the Web and various cloud services, without having to load them into a database first. More details are available in the [[Use cases]].
+Welcome to the **[HXL Proxy](https://proxy.hxlstandard.org)**, a tool for working with data tagged using the [Humanitarian Exchange Language](http://hxlstandard.org) (HXL) standard. The HXL Proxy lets you perform many database-like operations live on dataset distributed across the Web and various cloud services, without having to load them into a database first. 
+
+You create a recipe with a series of steps for transforming the data. The result is a link that you can share with people or post to services like the [Humanitarian Data Exchange](https://data.humdata.org) (HDX) that will repeat those transformations live and deliver a spreadsheet or JSON file for download, updating automatically as the source data changes.
+
+More details are available in the [[Use cases]].
 
 ## Core workflow
 
