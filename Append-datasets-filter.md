@@ -14,3 +14,31 @@ The best practice is to make the master an empty template, arranging the columns
 ## Typical use case
 
 Five organisations are collaborating on an assessment using similar templates (with compatible HXL tags). The assessments don't all have exactly the same columns or column order. Each organisation saves its own results to a common Dropbox folder. The information lead sets up an _Append datasets filter_ in the HXL Proxy, which always has an up-to-date copy of the merged datasets: whenever any of the organisations adds rows and saves, the changes are reflected in the combined data [[more-or-less immediately|Caching]].
+
+## Example
+
+### Before
+
+| #org         | #sector   | #output+activities |
+| ------------ | --------- | ------------------ |
+| Red Cross    | Shelter   | 15                 |
+| UNICEF       | Education | 23                 |
+| MSF          | Health    | 12                 |
+
+| #sector       | #output+activities | #org              |          
+| ------------- | ------------------ | ------------------|
+| Food Security | 3                  | Oxfam             |
+| Food Security | 1                  | ACF               |
+| Education     | 8                  | Save the Children |
+
+### After
+
+| #org              | #sector       | #output+activities |
+| ----------------- | ------------- | ------------------ |
+| Red Cross         | Shelter       | 15                 |
+| UNICEF            | Education     | 23                 |
+| MSF               | Health        | 12                 |
+| Oxfam             | Food Security | 3                  |
+| ACF               | Food Security | 1                  |
+| Save the Children | Education     | 8                  |
+
