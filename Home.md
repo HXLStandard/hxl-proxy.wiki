@@ -1,5 +1,3 @@
-# The HXL Proxy
-
 ## Core workflow
 
 When you're using the HXL Proxy, you'll generally follow these steps:
