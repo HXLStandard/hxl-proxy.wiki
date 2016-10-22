@@ -18,16 +18,17 @@ When you're using the HXL Proxy, you'll generally start at https://proxy.hxlstan
 3. **[[Recipe]]:** define a series of steps to transform the data dynamically.
 4. **[[View]]:** browse the transformed data, and get a link to download it in CSV or JSON format.
 
-## Extra features
+## Other pages
 
-* [[Saving short links]]
-* [[Caching]]
-* [[Downloading]]
-* [[Visualising]]
-* [[Validating]]
+* [[Save]]
+* [[Chart]]
+* [[Map]]
+* [[Validation]]
 
 ## Other topics
 
+* [[Caching]]
+* [[Downloading]]
 * [[HXL schemas]]
 * [[Tag patterns]]
 * [[Row queries]]
