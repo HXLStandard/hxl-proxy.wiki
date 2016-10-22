@@ -15,7 +15,7 @@ Each of the options takes a list of [[tag patterns|Tag pattern]], separated by c
 
 **Standardise numbers:** attempt to convert any numbers found in the matching column(s) to machine-readable format, so that (for example) "2, 000" becomes "2000".  If the HXL Proxy cannot convert the number, it leaves the original contents unchanged.
 
-**Clean data only in rows matching this query:** skip cleaning in any rows that don't match this [[row query|Row query]]. For example, the row query "org=unicef" would perform the cleaning only where the _#org_ column had the value "unicef" (case-insensitive).
+**Clean data only in rows matching this query:** skip cleaning in any rows that don't match this [[row query|Row queries]]. For example, the row query "org=unicef" would perform the cleaning only where the _#org_ column had the value "unicef" (case-insensitive).
 
 ## Typical use cases
 
