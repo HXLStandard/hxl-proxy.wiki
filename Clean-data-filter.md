@@ -1,4 +1,4 @@
-<img src="http://www.clipular.com/c/5661975095017472.png?k=W-unmI-wacUFeBGDXV_9r1eszHE" alt="Clean Data filter form." width="300" align="right"/>
+<img src="http://www.clipular.com/c/6276148824899584.png?k=j3Dc0AUFPiag4LyJkHdhGK2PhTk" alt="Clean Data filter form." width="300" align="right"/>
 The **Clean data filter** in a [[Recipe]] automatically fixes small formatting inconsistencies with dates, numbers, character case, and whitespace.
 
 ## Options
@@ -14,6 +14,8 @@ Each of the options takes a list of [[tag patterns|Tag pattern]], separated by c
 **Standardise dates:** attempt to convert any dates found in the matching column(s) to standard ISO 8601 date format YYYY-MM-DD, so that (for example) "5/13/16" becomes "2016-05-13". If the HXL Proxy cannot convert the date, it leaves the original contents unchanged. **Note:** some dates, such as "5/6/2013", are ambiguous ("2013-05-06" or "2013-06-05"?). The HXL Proxy will take its best guess, but it is best to review the data afterwards.
 
 **Standardise numbers:** attempt to convert any numbers found in the matching column(s) to machine-readable format, so that (for example) "2, 000" becomes "2000".  If the HXL Proxy cannot convert the number, it leaves the original contents unchanged.
+
+**Clean data only in rows matching this filter:** skip cleaning in any rows that don't match this [[row query]]. For example, the row query "org=unicef" would perform the cleaning only where the _#org_ column had the value "unicef" (case-insensitive).
 
 ## Typical use cases
 
