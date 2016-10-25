@@ -17,7 +17,7 @@ Advanced users can pass a full recipe to the HXL Proxy as a URL-encoded JSON spe
 
 Every filter specification includes a property _filter_ set to a short name for the filter (e.g. "count"). The other properties, if any, depend on the filter type.
 
-### [[Add column filter]]
+### [[Add column filter]] JSON representation
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -25,7 +25,7 @@ filter | yes | The filter type | "add_columns"
 specs | yes | A specification or list of specifications in the format _header:tagspec_ | "Country#country+code"
 before | no | If true, place the new column at the left rather than right of existing columns | True
 
-### [[Append datasets filter]]
+### [[Append datasets filter]] JSON representation
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -35,7 +35,7 @@ add_columns | no |If true, include columns that are in the _append_source_ but n
 queries | no |A [[row query|Row queries]] or list of row queries to filter rows added from the _append_source_ | "date>2010"
 
 
-### Cache filter
+### Cache filter JSON representation
 
 _This filter caches the complete dataset for repeated processing. Not generally used inside the HXL proxy._
 
@@ -44,7 +44,7 @@ Property | Required | Description | Example
 filter | yes | The filter type | Always "cache"
 
 
-### [[Clean data filter]]
+### [[Clean data filter]] JSON representation
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -57,7 +57,7 @@ number | no | Tag patterns for columns that will have numbers normalised. | "inn
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be cleaned. | "sector=wash"
 
 
-### [[Count rows filter]]
+### [[Count rows filter]] JSON representation
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -67,7 +67,7 @@ aggregate_pattern | no | Tag pattern for a column to aggregate (sum, max, min, a
 count_spec | no | Hashtag (and attributes) for the count column, instead of _#meta+count_ | "#affected+total"
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be counted (ignore any that don't match at least one query). | "sector=wash"
 
-### [[Deduplicate rows filter]]
+### [[Deduplicate rows filter]] JSON representation
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -75,7 +75,7 @@ filter | yes | The filter type | Always "dedup"
 patterns | no | [[Tag patterns]] for the columns to consider for deduplication (if omitted, consider all columns). | "org,country,adm1,sector"
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be ignored during deduplication. | "sector=wash"
 
-### [[Explode data filter]]
+### [[Explode data filter]] JSON representation
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -84,7 +84,7 @@ header_attribute | no | The attribute to add for the former header (instead of "
 value_attribute | no | The attribute to add for the former dataset value (instead of "+value"). | "total"
 
 
-### [[Merge columns filter]]
+### [[Merge columns filter]] JSON representation
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -96,57 +96,73 @@ replace | no | If True, attempt to replace existing columns in the source datase
 overwrite | no | If True (and _replace_ is also True), overwrite fields in the source dataset even when there's already a value in them (otherwise, write only when the field is empty). | True
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows that considered from the _merge_source._ | "sector=wash"
 
-### rename_columns filter
+### [[Rename columns filter]] JSON representation
 
-Property | Description | Example
---- | --- | ---
-filter | The filter type | "rename_columns"
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "rename_columns"
+specs | yes | A single specification or list of rename specifications in the format _#old_tagspec:New header#new_tagspec_ | "#meta+count:Number affected#affected"
 
+### [[Replace data filter]] JSON representation
 
-### replace_data filter
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "replace_data"
+original | yes | The original string or regular expression to replace. | "Oxfm"
+replacement | yes | The new string to substitute. | "Oxfam"
+pattern | no | [[Tag pattern|Tag patterns]] for the column(s) where the replacement should take place. If omitted, replace in all columns.
+is_regex | no | If True, interpret [[pattern]] as a regular expression. | False
+queries | no | A [[row query|Row queries]] or list of row queries to filter rows where replacement can take place. | "sector=wash"
 
-Property | Description | Example
---- | --- | ---
-filter | The filter type | "replace_data"
+### [[Replace data (mapping table) filter]] JSON representation
 
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "replace_data_map"
+map_source | yes | The URL (or [[JSON spec]]) for the dataset containing a [[replacement map|Replacement maps]]. | "http://example.org/replacement-map.csv"
+queries | no | A [[row query|Row queries]] or list of row queries to filter rows where replacement can take place. | "sector=wash"
 
-### replace_data_map filter
+### [[Sort rows filter]] JSON representation
 
-Property | Description | Example
---- | --- | ---
-filter | The filter type | "replace_data_map"
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "sort"
+tags | no | [[Tag patterns]] for the columns to use as sort keys. | "date,adm1+name"
+reverse | no | If True, reverse the sort order (defaults to False). | True
 
+### With columns filter JSON representation
 
-### sort filter
+Corresponds to the [[Cut columns filter]] with the _whitelist_ parameter specified.
 
-Property | Description | Example
---- | --- | ---
-filter | The filter type | "sort"
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "with_columns"
+whitelist | yes | [[Tag patterns]] for the columns to include. | "org,sector,adm1+name"
 
+### With rows filter JSON representation
 
-### with_columns filter
+Corresponds to the [[Select rows filter]] without the "Invert query" box checked.
 
-Property | Description | Example
---- | --- | ---
-filter | The filter type | "with_columns"
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "with_rows"
+queries | yes | [[Row queries]] for the rows to include (list or single string). | ["org=unicef", "date+year>2010"]
 
+### Without columns filter JSON representation
 
-### with_rows filter
+Corresponds to the [[Cut columns filter]] with the _blacklist_ parameter specified.
 
-Property | Description | Example
---- | --- | ---
-filter | The filter type | "with_rows"
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "without_columns"
+blacklist | yes | [[Tag patterns]] for the columns to exclude. | "contact+email"
 
+### Without rows filter JSON representation
 
-### without_columns filter
+Corresponds to the [[Select rows filter]] with the "Invert query" box checked.
 
-Property | Description | Example
---- | --- | ---
-filter | The filter type | "without_columns"
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "without_rows"
+queries | yes | [[Row queries]] for the rows to exclude (list or single string). | "status!=active"
 
-
-### without_rows filter
-
-Property | Description | Example
---- | --- | ---
-filter | The filter type | "without_rows"
