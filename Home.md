@@ -33,3 +33,4 @@ When you're using the HXL Proxy, you'll generally start at https://proxy.hxlstan
 * [[HXL schemas]]
 * [[Tag patterns]]
 * [[Row queries]]
+* [[Replacement maps]]
