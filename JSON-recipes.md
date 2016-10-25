@@ -78,7 +78,7 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 ### [[Explode data filter]]
 
 Property | Required | Description | Example
---- | --- | ---
+--- | --- | --- | ---
 filter | yes | The filter type | Always "explode"
 header_attribute | no | The attribute to add for the former header (instead of "+header"). | "age"
 value_attribute | no | The attribute to add for the former dataset value (instead of "+value"). | "total"
@@ -87,7 +87,7 @@ value_attribute | no | The attribute to add for the former dataset value (instea
 ### [[Merge columns filter]]
 
 Property | Required | Description | Example
---- | --- | --- | --
+--- | --- | --- | ---
 filter | yes | The filter type | Always "merge_data"
 merge_source | yes | The URL (or [[JSON spec]]) for the dataset to from which to merge extra columns. | "http://example.org/data.csv"
 keys | yes | [[Tag patterns]] for the columns to use as shared keys between the two datasets. | "adm1+code,adm2+code"
