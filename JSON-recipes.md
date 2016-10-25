@@ -2,14 +2,11 @@ Advanced users can pass a full recipe to the HXL Proxy as a URL-encoded JSON spe
 
 ```
 [
-    {
-        filter: 'with_rows',
-        queries: ['org=unicef']
-    },
-    {
-        filter: 'count',
-        tags: 'adm1+name'
-    }
+    { "filter": 'with_rows',
+      "queries": ['org=unicef'] },
+
+    { "filter": 'count',
+      "tags": 'adm1+name'}
 ]
 ```
 
@@ -19,32 +16,49 @@ Every filter specification includes a property _filter_ set to a short name for 
 
 ### [[Add column filter]] properties
 
+```
+{ "filter": "add_columns",
+  "specs": ["Country#country+name=Ghana"] }
+```
+
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | "add_columns"
-specs | yes | A specification or list of specifications in the format _header:tagspec_ | "Country#country+code"
+specs | yes | A specification or list of specifications in the format _header:tagspec=fixed value_ | "Country#country+code=SYR"
 before | no | If true, place the new column at the left rather than right of existing columns | True
 
 ### [[Append datasets filter]] properties
+
+```
+{ "filter": "append",
+  "append_source": "http://example.org/data.csv" }
+```
 
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | always "append"
 append_source | yes | The URL (or [[JSON spec]]) for the dataset to append | "http://example.org/data.csv"
-add_columns | no |If true, include columns that are in the _append_source_ but not the original | True
+add_columns | no |If true, include columns that are in the _append_source_ but not the original (default False). | True
 queries | no |A [[row query|Row queries]] or list of row queries to filter rows added from the _append_source_ | "date>2010"
-
 
 ### Cache filter properties
 
-_This filter caches the complete dataset for repeated processing. Not generally used inside the HXL proxy._
+(This filter caches the complete dataset for repeated processing. Not generally used inside the HXL proxy.)
+
+```
+{ "filter": "cache" }
+```
 
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "cache"
 
-
 ### [[Clean data filter]] properties
+
+```
+{ "filter": "clean_data",
+  "date": "date+start" }
+```
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -59,6 +73,11 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 
 ### [[Count rows filter]] properties
 
+```
+{ "filter": "count",
+  "patterns": "adm1+name,org" }
+```
+
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "count"
@@ -69,6 +88,10 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 
 ### [[Deduplicate rows filter]] properties
 
+```
+{ "filter": "dedup" }
+```
+
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "dedup"
@@ -77,14 +100,23 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 
 ### [[Explode data filter]] properties
 
+```
+{ "filter": "explode" }
+```
+
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "explode"
 header_attribute | no | The attribute to add for the former header (instead of "+header"). | "age"
 value_attribute | no | The attribute to add for the former dataset value (instead of "+value"). | "total"
 
-
 ### [[Merge columns filter]] properties
+
+```
+{ "filter": "merge_data",
+  "keys": "adm1+code",
+  "tags": ["affected", "population"] }
+```
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -98,12 +130,24 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 
 ### [[Rename columns filter]] properties
 
+```
+{ "filter": "rename",
+  "specs": "meta+count:Number affected#affected" }
+```
+
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "rename_columns"
 specs | yes | A single specification or list of rename specifications in the format _#old_tagspec:New header#new_tagspec_ | "#meta+count:Number affected#affected"
 
 ### [[Replace data filter]] properties
+
+```
+{ "filter": "replace_data",
+  "original": "Oxfm",
+  "replacement": "Oxfam",
+  "pattern": "org+name" }
+``` 
 
 Property | Required | Description | Example
 --- | --- | --- | ---
@@ -116,6 +160,11 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 
 ### [[Replace data (mapping table) filter]] properties
 
+```
+{ "filter": "replace_data_map",
+  "map_source": "http://example.org/replacement-map.csv" }
+```
+
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "replace_data_map"
@@ -124,6 +173,11 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 
 ### [[Sort rows filter]] properties
 
+```
+{ "filter": "sort",
+  "tags": "date,adm1+name" }
+```
+
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "sort"
@@ -131,6 +185,11 @@ tags | no | [[Tag patterns]] for the columns to use as sort keys. | "date,adm1+n
 reverse | no | If True, reverse the sort order (defaults to False). | True
 
 ### With columns filter properties
+
+```
+{ "filter": "with_columns",
+  "whitelist": "org,sector,adm1+name" }
+```
 
 Corresponds to the [[Cut columns filter]] with the _whitelist_ parameter specified.
 
@@ -141,6 +200,11 @@ whitelist | yes | [[Tag patterns]] for the columns to include. | "org,sector,adm
 
 ### With rows filter properties
 
+```
+{ "filter": "with_rows",
+  "queries": ["org=unicef", "date+year>2010"] }
+```
+
 Corresponds to the [[Select rows filter]] without the "Invert query" box checked.
 
 Property | Required | Description | Example
@@ -150,6 +214,11 @@ queries | yes | [[Row queries]] for the rows to include (list or single string).
 
 ### Without columns filter properties
 
+```
+{ "filter": "without_columns",
+  "blacklist": "contact+email" }
+```
+
 Corresponds to the [[Cut columns filter]] with the _blacklist_ parameter specified.
 
 Property | Required | Description | Example
@@ -158,6 +227,11 @@ filter | yes | The filter type | Always "without_columns"
 blacklist | yes | [[Tag patterns]] for the columns to exclude. | "contact+email"
 
 ### Without rows filter properties
+
+```
+{ "filter": "without_rows",
+  "queries": "status!=active" }
+```
 
 Corresponds to the [[Select rows filter]] with the "Invert query" box checked.
 
