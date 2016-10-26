@@ -18,7 +18,7 @@ force | no | If "on", skip input and output [[caching|Caching]]. | on
 strip-headers | no | If "on", do not include text headers above the HXL hashtag row. This will ensure that there is only a single row of headers (the hashtags), for database import, etc. | on
 max-rows | no | Maximum number of rows to display/download (0 or more). If not specified, HTML display will be limited to 5,000 rows, and CSV/JSON download will be unlimited. | 1000
 
-You may optionally also include the [[form-generated parameters|Recipe]] if you wish. The HXL Proxy will read the _recipe_ parameter first, then append any form-based filters to it.
+You may optionally also include the form parameters from the interactive [[Recipe page]] if you wish. The HXL Proxy will read the _recipe_ parameter first, then append any form-based filters after it.
 
 ## Examples
 
