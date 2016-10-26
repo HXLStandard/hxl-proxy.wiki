@@ -1,4 +1,4 @@
-Normally, the HXL Proxy reads a HXL-tagged Excel spreadsheet or CSV dataset directly from a URL link; however, the application also includes more-advanced support for some types of URLs, e.g. for downloading the latest file for an HDX resource.
+Normally, the HXL Proxy reads a HXL-tagged Excel spreadsheet or CSV dataset directly from a URL link; however, the application also includes more-advanced support for some types of URLs, e.g. for downloading the latest file for an HDX resource. When using the HXL Proxy interactively, you normally choose the URL on the [[Source page]].
 
 ## Humanitarian Data Exchange (HDX) links
 
