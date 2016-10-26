@@ -25,14 +25,17 @@ When you're using the HXL Proxy, you'll generally start at https://proxy.hxlstan
 * [[Map]]
 * [[Validation]]
 
-## Other topics
+## General topics
 
-* [[API]]
 * [[Caching]]
-* [[JSON recipes]]
 * [[Downloading]]
 * [[HXL schemas]]
 * [[Tag patterns]]
 * [[Row queries]]
 * [[Replacement maps]]
 * [[Special URL handling]]
+
+## For developers
+
+* [[Using the HXL Proxy as an API|API]]
+* [[JSON recipes]]
