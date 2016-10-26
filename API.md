@@ -1,3 +1,5 @@
+_(For developers)_
+
 Computer programs can use the HXL Proxy as if it were an **[Application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface)** (API).
 
 There are two basic URL patterns available (substitute a different domain if you are using a local copy of the proxy):
