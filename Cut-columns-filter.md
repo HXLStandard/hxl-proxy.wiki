@@ -3,7 +3,7 @@ The **Cut columns filter** removes columns from a HXL dataset based on a whiteli
 
 ## Options
 
-**Whitelist:** include only columns that _match_ these [[tag patterns|Tag patterns].
+**Whitelist:** include only columns that _match_ these [[tag patterns|Tag patterns]].
 
 **Blacklist** include only columns that _don't match_ these tag patterns.
 
