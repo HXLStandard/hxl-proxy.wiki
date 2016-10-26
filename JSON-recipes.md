@@ -131,7 +131,7 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 ### [[Rename columns filter]] properties
 
 ```
-{ "filter": "rename",
+{ "filter": "rename_columns",
   "specs": "meta+count:Number affected#affected" }
 ```
 
