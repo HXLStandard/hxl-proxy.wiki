@@ -1,12 +1,12 @@
 <img src="http://www.clipular.com/c/4761936025878528.png?k=Ki7xmtbtxMoagt1CitKbOV4KiVc" alt="HXL Proxy data source page" width="300" align="right"/>
-The HXL Proxy can read from any publicly-accessible online data source. It understands data in two formats:
+The **Source page** is the normal starting page when working with the HXL Proxy's interactive interface. The HXL Proxy can read from any publicly-accessible online data source. It understands data in two formats:
 
 1. Comma-separated values (expects "," as the separator, and UTF-8 as the character encoding).
 2. Excel .xls or .xlsx format (allows specifying a tab by number).
 
 The [HXL Proxy home page](https://proxy.hxlstandard.org) allows you to enter a URL directly (e.g. for CSV data from an API), or to choose from HDX, Google Drive, or Dropbox using an interactive browser.
 
-If you select a dataset that does not yet contain HXL hashtags, the HXL Proxy will redirect you to the [[Tagger]]; otherwise, it will take you directly to the [[Recipe]] page.
+If you select a dataset that does not yet contain HXL hashtags, the HXL Proxy will redirect you to the [[Tagger page]]; otherwise, it will take you directly to the [[Recipe page]].
 
 See [[Special URL handling]] for information about special support for URLs from HDX, Google Drive, and Dropbox.
 
