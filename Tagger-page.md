@@ -1,10 +1,10 @@
 <img src="http://www.clipular.com/c/5930484773421056.png?k=iRkRjFA57ZZnwRbz6dv8rHfcyws" alt="HXL Proxy tagger" width="300" align="right"/>
-The HXL Proxy's **Tagger page** opens automatically when you choose a data source without HXL tags on the initial [[Source]] page. There are two steps:
+The HXL Proxy's **Tagger page** opens automatically when you choose a data source without HXL tags on the initial [[Source page]]. There are two steps:
 
 1. Select the last header row.
 2. Define hashtags (and optionally, attributes) for some or all of the columns, based on the header text.
 
-When you are done tagging, the HXL Proxy will take you to the [[Recipe]] page.
+When you are done tagging, the HXL Proxy will take you to the [[Recipe page]].
 
 [Live demo](https://proxy.hxlstandard.org/data/tagger?url=https%3A//data.hdx.rwlabs.org/dataset/d1154122-e7c1-4623-9313-bdf358ebb32b/resource/a7268861-3c49-43d5-8e5e-dd07112e3f4a)
 
