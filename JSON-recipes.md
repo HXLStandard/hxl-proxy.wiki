@@ -1,3 +1,5 @@
+_(For developers)_
+
 Advanced users can pass a full recipe to the HXL Proxy as a URL-encoded JSON specification via the _&recipe_ HTTP parameter. A recipe is simply a JSON list of filters, like this:
 
 ```
