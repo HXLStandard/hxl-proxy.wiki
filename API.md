@@ -12,6 +12,7 @@ The _ext_ portion may be either "csv" for [CSV](https://en.wikipedia.org/wiki/Co
 HTTP parameter | Required | Description | Example
 --- | --- | --- | ---
 url | yes | URL of the original dataset (see [[Special URL handling]]). | http://example.org/data.csv
+sheet | no | Zero-based index of the tab to use from an Excel workbook | 1
 recipe | no | A [[JSON data recipe|JSON recipes]] for transforming the data. | [ {"filter":"count", "patterns":"org"} ]
 force | no | If "on", skip input and output [[caching|Caching]]. | on
 strip-headers | no | If "on", do not include text headers above the HXL hashtag row. This will ensure that there is only a single row of headers (the hashtags), for database import, etc. | on
