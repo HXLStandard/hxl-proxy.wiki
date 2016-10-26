@@ -31,7 +31,7 @@ Filter | Description
 [[Deduplicate rows filter]] | Remove duplicate rows from a dataset.
 [[Explode data filter]] | Normalise data by converting "wide" data (e.g. time series) to "long" data.
 [[Merge columns filter]] | Combine data from multiple datasets (similar to SQL "join").
-[[Rename columns filter]] | Change the hashtags and headers on a dataset column.
+[[Rename column filter]] | Change the hashtags and headers on a dataset column.
 [[Replace data filter]] | Replace data selectively, using string or regular expression patterns.
 [[Replace data (mapping table) filter]] | Replace data selectively, driven by an external data table (useful for larger collections of replacements).
 [[Select rows filter]] | Filter rows out of a dataset (e.g. every row with a date before 2015).
