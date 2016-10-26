@@ -1,5 +1,5 @@
 <img src="http://www.clipular.com/c/6284716412239872.png?k=d08h4gNRm_J-jdvnOxDWjbgp5S8" alt="Add column filter dialog." width="300" align="right"/>
-The **Add column filter** in a [[Recipe]] adds a column with a fixed value to the left or right side of a dataset.
+The **Add column filter** on the [[Recipe page]] adds a column with a fixed value to the left or right side of a dataset.
 
 If you want to add multiple columns, create multiple steps using this filter.
 
