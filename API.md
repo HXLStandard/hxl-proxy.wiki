@@ -1,4 +1,4 @@
-Computer programs can use the HXL Proxy as if it were a [RESTful](https://en.wikipedia.org/wiki/Representational_state_transfer) *[Application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface)*.
+Computer programs can use the HXL Proxy as if it were aa *[Application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface)* (API).
 
 There are two basic URL patterns available (substitute a different domain if you are using a local copy of the proxy):
 
@@ -31,7 +31,7 @@ In CSV format, downloading as "data.csv":
 
 https://beta.proxy.hxlstandard.org/data.csv?url=http%3A%2F%2Fpopstats.unhcr.org%2Fen%2Fpersons_of_concern.hxl&recipe={%22filter%22:%22with_rows%22,%22queries%22:%22country%2Bresidence=jordan%22}
 
-Recipe:
+Embedded recipe:
 
 ```
 { 
@@ -46,7 +46,7 @@ In CSV format, downloading as "data.csv":
 
 https://beta.proxy.hxlstandard.org/data.csv?url=http%3A%2F%2Fpopstats.unhcr.org%2Fen%2Fpersons_of_concern.hxl&recipe=[{%22filter%22:%22with_rows%22,%22queries%22:%22country%2Borigin=afghanistan%22},{%22filter%22:%22with_rows%22,%22queries%22:%22date%3E=2001%22}]
 
-Recipe:
+Embedded recipe:
 
 ```
 [
@@ -67,4 +67,26 @@ In JSON format, downloading as "ca-refugees-by-year.json":
 
 URL: https://beta.proxy.hxlstandard.org/data/download/ca-refugees-by-year.json?url=http%3A//popstats.unhcr.org/en/persons_of_concern.hxl&recipe=%5B%7B%22filter%22%3A%22with_rows%22%2C%22queries%22%3A%22country%2Bresidence%3Dcanada%22%7D%2C%7B%22filter%22%3A%22count%22%2C%22patterns%22%3A%22date%22%2C%22aggregate_pattern%22%3A%22affected%2Brefugees%22%7D,{%22filter%22:%22with_columns%22,%22whitelist%22:%22date%2Byear,meta%2Bsum%22},{%22filter%22:%22rename_columns%22,%22specs%22:[%22meta%2Bsum:Total%20refugees%23affected%2Brefugees%22]}%5D
 
-Recipe:
+Embedded recipe:
+
+```
+[
+  {
+    "filter": "with_rows",
+    "queries": "country+residence=canada"
+  },
+  {
+    "filter": "count",
+    "patterns": "date",
+    "aggregate_pattern": "affected+refugees"
+  },
+  {
+    "filter": "with_columns",
+    "whitelist": "date+year,meta+sum"
+  },
+  {
+    "filter": "rename_columns",
+    "specs": ["meta+sum:Total refugees#affected+refugees"]
+  }
+]
+```
