@@ -1,7 +1,7 @@
 <img src="http://www.clipular.com/c/5437680410427392.png?k=wCfdKD4E80BZOwXUeMO21twVx74" alt="Append datasets filter form." width="300" align="right"/>
-The **Append datasets filter** in a [[Recipe]] lets you combine multiple datasets of the (roughly) same type to make a longer dataset. This filter is especially useful when several different organisations are collecting data (e.g. for a 3W or assessment), and you need to combine their separate datasets into a single master dataset.
+The **Append datasets filter** on the [[Recipe page]] lets you combine multiple datasets of the (roughly) same type to make a longer dataset. This filter is especially useful when several different organisations are collecting data (e.g. for a 3W or assessment), and you need to combine their separate datasets into a single master dataset.
 
-The current dataset (the one you chose on the [[Source]] page, with any transformations from previous recipe steps) is the master template. The datasets you choose here will be appended, with columns rearranged to the same order as in the master. If any columns from the master are missing in the appended datasets, they'll simply be left blank.
+The current dataset (the one you chose on the [[Source page]], with any transformations from previous recipe steps) is the master template. The datasets you choose here will be appended, with columns rearranged to the same order as in the master. If any columns from the master are missing in the appended datasets, they'll simply be left blank.
 
 The best practice is to make the master an empty template, arranging the columns in the correct order, and then to append all of the other datasets.
 
@@ -9,21 +9,25 @@ The best practice is to make the master an empty template, arranging the columns
 
 **Exclude columns not in the current dataset:** if checked, any columns in the appended datasets that are not in the master will be ignored. If not checked, the columns will be added to the right side of the dataset (and left blank for datasets without them).
 
-**Datasets to append:** in each field, enter the URL of one dataset to append. There are choosers here for HDX, Google Drive, and Dropbox, just as there are on the [[Source]] page.
+**Datasets to append:** in each field, enter the URL of one dataset to append. There are choosers here for HDX, Google Drive, and Dropbox, just as there are on the [[Source page]].
 
 ## Typical use case
 
-Five organisations are collaborating on an assessment using similar templates (with compatible HXL tags). The assessments don't all have exactly the same columns or column order. Each organisation saves its own results to a common Dropbox folder. The information lead sets up an _Append datasets filter_ in the HXL Proxy, which always has an up-to-date copy of the merged datasets: whenever any of the organisations adds rows and saves, the changes are reflected in the combined data [[more-or-less immediately|Caching]].
+Five organisations are collaborating on an assessment using similar templates (with compatible HXL tags). The assessments don't all have exactly the same columns or column order. Each organisation saves its own results to a common Dropbox folder. The information lead sets up an _Append datasets filter_ in the HXL Proxy, which always has an up-to-date copy of the merged datasets: whenever any of the organisations adds rows and saves, the changes are reflected in the combined data more-or-less immediately (see [[Caching]] for details).
 
 ## Example
 
 ### Before
+
+Base dataset:
 
 | #org         | #sector   | #output+activities |
 | ------------ | --------- | ------------------ |
 | Red Cross    | Shelter   | 15                 |
 | UNICEF       | Education | 23                 |
 | MSF          | Health    | 12                 |
+
+Dataset to append:
 
 | #sector       | #output+activities | #org              |          
 | ------------- | ------------------ | ------------------|
