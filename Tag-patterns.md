@@ -1,4 +1,4 @@
-A **Tag pattern** matches HXL hashtags in queries and other HXL Proxy functionality. The tag pattern looks a lot like a hashtag, except that it can include attributes beginning with "-" as well as "+":
+You use a **Tag pattern** to select one or more columns in a HXL dataset. The tag pattern looks a lot like a hashtag, except that it can include attributes beginning with "-" as well as "+":
 
     #country +code -dest  
 
