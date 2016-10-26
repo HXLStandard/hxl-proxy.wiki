@@ -10,4 +10,4 @@ The _ext_ portion may be either "csv" for [CSV](https://en.wikipedia.org/wiki/Co
 HTTP parameter | Required | Description | Example
 --- | --- | --- | ---
 url | yes | [[URL|Special URL handling]] of the original dataset. | http://example.org/data.csv
-recipe | no | A [[JSON data recipe|JSON recipes]] for transforming the data. | [{"filter":"count", "patterns":"org"}]
+recipe | no | A [[JSON data recipe|JSON recipes]] for transforming the data. | [ {"filter":"count", "patterns":"org"} ]
