@@ -1,9 +1,9 @@
 <img src="http://www.clipular.com/c/6276148824899584.png?k=j3Dc0AUFPiag4LyJkHdhGK2PhTk" alt="Clean Data filter form." width="300" align="right"/>
-The **Clean data filter** in a [[Recipe]] automatically fixes small formatting inconsistencies with dates, numbers, character case, and whitespace.
+The **Clean data filter** on the [[Recipe page]] automatically fixes small formatting inconsistencies with dates, numbers, character case, and whitespace.
 
 ## Options
 
-Each of the options takes a list of [[tag patterns|Tag pattern]], separated by commas, like "sector-code,subsector". The hash sign "#" is optional.
+Each of the options takes a list of [[Tag patterns]], separated by commas, like "sector-code,subsector". The hash sign "#" is optional.
 
 **Normalise whitespace:** clean the whitespace in the matching columns. Removes any leading and trailing whitespace, and converts all internal whitespace (spaces, tabs, newlines, etc.) to a single space, so that (for example) " Food   Security " becomes "Food Security".
 
