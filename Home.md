@@ -27,6 +27,7 @@ When you're using the HXL Proxy, you'll generally start at https://proxy.hxlstan
 
 ## Other topics
 
+* [[API]]
 * [[Caching]]
 * [[JSON recipes]]
 * [[Downloading]]
