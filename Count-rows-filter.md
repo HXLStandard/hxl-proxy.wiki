@@ -1,5 +1,5 @@
 <img src="http://www.clipular.com/c/6479225918062592.png?k=eYrS19ZXKkgJwboEdTQLNA787a4" alt="Count rows filter form." width="300" align="right"/>
-The **Count data filter** aggregates data using one or more columns, counting the number of unique values across the columns, and optionally providing a sum, average, minimum, and maximum value for a related numeric column. 
+The **Count rows filter** aggregates data using one or more columns, counting the number of unique values across the columns, and optionally providing a sum, average, minimum, and maximum value for a related numeric column. 
 
 This filter performs a similar function to a [pivot table](https://en.wikipedia.org/wiki/Pivot_table) in a spreadsheet. It is one of the most commonly-used filters in the HXL Proxy.
 
