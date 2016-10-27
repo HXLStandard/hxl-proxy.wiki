@@ -16,7 +16,18 @@ recipe | no | A [[JSON recipe|JSON recipes]] for transforming the source. | ``[{
 
 ## Example
 
-In this example, instead of using a URL as the value of the _append_source_ property for the [[Append datasets filter]], we embed a JSON representation of the data source with its own [[JSON recipe|JSON recipes]]:
+The following [[JSON recipes|JSON recipe]] includes one [[Append datasets filter]] that references the appended dataset directly by URL:
+
+```
+[
+    {
+        "filter": "append",
+        "append_source": "http://example.org/data.csv"
+    }
+] 
+```
+
+If we needed to transform (or even [[tag|JSON taggers]]) that dataset before appending it, we could replace the URL with a JSON data spec (in this case, we want to append only the rows that refer to the WASH sector):
 
 ```
 [
