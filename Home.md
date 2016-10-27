@@ -38,4 +38,5 @@ When you're using the HXL Proxy, you'll generally start at https://proxy.hxlstan
 ## For developers
 
 * [[Using the HXL Proxy as an API|API]]
+* [[JSON source specs]]
 * [[JSON recipes]]
