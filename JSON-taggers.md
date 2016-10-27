@@ -1,3 +1,5 @@
+_(For developers)_
+
 A **JSON tagger** is a [JSON](https://en.wikipedia.org/wiki/JSON) specification for adding [HXL hashtags](http://hxlstandard.org) to an untagged dataset.
 
 Currently, you can use a JSON tagger for the _tagger_ property of a [[JSON data source|JSON data sources]]. Soon, you will also be able to provide it directly to the HXL Proxy via a &tagger HTTP parameter.
