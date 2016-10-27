@@ -16,7 +16,7 @@ recipe | no | A [[JSON recipe|JSON recipes]] for transforming the source. | ``[{
 
 ## Example
 
-The following [[JSON recipes|JSON recipe]] includes one [[Append datasets filter]] that references the appended dataset directly by URL:
+The following [[JSON recipe|JSON recipes]] includes one [[Append datasets filter]] that references the appended dataset directly by URL:
 
 ```
 [
