@@ -4,7 +4,7 @@ A **JSON data source** is a JSON encoding for including a separate HXL source UR
 
 ## Properties
 
-The JSON representation is an object (dictionary) with the following properties:
+The [JSON](https://en.wikipedia.org/wiki/JSON) representation is an object (dictionary) with the following properties:
 
 Property | Required | Description | Example
 --- | --- | --- | ---
