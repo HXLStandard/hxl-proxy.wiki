@@ -1,6 +1,6 @@
 _(For developers)_
 
-A **JSON embedded source** is a JSON encoding for including a separate HXL source URL and transformation recipe inside a higher-level [[JSON recipe|JSON recipes]]. You can use an embedded source wherever you would include the URL of a HXL dataset.
+A **JSON data source** is a JSON encoding for including a separate HXL source URL and transformation recipe inside a higher-level [[JSON recipe|JSON recipes]]. You can use a JSON data source wherever you would include the URL of a HXL dataset.
 
 ## Properties
 
@@ -16,7 +16,7 @@ recipe | no | A [[JSON recipe|JSON recipes]] for transforming the source. | ``[{
 
 ## Example
 
-In this example, instead of using a URL as the value of the _append_source_ property for the [[Append datasets filter]], we embed a JSON representation of the source with its own [[JSON recipe|JSON recipes]]:
+In this example, instead of using a URL as the value of the _append_source_ property for the [[Append datasets filter]], we embed a JSON representation of the data source with its own [[JSON recipe|JSON recipes]]:
 
 ```
 [
