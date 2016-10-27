@@ -39,7 +39,7 @@ before | no | If true, place the new column at the left rather than right of exi
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | always "append"
-append_source | yes | The URL (or [[JSON source spec|JSON source specs]]) for the dataset to append | "http://example.org/data.csv"
+append_source | yes | The URL (or [[JSON data source|JSON data sources]]) for the dataset to append | "http://example.org/data.csv"
 add_columns | no |If true, include columns that are in the _append_source_ but not the original (default False). | True
 queries | no |A [[row query|Row queries]] or list of row queries to filter rows added from the _append_source_ | "date>2010"
 
@@ -123,7 +123,7 @@ value_attribute | no | The attribute to add for the former dataset value (instea
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "merge_data"
-merge_source | yes | The URL (or [[JSON source spec|JSON source specs]]) for the dataset to from which to merge extra columns. | "http://example.org/data.csv"
+merge_source | yes | The URL (or [[JSON data source|JSON data sources]]) for the dataset to from which to merge extra columns. | "http://example.org/data.csv"
 keys | yes | [[Tag patterns]] for the columns to use as shared keys between the two datasets. | "adm1+code,adm2+code"
 tags | yes | [[Tag patterns]] matching the columns that will be copied over from the _merge_source._ | "affected,population"
 replace | no | If True, attempt to replace existing columns in the source dataset, instead of adding new ones. | False
@@ -170,7 +170,7 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "replace_data_map"
-map_source | yes | The URL (or [[JSON source spec|JSON source specs]]) for the dataset containing a [[replacement map|Replacement maps]]. | "http://example.org/replacement-map.csv"
+map_source | yes | The URL (or [[JSON data source|JSON data sources]]) for the dataset containing a [[replacement map|Replacement maps]]. | "http://example.org/replacement-map.csv"
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows where replacement can take place. | "sector=wash"
 
 ### [[Sort rows filter]] properties
