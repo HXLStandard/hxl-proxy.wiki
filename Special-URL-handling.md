@@ -15,3 +15,5 @@ If you provide the link to a specific tab in a Google Sheet, the HXL Proxy will 
 ## Dropbox links
 
 If you select a file on Dropbox, the HXL Proxy will always use the latest version of that file (e.g. an Excel spreadsheet). If you save the file on your computer, and the computer syncs to Dropbox, then the HXL Proxy will also have access to the latest version (though there may be a short delay due to [[Caching]]).
+
+The HXL Proxy can also access the underlying resource when provided with the link to the Dropbox download/preview page.
