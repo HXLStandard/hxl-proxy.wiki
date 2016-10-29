@@ -1,4 +1,6 @@
-On the [[Recipe page]], you can define a series of **filters** for transforming HXL-tagged data.Each transformation step is a filter that reads the data from the previous step (or the original source), changes it in some way, then passes it on to the next step (or final output). 
+On the [[Recipe page]], you can use forms to define a series of **filters** for transforming HXL-tagged data. Each filter that reads the data from the previous filter (or the original source), changes it in some way, then passes it on to the next filter (or final output). The chain of filters together make up a HXL Proxy data recipe.
+
+(These filters are also available to software developers via [[JSON recipes]].)
 
 The following filter types are available for each step (select a filter type for typical use cases):
 
