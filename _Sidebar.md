@@ -1,6 +1,6 @@
 * **[[Home]]**
 * **[[Use cases]]**
-* **Primary workflow**
+* **Core workflow**
   * [[Source page]]
   * [[Tagger page]]
   * [[Recipe page]]
@@ -13,3 +13,5 @@
 * **For coders**
   * [[API]]
   * [[JSON recipes]]
+  * [[JSON data sources]]
+  * [[JSON taggers]]
