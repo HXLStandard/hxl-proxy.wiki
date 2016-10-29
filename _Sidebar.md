@@ -4,7 +4,7 @@
   * [[Source page]]
   * [[Tagger page]]
   * [[Recipe page]]
-    * [[Filters]]
+    * _[[Filters]]_
   * [[View page]]
 * **Visualisation**
   * [[Chart page]]
