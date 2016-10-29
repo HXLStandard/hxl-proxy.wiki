@@ -1,4 +1,4 @@
-_(For developers)_
+_(For coders)_
 
 A **JSON data source** is a JSON encoding for including a separate HXL source URL and transformation recipe inside a higher-level [[JSON recipe|JSON recipes]]. You can use a JSON data source wherever you would include the URL of a HXL dataset.
 
