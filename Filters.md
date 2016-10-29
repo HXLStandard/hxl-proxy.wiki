@@ -10,12 +10,12 @@ Filter | Description
 [[Append datasets filter]] | Combine multiple source datasets into a single output dataset (even if the columns don't exactly match).
 [[Clean data filter]] | Perform automated cleanup of dates, numbers, whitespace, and character case.
 [[Count rows filter]] | Aggregate data to produce reports and summaries, like in a spreadsheet pivot table.
-[[Cut columns filter]] | Remove columns from a dataset.
+[[Cut columns filter]] | Remove columns from a dataset. In [[JSON recipes]], this is available as two separate filters: _with_columns_ and _without_columns_
 [[Deduplicate rows filter]] | Remove duplicate rows from a dataset.
 [[Explode data filter]] | Normalise data by converting "wide" data (e.g. time series) to "long" data.
 [[Merge columns filter]] | Combine data from multiple datasets (similar to SQL "join").
 [[Rename column filter]] | Change the hashtags and headers on a dataset column.
 [[Replace data filter]] | Replace data selectively, using string or regular expression patterns.
 [[Replace data (mapping table) filter]] | Replace data selectively, driven by an external data table (useful for larger collections of replacements).
-[[Select rows filter]] | Filter rows out of a dataset (e.g. every row with a date before 2015).
+[[Select rows filter]] | Filter rows out of a dataset (e.g. every row with a date before 2015). In [[JSON recipes]], this is available as two separate filters: _with_rows_ and _without_rows_
 [[Sort rows filter]] | Sort the rows of a dataset based on one or more columns.
