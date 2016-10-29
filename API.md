@@ -1,4 +1,4 @@
-_(For developers)_
+_(For coders)_
 
 Computer programs can use the HXL Proxy as if it were an **[Application programming interface](https://en.wikipedia.org/wiki/Application_programming_interface)** (API).
 
