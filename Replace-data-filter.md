@@ -40,3 +40,5 @@ UNICEF | Protection | Plains | X002 | 8000
 ## Use cases
 
 This filter is especially useful for correcting predictable errors on the fly. For example, if some of your data providers use "WHO" and some use "World Health Organization", you can replace one with the other to make the dataset consistent (and repeat that correction automatically whenever the data is updated).
+
+Not also the benefit of this filter for dealing with different types of transliterations and language conventions, e.g. "Tchad" vs "Chad", or "Taiz" vs "Ta'izz" for the city of "تعز" in Yemen.
