@@ -72,5 +72,7 @@ If you enter a hashtag in this box, the Tagger will use it for any header that d
 
 Instead of defining separate mappings for the "2013", "2014", and "2015" headers, you can simply assign _#affected+label_ as the default HXL hashtag. 
 
+## For coders
 
+As an alternative to defining the tagger via forms, advanced software developers may choose to use [[JSON taggers]] specification.
 
