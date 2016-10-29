@@ -25,7 +25,47 @@ The merge filter is similar to a [SQL "join" command](https://en.wikipedia.org/w
 
 ## Examples
 
-TODO
+### Input files
+
+Original dataset:
+
+\#org | \#sector | \#adm1+name | \#adm1+code | \#targeted
+--- | --- | --- | --- | ---
+UNICEF | Education | Coast | X001 | 5000
+Save the Children | Education | Plains | X002 | 300
+IOM | CCCM | Coast | X001 | 1500
+UNICEF | Protection | Plains | X002 | 8000
+
+Merge dataset:
+
+\#adm1+code | #adm1+name | #population
+--- | --- | ---
+X001 | Coast District | 200000
+X002 | Plains District | 450000
+
+### Merged datasets
+
+#### Adding information
+
+Merging using "#adm1+code" as the key, and "#population" as the tag to copy (merged values highlighted):
+
+\#org | #sector | #adm1+name | #adm1+code | #targeted | #population
+--- | --- | --- | --- | --- | ---
+UNICEF | Education | Coast | X001 | 5000 | **200000**
+Save the Children | Education | Plains | X002 | 300 | **450000**
+IOM | CCCM | Coast | X001 | 1500 | **200000**
+UNICEF | Protection | Plains | X002 | 8000 | **450000**
+
+#### Correcting information
+
+Merging in place (use existing columns and replacing existing values) with "#adm1+code" as the shared key, and "#adm1+name" as the tag to copy. Note how the admin1 names get replaced with the standardised versions in the merge dataset (merged values highlighted):
+
+\#org | \#sector | \#adm1+name | \#adm1+code | \#targeted
+--- | --- | --- | --- | ---
+UNICEF | Education | **Coast District** | X001 | 5000
+Save the Children | Education | **Plains District** | X002 | 300
+IOM | CCCM | **Coast District** | X001 | 1500
+UNICEF | Protection | **Plains District** | X002 | 8000
 
 ## Use cases
 
