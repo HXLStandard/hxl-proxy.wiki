@@ -17,4 +17,10 @@ When you are finished editing the recipe, the _Done filters_ button will take yo
 
 ## Filters
 
-See the [[Filters]] page for a list of the filter forms available for the recipe on the page.
+For the recipe, you define a series of [[Filters]]. Each filter reads the data from the previous filter (or original source), changes it in some way, then passes it on to the next filter (or final output). You can rearrange the filters using the drag handles to the left of each one, or delete them using the [x] box to the right. 
+
+See the [[Filters]] page for a list of the filter forms available.
+
+## For developers
+
+As an alternative to defining filters via forms, advanced software developers may choose to use [[JSON recipes]].
