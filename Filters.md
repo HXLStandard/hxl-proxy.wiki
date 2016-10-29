@@ -9,7 +9,7 @@ Filter | Description
 [[Add column filter]] | Add a new column with a fixed value to the left or right side of the dataset.
 [[Append datasets filter]] | Combine multiple source datasets into a single output dataset (even if the columns don't exactly match).
 [[Clean data filter]] | Perform automated cleanup of dates, numbers, whitespace, and character case.
-[[Count rows filter]] | Aggregate data to produce reports and summaries, like in a [spreadsheet pivot table](https://en.wikipedia.org/wiki/Pivot_table).
+[[Count rows filter]] | Aggregate data to produce reports and summaries (like in a [spreadsheet pivot table](https://en.wikipedia.org/wiki/Pivot_table)).
 [[Cut columns filter]] | Remove columns from a dataset. In [[JSON recipes]], this is available as two separate filters: _with_columns_ and _without_columns_
 [[Deduplicate rows filter]] | Remove duplicate rows from a dataset.
 [[Explode data filter]] | Normalise data by converting "wide" data (e.g. time series) to "long" data.
