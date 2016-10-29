@@ -1,15 +1,15 @@
-* [[Home]]
-* [[Use cases]]
-* Primary workflow
+* **[[Home]]**
+* **[[Use cases]]**
+* **Primary workflow**
   * [[Source page]]
   * [[Tagger page]]
   * [[Recipe page]]
     * [[Filters]]
   * [[View page]]
-* Visualisation
+* **Visualisation**
   * [[Chart page]]
   * [[Map page]]
   * [[Validation page]]
-* For coders
+* **For coders**
   * [[API]]
   * [[JSON recipes]]
