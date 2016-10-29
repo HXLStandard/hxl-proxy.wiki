@@ -13,7 +13,7 @@ The command looks for the HXL _+label_ attribute. Every column where the _+label
 
 ## Example
 
-### Wide data
+### Before (wide data)
 
 District | 2010 | 2011 | 2012 | 2013 | 2014 | 2015
 --- | --- | --- | --- | --- | --- | ---
@@ -22,7 +22,7 @@ Coast | 5000 | 6000 | 6000 | 2500 | 1500 | 1000
 Plains | 0 | 0 | 1000 | 8000 | 10000 | 12000
 
 
-### Narrow data
+### After (narrow data)
 
 District | -- | -- 
 --- | --- | ---
@@ -61,4 +61,6 @@ Plains | 2012 | 1000
 Plains | 2013 | 8000
 Plains | 2014 | 10000
 Plains | 2015 | 12000
+
+When using the [[Tagger page]] to add hashtags to a non-HXL dataset, the _Default HXL hashtag_ field is especially useful: if you set it to a value like "#inneed+label", it will automatically fill that in for all the time-series columns.
 
