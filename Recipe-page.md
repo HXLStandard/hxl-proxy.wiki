@@ -21,6 +21,6 @@ For the recipe, you define a series of [[Filters]]. Each filter reads the data f
 
 See the [[Filters]] page for a list of the filter forms available.
 
-## For developers
+## For coders
 
 As an alternative to defining filters via forms, advanced software developers may choose to use [[JSON recipes]].
