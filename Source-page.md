@@ -10,5 +10,9 @@ If you select a dataset that does not yet contain HXL hashtags, the HXL Proxy wi
 
 See [[Special URL handling]] for information about special support for URLs from HDX, Google Drive, and Dropbox.
 
-[Live demo](https://proxy.hxlstandard.org/data/source)
+_[Live demo](https://proxy.hxlstandard.org/data/source)_
+
+## For coders
+
+Advanced software developers may choose to use the [[API]] instead of defining transformations via forms.
 
