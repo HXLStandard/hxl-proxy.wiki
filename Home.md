@@ -17,27 +17,3 @@ When you're using the HXL Proxy, you'll generally start at https://proxy.hxlstan
 2. **[[Tagger page]]:** (optional) if the source is not HXL-tagged, define the tags to add automatically.
 3. **[[Recipe page]]:** define a series of steps to transform the data dynamically.
 4. **[[View page]]:** browse the transformed data, and get a link to download it in CSV or JSON format.
-
-## Other pages
-
-* [[Save page]]
-* [[Chart page]]
-* [[Map page]]
-* [[Validation page]]
-
-## General topics
-
-* [[Caching]]
-* [[Downloading]]
-* [[HXL schemas]]
-* [[Tag patterns]]
-* [[Row queries]]
-* [[Replacement maps]]
-* [[Special URL handling]]
-
-## For developers
-
-* [[Using the HXL Proxy as an API|API]]
-* [[JSON recipes]]
-* [[JSON data sources]]
-* [[JSON taggers]]
