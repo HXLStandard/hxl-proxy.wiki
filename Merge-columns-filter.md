@@ -22,3 +22,11 @@ The merge filter is similar to a [SQL "join" command](https://en.wikipedia.org/w
 **Use existing columns where possible:** if checked, the HXL Proxy will use an existing column in the original dataset rather than creating a new one, _if_ there is a column with the appropriate hashtag. Otherwise, it will always add new columns to the right side of the dataset.
 
 **Overwrite existing values:** if checked, and _Use existing columns_ is also checked, the HXL Proxy will replace existing values in the original dataset; otherwise, it will add values only when the field is empty in the original dataset.
+
+## Examples
+
+TODO
+
+## Use cases
+
+TODO
