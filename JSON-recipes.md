@@ -161,7 +161,7 @@ filter | yes | The filter type | Always "replace_data"
 original | yes | The original string or regular expression to replace. | "Oxfm"
 replacement | yes | The new string to substitute. | "Oxfam"
 pattern | no | [[Tag pattern|Tag patterns]] for the column(s) where the replacement should take place. If omitted, replace in all columns.
-is_regex | no | If True, interpret [[pattern]] as a regular expression. | False
+is_regex | no | If True, interpret _pattern_ as a regular expression. | False
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows where replacement can take place. | "sector=wash"
 
 ### [[Replace data (mapping table) filter]] properties
