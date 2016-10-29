@@ -18,6 +18,8 @@ Every filter specification includes a property _filter_ set to a short name for 
 
 ### [[Add column filter]] properties
 
+Unlike the web form, the JSON version allows you to add multiple columns in a single operation, so the name is _add_columns_ (plural).
+
 ```
 { "filter": "add_columns",
   "specs": ["Country#country+name=Ghana"] }
@@ -130,7 +132,9 @@ replace | no | If True, attempt to replace existing columns in the source datase
 overwrite | no | If True (and _replace_ is also True), overwrite fields in the source dataset even when there's already a value in them (otherwise, write only when the field is empty). | True
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows that considered from the _merge_source._ | "sector=wash"
 
-### [[Rename columns filter]] properties
+### [[Rename column filter]] properties
+
+Unlike the web form, the JSON version allows you to rename multiple columns in a single operation. As a result, it is called _rename_columns_ (plural).
 
 ```
 { "filter": "rename_columns",
