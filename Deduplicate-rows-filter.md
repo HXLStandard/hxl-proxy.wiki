@@ -28,7 +28,7 @@ TdH | Health | Coast | 2016-12-01
 
 ## Use cases
 
-This filter is especially useful after using the [[Append filter]] on two or more datasets that might contain duplicate rows (possibly after using the [[Clean data filter]] first to normalise dates, numbers, and whitespace).
+This filter is especially useful after using the [[Append datasets filter]] on two or more datasets that might contain duplicate rows (possibly after using the [[Clean data filter]] first to normalise dates, numbers, and whitespace).
 
 Where records contain one or more columns that make up a unique identifier, using only those for deduplication can help ignore superficial differences in other columns.
 
