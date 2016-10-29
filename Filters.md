@@ -13,9 +13,9 @@ Filter | Description
 [[Cut columns filter]] | Remove columns from a dataset. In [[JSON recipes]], this is available as two separate filters: _with_columns_ and _without_columns_
 [[Deduplicate rows filter]] | Remove duplicate rows from a dataset.
 [[Explode data filter]] | Normalise data by converting "wide" data (e.g. time series) to "long" data.
-[[Merge columns filter]] | Combine data from multiple datasets (similar to SQL "join").
+[[Merge columns filter]] | Combine data from multiple datasets (similar to a [SQL "join"](https://en.wikipedia.org/wiki/Join_(SQL))).
 [[Rename column filter]] | Change the hashtags and headers on a dataset column. In [[JSON recipes]], this is available as the _rename_columns_ filter (plural), and allows renaming multiple columns in a single operation.
 [[Replace data filter]] | Replace data selectively, using string or regular expression patterns.
 [[Replace data (mapping table) filter]] | Replace data selectively, driven by an external data table (useful for larger collections of replacements).
-[[Select rows filter]] | Filter rows out of a dataset (e.g. every row with a date before 2015). In [[JSON recipes]], this is available as two separate filters: _with_rows_ and _without_rows_
+[[Select rows filter]] | Filter rows out of a dataset (e.g. every row with a date before 2015, similar to a [SQL "select"](https://en.wikipedia.org/wiki/Select_(SQL))). In [[JSON recipes]], this is available as two separate filters: _with_rows_ and _without_rows_
 [[Sort rows filter]] | Sort the rows of a dataset based on one or more columns.
