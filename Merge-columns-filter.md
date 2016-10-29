@@ -69,4 +69,6 @@ UNICEF | Protection | **Plains District** | X002 | 8000
 
 ## Use cases
 
-TODO
+Incorporate baseline or contextual data into an existing dataset (as in the first example above). Population is an obvious baseline, but others could include data from needs assessments, inventory numbers from the logistics cluster, health disease case-reporting numbers, etc.
+
+Correct derived values (like the human-readable district name) from a standard dataset, using a code (such as a P-code) as key.
