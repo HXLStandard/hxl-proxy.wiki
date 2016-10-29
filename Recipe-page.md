@@ -1,5 +1,5 @@
 <img src="http://www.clipular.com/c/5145342874222592.png?k=dRrqB2dUItN_2s8e6Yw1E3hKhcg" alt="HXL Proxy Recipe page" width="300" align="right"/>
-The **Recipe page** is the heart of the HXL Proxy. Here, you define a series of steps (filters) to transform the data into a different state: for example, you might add or remove columns, change the general shape of the data, produce a report (similar to a pivot table), automatically clean dates and numbers, replace text, and many other steps.
+The **Recipe page** is the heart of the HXL Proxy. Here, you define a series of steps ([[Filters]]) to transform the data into a different state: for example, you might add or remove columns, change the general shape of the data, produce a report (similar to a pivot table), automatically clean dates and numbers, replace text, and many other steps.
 
 In the typical workflow, you arrive here from the [[Source page]] or [[Tagger page]].
 
@@ -17,22 +17,4 @@ When you are finished editing the recipe, the _Done filters_ button will take yo
 
 ## Filters
 
-Each transformation step is a filter that reads the data from the previous step (or the original source), changes it in some way, then passes it on to the next step (or final output). You can rearrange the steps using the drag handles to the left of each one, or delete steps using the [x] box to the right.
-
-The following filter types are available for each step (select a filter type for typical use cases):
-
-Filter | Description
------- | -----------
-[[Add column filter]] | Add a new column with a fixed value to the left or right side of the dataset.
-[[Append datasets filter]] | Combine multiple source datasets into a single output dataset (even if the columns don't exactly match).
-[[Clean data filter]] | Perform automated cleanup of dates, numbers, whitespace, and character case.
-[[Count rows filter]] | Aggregate data to produce reports and summaries, like in a spreadsheet pivot table.
-[[Cut columns filter]] | Remove columns from a dataset.
-[[Deduplicate rows filter]] | Remove duplicate rows from a dataset.
-[[Explode data filter]] | Normalise data by converting "wide" data (e.g. time series) to "long" data.
-[[Merge columns filter]] | Combine data from multiple datasets (similar to SQL "join").
-[[Rename column filter]] | Change the hashtags and headers on a dataset column.
-[[Replace data filter]] | Replace data selectively, using string or regular expression patterns.
-[[Replace data (mapping table) filter]] | Replace data selectively, driven by an external data table (useful for larger collections of replacements).
-[[Select rows filter]] | Filter rows out of a dataset (e.g. every row with a date before 2015).
-[[Sort rows filter]] | Sort the rows of a dataset based on one or more columns.
+See the [[Filters]] page for a list of the filter forms available for the recipe on the page.
