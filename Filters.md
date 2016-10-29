@@ -6,7 +6,7 @@ The following filter types are available for each step (select a filter type for
 
 Filter | Description
 ------ | -----------
-[[Add column filter]] | Add a new column with a fixed value to the left or right side of the dataset.
+[[Add column filter]] | Add a new column with a fixed value to the left or right side of the dataset. In [[JSON recipes]], this filter is _add_columns_ (plural) and allows adding multiple columns in a single operation.
 [[Append datasets filter]] | Combine multiple source datasets into a single output dataset (even if the columns don't exactly match).
 [[Clean data filter]] | Perform automated cleanup of dates, numbers, whitespace, and character case.
 [[Count rows filter]] | Aggregate data to produce reports and summaries (like in a [spreadsheet pivot table](https://en.wikipedia.org/wiki/Pivot_table)).
