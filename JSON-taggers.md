@@ -1,4 +1,4 @@
-_(For developers)_
+_(For coders)_
 
 A **JSON tagger** is a [JSON](https://en.wikipedia.org/wiki/JSON) specification for adding [HXL hashtags](http://hxlstandard.org) to an untagged dataset.
 
