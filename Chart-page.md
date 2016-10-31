@@ -5,10 +5,12 @@ _[Live demo](https://dev.proxy.hxlstandard.org/data/chart?label_tag=%23date%2Bye
 
 ## Options
 
-**Choose filter column:**
+When the chart first appears, it probably will not display the data you want. To change the display, choose the _Customise_ button near the top right of your screen.
 
-**Choose a tag:**
+**Choose filter column:** if you select a column here, the HXL Proxy will make it available as an interactive filter. For example, if you choose #org, the user will be able to choose a specific organisation to chart, using a drop-down menu.
 
-**Choose column as label:**
+**Choose a tag:** if you select a column here, the HXL Proxy will count the number of times each unique value appears in the column (as with the [[Count rows filter]]) and chart that. Specify this option or _Choose column already containing a count,_ but not both.
 
-**Choose column already containing a count:**
+**Choose column as label:** by default, the HXL Proxy will use the first tagged column as a label for the charts. To choose a different column (e.g. #date), use this field.
+
+**Choose column already containing a count:** if your dataset already contains a numeric column, you can choose it here. Specify this option or __Choose a tag,_ but not both.
