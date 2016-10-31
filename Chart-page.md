@@ -1,0 +1,14 @@
+<img src="http://www.clipular.com/c/5395984993746944.png?k=SLmK49iuUGVa5vsiv-fzLzUbQ_g" alt="Chart page" width="300" align="right"/>
+The **Chart page** allows to you make simple diagrams from the data you generated on the [[Recipe page]]. The goal of this feature isn't to provide full-fledged visualisation and analysis support, but to allow you to generate and share quick-and-dirty visualisations, and to run some sanity checks on your data. The page supports generating a bar graph, column graph, or pie chart from _one_ numeric column in your data, or alternatively, to count rows and chart the number of matches.
+
+_[Live demo](https://dev.proxy.hxlstandard.org/data/chart?label_tag=%23date%2Byear&value_tag=%23affected%2Bdeaths%2Btotal&url=https%3A%2F%2Fdata.hdx.rwlabs.org%2Fdataset%2Fd186cb1c-817c-4e0a-bcb9-e5d96179a3a6%2Fresource%2Fa7357b01-094c-4d89-ae4d-58819199f8ba&tagger-02-header=country+name&tagger-01-header=country+code&tagger-default-tag=date%2Blabel&tagger-02-tag=country%2Bname&header-row=1&tagger-01-tag=country%2Bcode&explode-header-att02=header&rename-newtag03=date%2Byear&rename-oldtag03=date%2Bheader&filter02=explode&sort-tags06=date%2Byear&select-query01-01=country%2Bcode%3Dafg&rename-oldtag04=date%2Bvalue&filter04=rename&filter03=rename&header-row=1&rename-header03=Year&filter01=select&select-query05-01=affected%2Bdeaths%21~%5E%24&rename-header04=Cholera+deaths&rename-newtag04=affected%2Bdeaths%2Btotal&filter05=select&explode-value-att02=value&filter06=sort)_
+
+## Options
+
+**Choose filter column:**
+
+**Choose a tag:**
+
+**Choose column as label:**
+
+**Choose column already containing a count:**
