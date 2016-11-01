@@ -1,3 +1,5 @@
+This page outlines some of the use cases for different filters.
+
 ## Privacy and protection
 
 Use the [[Count rows filter]] to aggregate the data to a higher level (e.g. to the district level) to protect individual privacy.
