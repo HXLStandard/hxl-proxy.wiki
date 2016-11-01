@@ -16,6 +16,7 @@ Goal | Suggestions
 --- | ---
 Extract all activities for a specific organisation. | Use the [[Select rows filter]] to select rows based on values in columns tagged #org.
 Find the total number of organisations active in each district. | Use the [[Deduplicate rows filter]] to select all unique combinations of #adm1 and #org, then use the [[Count rows filter]] to count the number of rows for each #adm1.
+Sum the total number of people in need in each country. | Use the [[Count rows filter]] with #country as the count tag, and #inneed as the aggregation tag. 
 Show only entries from 2014 or later. | Use the [[Select rows filter]] with _#date>=2014_ as the [[row query|row queries]].
 Group data by cluster. | Use the [[Sort rows filter]] with #sector+cluster as the sort key.
 Remove columns that a recipient does not want to see. | Use the [[Cut columns filter]] to remove the columns by hashtag, e.g. #meta+id,#description+internal
