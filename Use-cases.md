@@ -1,0 +1,7 @@
+## Privacy and protection
+
+Use the [[Count rows filter]] to aggregate the data to a higher level (e.g. to the district level) to protect individual privacy.
+
+Use the [[Cut columns filter]] to redact columns with personally-identifiable information (such as #contact+email).
+
+Use the [[Replace data filter]] to redact small data values (e.g. under 5 people).
