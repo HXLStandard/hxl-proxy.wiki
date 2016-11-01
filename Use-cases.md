@@ -1,4 +1,4 @@
-This page outlines some of the use cases for different filters.
+This page introduces sample **use cases** for different [[filters]] and other features of the HXL Proxy.
 
 ## Privacy and protection
 
