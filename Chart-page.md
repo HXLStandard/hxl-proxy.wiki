@@ -19,6 +19,7 @@ When the chart first appears, it probably will not display the data you want. To
 
 ## Use cases
 
+<img src="http://www.clipular.com/c/6001051060928512.png?k=P8Yz3nL8kyJIpP2Wt1s-lYwsT-E" alt="Chart example" width="300" align="right"/>
 Use this page to generate quick overviews of your data, and to share those visualisations with others: just copy the link from the browser address bar, or create a bookmark, and the chart will update whenever your source data does.
 
 Use a **pie chart** to show the relative sizes of a small number things, such as the number of people in need in each sector.
