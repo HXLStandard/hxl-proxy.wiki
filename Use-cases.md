@@ -20,7 +20,6 @@ Sum the total number of people in need in each country. | Use the [[Count rows f
 Show only entries from 2014 or later. | Use the [[Select rows filter]] with _#date>=2014_ as the [[row query|row queries]].
 Group data by cluster. | Use the [[Sort rows filter]] with #sector+cluster as the sort key.
 Remove columns that a recipient does not want to see. | Use the [[Cut columns filter]] to remove the columns by hashtag, e.g. #meta+id,#description+internal
-Add extra information to a dataset, like the total population of each district. | Use the [[Merge columns filter]] to pull the #population column from a second dataset, using (e.g.) #adm1+code as the shared key.
 
 ## Collaboration
 
@@ -45,4 +44,5 @@ Fix spelling variations in district names | Use the [[Merge columns filter]] to 
 Goal | Suggestions
 --- | ---
 Compare data from different countries, where the country is not specified | For each input dataset, use the [[Add column filter]] to add #country+name and #country+code as fixed values to every row before [[merging|Merge columns filter]] or [[appending|Append datasets filter]] the data. A similar approach works for any value left implied in the dataset, including #source, #sector, #org, or even #date.
-Add population data for districts from a different dataset | Ensure that the sources have a shared key, such as a P-code in the #adm1+code column, then use the [[Merge columns filter]] to pull data from other datasets into your source dataset.
+Pull population data for districts from a different dataset | Ensure that the sources have a shared key, such as a P-code in the #adm1+code column, then use the [[Merge columns filter]] to pull data from other datasets into your source dataset.
+Check that the p-codes in a dataset are correct | Use a [[HXL schema|HXL schemas]] and the [[Validation page]] to check the #adm1+code column against values in a separate, master dataset.
