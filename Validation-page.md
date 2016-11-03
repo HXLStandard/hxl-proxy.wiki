@@ -1,5 +1,5 @@
 <img src="http://www.clipular.com/c/6695220553187328.png?k=KtMFrehVGnpoTP6ZVn0yQQny3Ek" alt="Validation page form" width="300" align="right"/>
-The **Validation page** allows you to use a [[HXL schemas|HXL schema]] to check a HXL-tagged dataset automatically and provide interactive feedback.  The default schema is very permissive, but you can create domain-specific schemas that report errors where certain columns (e.g. #activity) are missing, blank, or out of range.
+The **Validation page** allows you to use a [[HXL schema|HXL schemas]] to check a HXL-tagged dataset automatically and provide interactive feedback.  The default schema is very permissive, but you can create domain-specific schemas that report errors where certain columns (e.g. #activity) are missing, blank, or out of range.
 
 ## Options
 
