@@ -6,6 +6,7 @@
   * [[Recipe page]]
     * _[[Filters]]_
   * [[View page]]
+  * [[Save page]]
 * **Visualisation**
   * [[Chart page]]
   * [[Map page]]
