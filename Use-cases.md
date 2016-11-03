@@ -1,4 +1,4 @@
-This page introduces sample **use cases** for different [[filters]] and other features of the HXL Proxy.
+This page introduces sample **use cases** for different [[filters]] and other features of the HXL Proxy. Coders may choose to use [[JSON recipes]] instead of the interactive forms.
 
 ## Privacy and protection
 
