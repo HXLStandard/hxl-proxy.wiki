@@ -2,7 +2,7 @@
 
 The **Map page** creates simple, choropleth (heat) maps based on a column containing p-codes and a column containing numeric values. You can pick both using a simple configuration form (along with the default country). This is not a full-featured mapping service, but rather, a simple way to preview datasets in map form, and to share those previews with others.
 
-If you have individual records (e.g. a 3W activity report) rather than aggregated values, you can use the [[Count filter]] first to aggregate.
+If you have individual records (e.g. a 3W activity report) rather than aggregated values, you can use the [[Count rows filter]] first to aggregate.
 
 The filter takes advantage of a [P-code GitHub repository](https://github.com/HXLStandard/p-codes) that contains GeoJSON files under geographical p-codes, in country folders. You are welcome to use the data in the repository for your own mapping as well.
 
