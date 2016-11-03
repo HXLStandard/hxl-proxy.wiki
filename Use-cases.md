@@ -10,7 +10,7 @@ Redact small numbers of affected people that could identify individuals. | Use t
 Remove data from sensitive sectors (e.g. gender-based violence) before sharing publicly. | Use the [[Select rows filter]] to remove rows based on the value of columns tagged #sector.
 Remove records from an organisation that would prefer not to have its data shared. | Use the [[Select rows filter]] to remove rows based on the value of columns tagged #org.
 
-## Reporting
+## Reporting and visualisation
 
 Goal | Suggestions
 --- | ---
