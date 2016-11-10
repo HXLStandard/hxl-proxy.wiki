@@ -16,6 +16,8 @@ Schema tag | Required | Description | Example
 #valid_value+regex | no | A regular expression pattern that value must match. | ^([0-9])(,[0-9])*$
 #valid_value+list | no | A list of allowed values, separated by "\|". | female\|male
 #valid_value+case | no | A truthy value like "1" if matches for patterns and enumerations should be case-insensitive. | 0
+#valid_value+url | no | The URL of a HXL dataset containing allowed values (possibly thousands of them). Use together with _#valid_value+target_tag_ for the hashtag of the column containing the values. | http://example.org/codes/p-codes.hxl
+#valid_value+target_tag | no | When used together with _#valid_value+url,_ a HXL hashtag pattern for the column containing the allowed values in the external HXL dataset. | #adm1+code
 #valid_severity | no | The severity of the error, for user feedback. Allowed values are "info", "warning", or "error" (the default). | warning
 #description | no | A human-readable description of the error, to provide user feedback. | It is a good idea to include at least one #sector column in a 3W.
 
