@@ -15,11 +15,11 @@ The merge filter is similar to a [SQL "join" command](https://en.wikipedia.org/w
 
 **URL of merge dataset:** (required) the location of the dataset with new values to be added to the original dataset.
 
-**Tags to copy:** (required) a list of one or more [[tag patterns]] for the columns to pull from the merge dataset into the original one.
+**Tags to copy:** (required) a list of one or more [[tag patterns]] for the columns to pull from the merge dataset into the original one. The filter will copy _all_ columns matching the pattern (for example, #population might match columns tagged #population+f, #population+m, #population+total, etc.). If there are no matching columns in the merge dataset, the filter will not add any to the output.
 
 **Shared keys:** (required) a list of one or more [[tag patterns]] for the columns that contain values _in common_ between the two datasets for matching rows (e.g. "meta+id" or "org,sector,date").
 
-**Use existing columns where possible:** if checked, the HXL Proxy will use an existing column in the original dataset rather than creating a new one, _if_ there is a column with the appropriate hashtag. Otherwise, it will always add new columns to the right side of the dataset.
+**Use existing columns where possible:** if checked, the HXL Proxy will use an existing column in the original dataset rather than creating a new one, _if_ there is a column with the appropriate hashtag. Otherwise, it will always add new columns to the right side of the dataset. This works only for the first matching column for each of the patterns specified under the _tags_ option.
 
 **Overwrite existing values:** if checked, and _Use existing columns_ is also checked, the HXL Proxy will replace existing values in the original dataset; otherwise, it will add values only when the field is empty in the original dataset.
 
