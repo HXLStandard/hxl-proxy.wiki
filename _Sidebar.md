@@ -1,4 +1,5 @@
 * **[[Home]]**
+* **[[What's new?|Changes]]**
 * **[[Use cases]]**
 * **Core workflow**
   * [[Source page]]
