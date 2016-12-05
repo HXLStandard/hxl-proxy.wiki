@@ -1,3 +1,5 @@
+_(Not yet updated for the major [[changes]] in version 1.0. New documentation coming soon.)_
+
 <img src="http://www.clipular.com/c/6479225918062592.png?k=eYrS19ZXKkgJwboEdTQLNA787a4" alt="Count rows filter form." width="300" align="right"/>
 The **Count rows filter** aggregates data using one or more columns, counting the number of unique values across the columns, and optionally providing a sum, average, minimum, and maximum value for a related numeric column. 
 
