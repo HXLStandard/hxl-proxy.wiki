@@ -5,6 +5,7 @@ _Note: you can preview newer features before release at the [Beta site](https://
 ### New features
 
 * Added the ability to rearrange and delete filters on the [[Recipe page]].
+* Substantial changes to the [[Count rows filter]], to allow multiple aggregations at once, and allow the user to specify headers and hashtags without needing extra [[Rename column filters|Rename column filter]].
 * Added support for [[JSON recipes]], so that developers can specify sophisticated transformations without going through the forms interface.
 * Added [[row queries]] to the [[Clean data filter]], [[Count rows filter]], [[Deduplicate rows filter]], [[Replace data filter]], and [[Replace data (mapping table) filter]], so that you can apply them selectively to just _part_ of a dataset.
 * The [[Append datasets filter]] now supports multiple datasets in a single step.
