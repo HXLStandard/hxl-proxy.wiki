@@ -2,6 +2,8 @@ _Note: you can preview newer features before release at the [Beta site](https://
 
 ## Version 1.0 (deployed 2016-12-05)
 
+https://proxy.hxlstandard.org
+
 ### New features
 
 * Added the ability to rearrange and delete filters on the [[Recipe page]].
