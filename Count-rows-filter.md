@@ -9,7 +9,7 @@ This filter performs a similar function to a [pivot table](https://en.wikipedia.
 
 **Count values for these hashtags:** a comma-separated list of [[Tag patterns]] to count (leading "#" is optional). For example, "org+name" will count the number of times each organisation name appears, while "org,sector" will count the unique combinations of organisations and sectors/clusters.
 
-**Name and hashtag for count column:** by default, the column containing the generated counts will have the HXL hashtag _#meta+count_ — you can choose a different hashtag (and attributes) here, to avoid adding a separate [[Rename column]] filter later.
+**Name and hashtag for count column:** by default, the column containing the generated counts will have the HXL hashtag _#meta+count_ — you can choose a different hashtag (and attributes) here, to avoid adding a separate [[Rename column filter]] later.
 
 **Optionally include aggregated values for this tag pattern:** while counting, you can also optionally track the sum, minimum, maximum, and average value for a numeric column for each unique combination counted. For example, "affected+refugee" will aggregate the number of refugees into columns with the hashtags _#meta+sum,_ _#meta+min,_ _#meta+max,_ and _#meta+average_ (mean).
 
