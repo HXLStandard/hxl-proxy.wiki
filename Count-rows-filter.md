@@ -1,19 +1,33 @@
 _(Not yet updated for the major [[changes]] in version 1.0. New documentation coming soon.)_
 
-<img src="http://www.clipular.com/c/6479225918062592.png?k=eYrS19ZXKkgJwboEdTQLNA787a4" alt="Count rows filter form." width="300" align="right"/>
+<img src="http://www.clipular.com/c/4548475578744832.png?k=XrNpO9BefHTMFr3UCPEx3X8kNSA" alt="Count rows filter form." width="300" align="right"/>
 The **Count rows filter** aggregates data using one or more columns, counting the number of unique values across the columns, and optionally providing a sum, average, minimum, and maximum value for a related numeric column. 
 
 This filter performs a similar function to a [pivot table](https://en.wikipedia.org/wiki/Pivot_table) in a spreadsheet. It is one of the most commonly-used filters in the HXL Proxy.
 
 ## Options
 
-**Count values for these hashtags:** a comma-separated list of [[Tag patterns]] to count (leading "#" is optional). For example, "org+name" will count the number of times each organisation name appears, while "org,sector" will count the unique combinations of organisations and sectors/clusters.
-
-**Name and hashtag for count column:** by default, the column containing the generated counts will have the HXL hashtag _#meta+count_ — you can choose a different hashtag (and attributes) here, to avoid adding a separate [[Rename column filter]] later.
-
-**Optionally include aggregated values for this tag pattern:** while counting, you can also optionally track the sum, minimum, maximum, and average value for a numeric column for each unique combination counted. For example, "affected+refugee" will aggregate the number of refugees into columns with the hashtags _#meta+sum,_ _#meta+min,_ _#meta+max,_ and _#meta+average_ (mean).
+**Count unique combinations of these hashtags:** a comma-separated list of [[Tag patterns]] to count (leading "#" is optional). For example, "org+name" will count the number of times each organisation name appears, while "org,sector" will count the unique combinations of organisations and sectors/clusters. If you leave this field empty, the filter will calculate totals for the entire dataset.
 
 **Count only rows that match this query:** here you may enter a [[Row query|Row queries]] to restrict the rows counted. For example, if you want to count rows only in the WASH sector, you can use "sector+name=wash".
+
+### Options for each aggregator
+
+Each _aggregator_ produces one column of output. You may add up to 20 aggregators to the filter.
+
+**Aggregate type:** (required) You may choose one of the five aggregate types:
+
+1. _Count_ counts the number of unique combinations of the hashtag patterns specified under "Name and hashtag for count column". This is useful for operations like counting the number of activities for an organisation, sector, or district.
+2. _Sum_ computes the total of the numeric values for a specific column, for each unique hashtag combination. You could use this aggregate, for example, to total the number of people in need for each district.
+3. _Average_ computes the mean value for a specific column, for each unique hashtag combination. You could use this aggregate, for example, to calculate the average number of beneficiaries per activity per district.
+4. _Minimum_ computes the smallest numeric value for a specific column, for each unique hashtag combination.
+5. _Maximum_ computes the largest numeric value for a specific column, for each unique hashtag combination
+
+**Source column:** (required for all aggregates except _Count_) A [[tag pattern|Tag patterns]] for a column containing numeric values, e.g. "#affected".
+
+**Output column header:** The text header to include at the top of the column containing the aggregate, e.g. "Total affected".
+
+**Output column hashtag:** (required) The HXL hashtag and attributes to include at the top of the column containing the aggregate, e.g. "#affected+total".
 
 ## Typical use cases
 
