@@ -1,4 +1,4 @@
-<img src="http://www.clipular.com/c/5145342874222592.png?k=dRrqB2dUItN_2s8e6Yw1E3hKhcg" alt="HXL Proxy Recipe page" width="300" align="right"/>
+<img src="http://www.clipular.com/c/5652087449059328.png?k=Igl09xv5F9t7eipsugSxHKfiIFw" alt="HXL Proxy Recipe page" width="300" align="right"/>
 The **Recipe page** is the heart of the HXL Proxy. Here, you define a series of steps ([[Filters]]) to transform the data into a different state: for example, you might add or remove columns, change the general shape of the data, produce a report (similar to a pivot table), automatically clean dates and numbers, replace text, and many other steps.
 
 In the typical workflow, you arrive here from the [[Source page]] or [[Tagger page]].
@@ -14,6 +14,8 @@ _[Live demo](https://proxy.hxlstandard.org/data/edit?filter01=explode&explode-he
 **Never cache:** show changes in the source data instantly. See the [[Caching]] article for details.
 
 **Download filename:** specify a basename for downloadable data. For example, if you enter "survey-data" as the value, the download filename for CSV data will be "survey-data.csv" and the download filename for JSON data will be "survey-data.json". 
+
+**Max rows:** limit the number of rows that the HXL Proxy will return for a dataset (useful for previews, avoiding DoS attacks, etc.).
 
 ## Filters
 
