@@ -1,5 +1,3 @@
-_(Not yet updated for the major [[changes]] in version 1.0. New documentation coming soon.)_
-
 <img src="http://www.clipular.com/c/4548475578744832.png?k=XrNpO9BefHTMFr3UCPEx3X8kNSA" alt="Count rows filter form." width="300" align="right"/>
 The **Count rows filter** aggregates data using one or more columns, counting the number of unique values across the columns, and optionally providing a sum, average, minimum, and maximum value for a related numeric column. 
 
@@ -37,13 +35,13 @@ You can use this filter to anonymise data by aggregating it (e.g. starting with 
 
 You can use this filter for quality control (e.g. counting the number of times each organisation name appears, and looking for obvious misspellings).
 
-## Example
+## Examples
 
 ### Input data
 
 (Usually the input dataset would be much larger.)
 
-\#org | \#sector | \#adm1+name | \#adm1+code | \#targeted
+\#org | \#sector | \#adm1+name | \#adm1+code | \#reached
 --- | --- | --- | --- | ---
 UNICEF | Education | Coast | X001 | 5000
 Save the Children | Education | Plains | X002 | 300
@@ -52,28 +50,41 @@ UNICEF | Protection | Plains | X002 | 8000
 
 ### Aggregated data
 
-Counting "org":
+#### Counting activities by organisation
 
-\#org | #meta+count
+Unique hashtags: #org<br/>
+Aggregator: _Count_<br/>
+Output column hashtag: #output+activities
+
+\#org | #output+activities
 --- | ---
 IOM | 1
 Save the Children | 1
 UNICEF | 2
 
-Counting "org,sector":
+#### Counting activities by organisation and sector
 
-\#org | \#sector | \#meta+count
+Unique hashtags: #org,#sector<br/>
+Aggregator: _Count_<br/>
+Output column hashtag: #output+activities
+
+\#org | \#sector | \#output+activities
 --- | --- | ---
 IOM | CCCM | 1
 Save the Children | Education | 1
 UNICEF | Education | 1
 UNICEF | Protection | 1
 
-Counting "adm1+name" and aggregating "targeted":
+#### Calculating people reached by district
 
-\#adm1+name | \#meta+count | \#meta+sum | \#meta+min | \#meta+max | \#meta+average
---- | --- | --- | --- | --- | ---
-Coast | 2 | 6500 | 1500 | 5000 | 3250
-Plains | 2 | 8300 | 300 | 8000 | 4150
+Unique hashtags: #adm1+name<br/>
+Aggregator: _Sum_<br/>
+Source column: #reached<br/>
+Output column hashtag: #reached+total
+
+\#adm1+name | \#reached+total
+--- | --- 
+Coast | 6500
+Plains | 8300
 
 
