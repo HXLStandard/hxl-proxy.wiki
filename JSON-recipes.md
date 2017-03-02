@@ -79,15 +79,16 @@ queries | no | A [[row query|Row queries]] or list of row queries to filter rows
 
 ```
 { "filter": "count",
-  "patterns": "adm1+name,org" }
+  "patterns": "adm1+name,org",
+  "aggregators": "sum(#targeted) as Total targeted#targeted#total",
+  "queries": "sector=WASH'  }
 ```
 
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "count"
 patterns | yes | [[Tag patterns]] for the rows to count (list, or single string with patterns comma-separated). | "adm1,org"
-aggregate_pattern | no | Tag pattern for a column to aggregate (sum, max, min, average). | "affected"
-count_spec | no | Hashtag (and attributes) for the count column, instead of _#meta+count_ | "#affected+total"
+aggregators | no | A single string or list of strings describing [[aggregators|Aggregators]]. If omitted, the filter will use the aggregator "count() as Count#meta+count" by default, simply counting unique combinations of patterns. | "sum(#targeted)"
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be counted (ignore any that don't match at least one query). | "sector=wash"
 
 ### [[Deduplicate rows filter]] properties
