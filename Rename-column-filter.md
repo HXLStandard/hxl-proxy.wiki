@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/5058862810136576.png?k=YwhJ5GP-6iP612aoidIHcadEKPE" alt="Rename column filter form" width="300" align="right"/>
+
 The **Rename column filter** on the [[Recipe page]] allows you to change the hashtag and header text for columns that match a [[tag pattern|tag patterns]].
 
 This filter is especially common after complex filters like the [[Count rows filter]] or [[Explode data filter]], for cleaning up the newly-generated columns.

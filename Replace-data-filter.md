@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/5650527170068480.png?k=fPI5UjovBu5KK_RtX257P1HO-90" alt="Replace data filter" width="300" align="right"/>
+
 The **Replace data filter** allows you to replace a string or [regular expression](https://docs.python.org/3/library/re.html) either throughout your dataset or in specific columns and rows.
 
 If you need to make a lot of replacements, it may make sense to use the [[Replace data (mapping table) filter]] instead, so that you have an external [[Replacement map|Replacement maps]].

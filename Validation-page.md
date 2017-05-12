@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/6695220553187328.png?k=KtMFrehVGnpoTP6ZVn0yQQny3Ek" alt="Validation page form" width="300" align="right"/>
+
 The **Validation page** allows you to use a [[HXL schema|HXL schemas]] to check a HXL-tagged dataset automatically and provide interactive feedback.  The default schema is very permissive, but you can create domain-specific schemas that report errors where certain columns (e.g. #activity) are missing, blank, or out of range.
 
 ## Options
@@ -16,6 +17,7 @@ The **main screen** (pictured above) gives an overview of the different _categor
 ### Drill-down screen
 
 <img src="http://www.clipular.com/c/6355718320160768.png?k=JyowUT5gv9cvNOIKA_CRXHChbp0" alt="Error drill-down screen" width="150" align="right"/>
+
 The **drill-down** screen lists all instances of a category of error, warning, or information message. For each one, you can see the row number, the column's hashtag, and the value that appeared in the dataset. You can select the row number to see the error in context on the [[View page]].
 
 

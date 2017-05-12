@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/6516987270529024.png?k=Qpko9rpG_b1n81Sb9Xui4JJ-slc" alt="Cut columns filter form." width="300" align="right"/>
+
 The **Cut columns filter** removes columns from a HXL dataset based on a whitelist or blacklist of [[Tag patterns]].
 
 ## Options

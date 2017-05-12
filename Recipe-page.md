@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/5652087449059328.png?k=Igl09xv5F9t7eipsugSxHKfiIFw" alt="HXL Proxy Recipe page" width="300" align="right"/>
+
 The **Recipe page** is the heart of the HXL Proxy. Here, you define a series of steps ([[Filters]]) to transform the data into a different state: for example, you might add or remove columns, change the general shape of the data, produce a report (similar to a pivot table), automatically clean dates and numbers, replace text, and many other steps.
 
 In the typical workflow, you arrive here from the [[Source page]] or [[Tagger page]].

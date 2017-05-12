@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/6139640593776640.png?k=rh06r1e3vzkicGustlwNPdAHb6g" alt="Append datasets filter form." width="300" align="right"/>
+
 The **Append datasets filter** on the [[Recipe page]] lets you combine multiple datasets of the (roughly) same type to make a longer dataset. This filter is especially useful when several different organisations are collecting data (e.g. for a 3W or assessment), and you need to combine their separate datasets into a single master dataset.
 
 The current dataset (the one you chose on the [[Source page]], with any transformations from previous recipe steps) is the master template. The datasets you choose here will be appended, with columns rearranged to the same order as in the master. If any columns from the master are missing in the appended datasets, they'll simply be left blank.

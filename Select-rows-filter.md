@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/4712541880320000.png?k=d5oI_HjWcKK8KFOd8f0IraG05gg" alt="Select rows filter form" width="300" align="right"/>
+
 The **Select rows filter** on the [[Recipe page]] allows you to filter rows out of a dataset based on [[row queries]]. For example, you can include only the rows where the #org is "UNICEF" or where the #sector is "WASH".  
 
 Multiple queries count as a logical _OR_ — a row will be included (or excluded, if inverted) if it matches _any_ of the row queries. If you want a logical _AND,_ include a second _Select rows filter_ with more row queries.

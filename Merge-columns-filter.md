@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/5675150888665088.png?k=8k8fYkDgO3Wc_90ffSQ3CIZYBKM" alt="Merge columns filter form" width="300" align="right"/>
+
 The **Merge columns filter** on the [[Recipe page]] allows you to combine columns from multiple datasets. For example, you can take a 3W report and add population data from a different dataset that uses the same geographical codes.
 
 There are two main concepts for merging:

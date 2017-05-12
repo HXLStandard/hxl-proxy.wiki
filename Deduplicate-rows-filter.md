@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/5752444328083456.png?k=AqnTHMk1Gr-xDy3dxVzNYAmn7YM" alt="Deduplicate rows filter form" width="300" align="right"/>
+
 The **Deduplicate rows filter** removes duplicated rows from a HXL dataset. By default, the filter looks for rows where _all_ tagged columns have identical values, but you can specify a specific set of columns to look at instead (ignoring the rest). The filter will keep the _first_ instance of each duplicated column (use a [[Sort rows filter]] first to change the order of the rows if necessary, e.g. sorting by date).
 
 ## Options

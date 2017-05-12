@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/4700861825810432.png?k=UzYPtdbQ2Dvd11VEEhmdHtFxMm8" alt="Sort rows filter form" width="300" align="right"/>
+
 The **Sort rows filter** on the [[Recipe page]] allows you to sort a dataset using specific columns (or all columns) as sort keys.
 
 _WARNING: unlike most [[Filters]], the *Sort rows* filter requires reading the entire dataset into memory at once, so it may timeout on very large datasets (hundreds of thousands of rows)._

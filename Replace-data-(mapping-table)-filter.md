@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/6275593356443648.png?k=LbhhfEahgZqEv307EWu1VBW4G20" alt="Replace data (mapping table) filter form" width="300" align="right"/>
+
 The **Replace data (mapping table) filter** is similar to the [[Replace data filter]], except that it uses an external [[replacement map|Replacement maps]] to make multiple text replacements in a single step.
 
 See [[Replacement maps]] for details of replacement functionality.

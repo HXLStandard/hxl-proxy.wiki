@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/5699207000489984.png?k=vBbvS3e6vG-qa77RSaG7ujnoQUA" alt="Explode data filter form" width="300" align="right"/>
+
 The **Explode data filter** on the [[Recipe page]] allows you to convert a _wide_ dataset (e.g. time series) to a _narrow_ dataset (suitable for visualisations and databases), similar to the ["reshape" command](http://had.co.nz/reshape/) in the R language. For background information, see the Wikipedia article "[Wide and narrow data](https://en.wikipedia.org/wiki/Wide_and_narrow_data)."
 
 The command looks for the HXL _+label_ attribute. Every column where the _+label_ attribute appears in the input ("wide") data appears will generate a new row in the output ("narrow") data, with the column header as one of the values. The output columns will have the _+label_ attribute removed, and new _+header_ and _+value_ attributes added. 
