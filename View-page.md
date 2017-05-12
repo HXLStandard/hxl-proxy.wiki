@@ -1,5 +1,5 @@
 <img src="http://www.clipular.com/c/6469791653298176.png?k=F6Yl5PR6-JHb2nXsP2lkyMLZWwc" alt="HXL Proxy View page" width="300" align="right"/>
-The HXL Proxy's **View page** shows the first 5,000 lines of transformed data, along with download links for machine-readable data in CSV (spreadsheet) and [[JSON|JSON data format]] formats. (See Downloading for more information on the machine-readable formats.)
+The HXL Proxy's *View page* shows the first 5,000 lines of transformed data, along with download links for machine-readable data in CSV (spreadsheet) and [[JSON|JSON data format]] formats. (See [[Downloading]] for more information on the machine-readable formats.)
 
 This page is the final step of the normal HXL Proxy interactive workflow, after the [[Recipe page]]. 
 
