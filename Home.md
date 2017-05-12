@@ -1,5 +1,5 @@
 <img src="http://www.clipular.com/c/6473600098107392.png?k=IyUO4urbBhPKQ7aI5MB3oDvEIHE" alt="HXL Proxy screenshot." width="300" align="right"/>
-Welcome to the **[HXL Proxy](https://proxy.hxlstandard.org)**, a tool for cleaning, transforming, merging, and validating data tagged using the [Humanitarian Exchange Language](http://hxlstandard.org) (HXL) standard. 
+Welcome to the *[HXL Proxy](https://proxy.hxlstandard.org)*, a tool for cleaning, transforming, merging, and validating data tagged using the [Humanitarian Exchange Language](http://hxlstandard.org) (HXL) standard. 
 
 The HXL Proxy lets you perform many operations that would normally require a database, even when the datasets are distributed across the Web and cloud services. 
 
