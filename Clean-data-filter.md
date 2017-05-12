@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/6276148824899584.png?k=j3Dc0AUFPiag4LyJkHdhGK2PhTk" alt="Clean Data filter form." width="300" align="right"/>
+
 The **Clean data filter** on the [[Recipe page]] automatically fixes small formatting inconsistencies with dates, numbers, character case, and whitespace.
 
 ## Options
