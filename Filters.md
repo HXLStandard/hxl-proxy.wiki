@@ -13,6 +13,7 @@ Filter | Description
 [[Cut columns filter]] | Remove columns from a dataset. In [[JSON recipes]], this is available as two separate filters: _with_columns_ and _without_columns_
 [[Deduplicate rows filter]] | Remove duplicate rows from a dataset.
 [[Explode data filter]] | Normalise data by converting ["wide" data](https://en.wikipedia.org/wiki/Wide_and_narrow_data#Wide) (e.g. time series) to ["narrow" data](https://en.wikipedia.org/wiki/Wide_and_narrow_data#Narrow) (similar to the [R "reshape" command](http://had.co.nz/reshape/)).
+[[Fill data filter]] | Fill empty cells with previous values in a column.
 [[Merge columns filter]] | Combine data from multiple datasets (similar to a [SQL "join"](https://en.wikipedia.org/wiki/Join_(SQL))).
 [[Rename column filter]] | Change the hashtags and headers on a dataset column. In [[JSON recipes]], this is available as the _rename_columns_ filter (plural), and allows renaming multiple columns in a single operation.
 [[Replace data filter]] | Replace data selectively, using string or regular expression patterns.
