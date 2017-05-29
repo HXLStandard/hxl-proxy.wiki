@@ -116,6 +116,20 @@ filter | yes | The filter type | Always "explode"
 header_attribute | no | The attribute to add for the former header (instead of "+header"). | "age"
 value_attribute | no | The attribute to add for the former dataset value (instead of "+value"). | "total"
 
+### [[Fill data filter]] properties
+
+```
+{ "filter": "fill",
+  "pattern": "#affected",
+  "queries": "sector=wash"}
+```
+
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "fill"
+pattern | no | A [[tag pattern|Tag patterns]] matching the column(s) that should be filled (if omitted, fill all). | "#affected"
+queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be ignored during filling. | "sector=wash"
+
 ### [[Merge columns filter]] properties
 
 ```
