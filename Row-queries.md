@@ -21,6 +21,7 @@ Operator | Description | Example
 \>= | The content of the column is numerically or lexically great than or equal to the value provided. | contact+name\>=m
 ~ | The content of the column matches the [regular expression](https://docs.python.org/2/howto/regex.html) provided. | activity.name~vaccination
 !~ | The content of the column does _not_ match the regular expression provided. | status!~^(planned\|completed)$
+is | The content matches a condition. Currently available conditions are "empty", "not empty", "number", "not number", "date", and "not date". | #affected is not empty
 
 ## Notes
 
