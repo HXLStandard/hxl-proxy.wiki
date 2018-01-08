@@ -26,6 +26,12 @@ A dataset is inconsistent in the way it represents organisation names, sometimes
 
 A dataset contains dates in several different formats, copy-pasted from different sources, so that May 31, 2015 can appear as "31/5/2015", "May 31, 2015", "5/31/15", etc.  Use the _Normalise dates_ filter to change all values in _#date_ columns to ISO 8601 format (e.g. "2015-05-31") for easier sorting, analysis, and visualisation.
 
+You want to roll dates up to the nearest week, month, or year, before using the [[Count rows filter]] to generate a report. Enter _#date_ (or something more specific) in the "Standardise dates" field, and a [strftime](http://en.cppreference.com/w/c/chrono/strftime) format string in the "Date format" field. Sample format strings:
+
+- "%Y" — round the date up to the year, e.g. "2018"
+- "%Y-m" — round the date up to the month, e.g. "2018-01"
+- "%Y-W%V" — round the date up to the ISO week, e.g. "2018-W03".
+
 ## Example
 
 This example shows the _Normalise dates_ option.
