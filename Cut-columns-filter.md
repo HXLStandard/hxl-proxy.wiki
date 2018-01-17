@@ -25,7 +25,7 @@ Simplify datasets by removing any columns without HXL hashtags (typically for in
 ### Before
 
 \#org | \#sector | \#adm1+name | \#contact+email
---- | --- | --- | --- | ---
+--- | --- | --- | ---
 UNICEF | Education | Coast | joanie@example.org
 Save the Children | Education | Plains | aisha@example.org
 IOM | CCCM | Coast | xian@example.org
@@ -36,7 +36,7 @@ UNICEF | Protection | Plains | jose@example.org
 With blacklist "contact":
 
 \#org | \#sector | \#adm1+name
---- | --- | --- | --- | ---
+--- | --- | ---
 UNICEF | Education | Coast
 Save the Children | Education | Plains
 IOM | CCCM | Coast
@@ -45,7 +45,7 @@ UNICEF | Protection | Plains
 With whitelist "org,contact":
 
 \#org | \#contact+email
---- | --- | --- | --- | ---
+--- | ---
 UNICEF | joanie@example.org
 Save the Children | aisha@example.org
 IOM | xian@example.org
