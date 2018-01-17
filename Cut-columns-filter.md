@@ -1,4 +1,4 @@
-<img src="http://www.clipular.com/c/6516987270529024.png?k=Qpko9rpG_b1n81Sb9Xui4JJ-slc" alt="Cut columns filter form." width="300" align="right"/>
+<img src="http://www.clipular.com/c/4733692198256640.png?k=ffV2nZ24VE6neWxqiQouPWwIMrQ" alt="Cut columns filter form." width="300" align="right"/>
 
 The **Cut columns filter** removes columns from a HXL dataset based on a whitelist or blacklist of [[Tag patterns]].
 
@@ -6,7 +6,9 @@ The **Cut columns filter** removes columns from a HXL dataset based on a whiteli
 
 **Whitelist:** include only columns that _match_ these [[tag patterns|Tag patterns]].
 
-**Blacklist** include only columns that _don't match_ these tag patterns.
+**Blacklist:** include only columns that _don't match_ these tag patterns.
+
+**Remove columns without HXL hashtags:** if any columns are untagged, remove them from the output data.
 
 ## Typical use cases
 
@@ -15,6 +17,8 @@ Remove sensitive data, such as personally-identifiable information. For example,
 Remove data that's not relevant to the audience, such as an internal database identifier.
 
 Remove extra columns added during a previous filter step in a [[recipe|Recipe page]]. For example, you can remove some of the "#meta" columns added by the [[Count rows filter]].
+
+Simplify datasets by removing any columns without HXL hashtags (typically for internal use only).
 
 ## Examples
 
