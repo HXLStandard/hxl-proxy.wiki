@@ -247,6 +247,7 @@ Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "without_columns"
 blacklist | yes | [[Tag patterns]] for the columns to exclude. | "contact+email"
+skip_untagged | no | also remove all columns without HXL hashtags. | True
 
 ### Without rows filter properties
 
