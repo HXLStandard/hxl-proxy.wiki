@@ -71,8 +71,9 @@ whitespace | no | [[Tag patterns]] for columns that will have whitespace normali
 upper | no | Tag patterns for columns that will be converted to all upper case. | "adm1+code,adm2+code"
 lower | no | Tag patterns for columns that will be converted to all lower case. | ["sector+code", "subsector+code"]
 date | no | Tag patterns for columns that will have dates normalised. | "date"
-date_format | no | [strftime](http://en.cppreference.com/w/c/chrono/strftime) format string for output dates. | %Y-%m-%d (default).
+date_format | no | [strftime](http://en.cppreference.com/w/c/chrono/strftime) format string for output dates. | "%Y-%m-%d" (ISO 8601 date, e.g. "2018-01-05").
 number | no | Tag patterns for columns that will have numbers normalised. | "inneed,affected,population"
+number_format | no | [printf-style format string](https://docs.python.org/3/library/string.html#formatspec) for output numbers. Do _not_ include a leading "%" | "0.2f" (two decimal places, e.g. 3.00).
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be cleaned. | "sector=wash"
 
 
