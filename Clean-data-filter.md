@@ -1,4 +1,4 @@
-<img src="http://www.clipular.com/c/6276148824899584.png?k=j3Dc0AUFPiag4LyJkHdhGK2PhTk" alt="Clean Data filter form." width="300" align="right"/>
+<img src="http://www.clipular.com/c/4577373843619840.png?k=qdVpyxktMr4R7nYh-z2SyG_CZic" alt="Clean Data filter form." width="300" align="right"/>
 
 The **Clean data filter** on the [[Recipe page]] automatically fixes small formatting inconsistencies with dates, numbers, character case, and whitespace.
 
@@ -17,6 +17,8 @@ Each of the options takes a list of [[Tag patterns]], separated by commas, like 
 **Date format:** (applies only if tags supplied for _Standardise dates._). A [strftime](http://en.cppreference.com/w/c/chrono/strftime) format string for dates, such as "%Y/%m" to generate dates like "2016/03". If you leave this blank, you will get dates in YYYY-MM-DD format ("%Y-%m-%d"), which is what you should normally use.
 
 **Standardise numbers:** attempt to convert any numbers found in the matching column(s) to machine-readable format, so that (for example) "2, 000" becomes "2000".  If the HXL Proxy cannot convert the number, it leaves the original contents unchanged.
+
+**Number format:** (applies only if tags supplied for _Standardise numbers._) A [printf]() format string for numbers, excluding the leading "%", such as "0.2f" for two decimal places, or "d" for integers. Use for rounding numbers, adding leading zeros, etc. The exact string supported are documented in the [Format Specification Mini-Language](https://docs.python.org/3.4/library/string.html#formatspec)
 
 **Clean data only in rows matching this query:** skip cleaning in any rows that don't match this [[row query|Row queries]]. For example, the row query "org=unicef" would perform the cleaning only where the _#org_ column had the value "unicef" (case-insensitive).
 
