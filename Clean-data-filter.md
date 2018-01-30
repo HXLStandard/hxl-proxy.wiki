@@ -14,11 +14,11 @@ Each of the options takes a list of [[Tag patterns]], separated by commas, like 
 
 **Standardise dates:** attempt to convert any dates found in the matching column(s) to standard ISO 8601 date format YYYY-MM-DD, so that (for example) "5/13/16" becomes "2016-05-13" (see _Date format_ below if you want to change the default). If the HXL Proxy cannot convert the date, it leaves the original contents unchanged. **Note:** some dates, such as "5/6/2013", are ambiguous ("2013-05-06" or "2013-06-05"?). The HXL Proxy will take its best guess, but it is best to review the data afterwards.
 
-**Date format:** (applies only if tags supplied for _Standardise dates._). A [strftime](http://en.cppreference.com/w/c/chrono/strftime) format string for dates, such as "%Y/%m" to generate dates like "2016/03". If you leave this blank, you will get dates in YYYY-MM-DD format ("%Y-%m-%d"), which is what you should normally use.
+**Date format:** (applies only if tags supplied for _Standardise dates._). A [strftime](http://en.cppreference.com/w/c/chrono/strftime) format string for dates, such as ``%Y/%m`` to generate dates like "2016/03". If you leave this blank, you will get dates in YYYY-MM-DD format ("%Y-%m-%d"), which is what you should normally use.
 
 **Standardise numbers:** attempt to convert any numbers found in the matching column(s) to machine-readable format, so that (for example) "2, 000" becomes "2000".  If the HXL Proxy cannot convert the number, it leaves the original contents unchanged.
 
-**Number format:** (applies only if tags supplied for _Standardise numbers._) A [printf]() format string for numbers, excluding the leading "%", such as "0.2f" for two decimal places, or "d" for integers. Use for rounding numbers, adding leading zeros, etc. The exact string supported are documented in the [Format Specification Mini-Language](https://docs.python.org/3.4/library/string.html#formatspec)
+**Number format:** (applies only if tags supplied for _Standardise numbers._) A [printf]() format string for numbers, excluding the leading "%", such as ``0.2f`` for two decimal places. Use for rounding numbers, adding leading zeros, etc. The exact string supported are documented in the [Format Specification Mini-Language](https://docs.python.org/3.4/library/string.html#formatspec) Note that using "d" to round an floating-point will fail, and result in no cleaning; the correct format string to round to zero (or more) decimal places is ``.0f``
 
 **Clean data only in rows matching this query:** skip cleaning in any rows that don't match this [[row query|Row queries]]. For example, the row query "org=unicef" would perform the cleaning only where the _#org_ column had the value "unicef" (case-insensitive).
 
