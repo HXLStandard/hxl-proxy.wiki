@@ -7,7 +7,7 @@ The HXL Proxy's **Tagger page** opens automatically when you choose a data sourc
 
 When you are done tagging, the HXL Proxy will take you to the [[Recipe page]].
 
-_[Live demo](https://proxy.hxlstandard.org/data/tagger?url=https%3A//data.hdx.rwlabs.org/dataset/d1154122-e7c1-4623-9313-bdf358ebb32b/resource/a7268861-3c49-43d5-8e5e-dd07112e3f4a)_
+_[Live demo](https://proxy.hxlstandard.org/data/tagger?url=https%3A//data.humdata.org/dataset/d1154122-e7c1-4623-9313-bdf358ebb32b/resource/a7268861-3c49-43d5-8e5e-dd07112e3f4a)_
 
 ## Selecting the last header row
 

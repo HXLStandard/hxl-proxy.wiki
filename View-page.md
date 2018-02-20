@@ -4,7 +4,7 @@ The HXL Proxy's **View page** shows the first 5,000 lines of transformed data, a
 
 This page is the final step of the normal HXL Proxy interactive workflow, after the [[Recipe page]]. 
 
-_[Live demo](https://proxy.hxlstandard.org/data?select-query04-01=affected%3E100&rename-header03=Number+of+people+affected&filter01=explode&rename-header02=Year&tagger-default-tag=%23affected%2Blabel&rename-oldtag03=affected%2Bvalue&filter03=rename&url=https%3A//data.hdx.rwlabs.org/dataset/d1154122-e7c1-4623-9313-bdf358ebb32b/resource/a7268861-3c49-43d5-8e5e-dd07112e3f4a&filter02=rename&filter04=select&header-row=1&explode-header-att01=header&explode-value-att01=value&tagger-01-header=country+code&tagger-02-tag=%23country%2Bname&rename-oldtag02=affected%2Bheader&rename-newtag02=date%2Byear&tagger-01-tag=%23country%2Bcode&tagger-match-all=on&tagger-02-header=country+name&rename-newtag03=affected)_
+_[Live demo](https://proxy.hxlstandard.org/data?select-query04-01=affected%3E100&rename-header03=Number+of+people+affected&filter01=explode&rename-header02=Year&tagger-default-tag=%23affected%2Blabel&rename-oldtag03=affected%2Bvalue&filter03=rename&url=https%3A//data.humdata.org/dataset/d1154122-e7c1-4623-9313-bdf358ebb32b/resource/a7268861-3c49-43d5-8e5e-dd07112e3f4a&filter02=rename&filter04=select&header-row=1&explode-header-att01=header&explode-value-att01=value&tagger-01-header=country+code&tagger-02-tag=%23country%2Bname&rename-oldtag02=affected%2Bheader&rename-newtag02=date%2Byear&tagger-01-tag=%23country%2Bcode&tagger-match-all=on&tagger-02-header=country+name&rename-newtag03=affected)_
 
 ## Next steps
 

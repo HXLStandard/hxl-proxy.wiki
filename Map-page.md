@@ -6,7 +6,7 @@ If you have individual records (e.g. a 3W activity report) rather than aggregate
 
 The filter takes advantage of a [P-code GitHub repository](https://github.com/HXLStandard/p-codes) that contains GeoJSON files under geographical p-codes, in country folders. You are welcome to use the data in the repository for your own mapping as well.
 
-_[Live example](https://proxy.hxlstandard.org/data/map?default_country=GIN&pcode_tag=%23adm2%2Bcode&value_tag=%23meta%2Bcount&url=https%3A%2F%2Fdata.hdx.rwlabs.org%2Fdataset%2F417c7202-fe32-4f60-b54b-d06d4d6e18c1%2Fresource%2F3ee593d4-d7aa-4c7a-8c2c-5e5fd192bb45&filter01=count&count-tags01=adm2%2Bname%2Cadm2%2Bcode)_
+_[Live example](https://proxy.hxlstandard.org/data/map?default_country=GIN&pcode_tag=%23adm2%2Bcode&value_tag=%23meta%2Bcount&url=https%3A%2F%2Fdata.humdata.org%2Fdataset%2F417c7202-fe32-4f60-b54b-d06d4d6e18c1%2Fresource%2F3ee593d4-d7aa-4c7a-8c2c-5e5fd192bb45&filter01=count&count-tags01=adm2%2Bname%2Cadm2%2Bcode)_
 
 ## Options
 
