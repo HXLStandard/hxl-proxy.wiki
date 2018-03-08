@@ -92,7 +92,7 @@ Property | Required | Description | Example
 filter | yes | The filter type | Always "count"
 patterns | yes | [[Tag patterns]] for the rows to count (list, or single string with patterns comma-separated). | "adm1,org"
 aggregators | no | A single string or list of strings describing [[aggregators|Aggregators]]. If omitted, the filter will use the aggregator "count() as Count#meta+count" by default, simply counting unique combinations of patterns. | "sum(#targeted)"
-queries | no | A list of one or more [[row query|Row queries]] to filter rows that will be counted (ignore any that don't match at least one query). | "sector=wash"
+queries | no | A list of one or more [[Row queries]] to filter rows that will be counted (ignore any that don't match at least one query). | "sector=wash"
 
 ### [[Deduplicate rows filter]] properties
 
