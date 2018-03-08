@@ -1,4 +1,4 @@
-<img src="http://www.clipular.com/c/4577373843619840.png?k=qdVpyxktMr4R7nYh-z2SyG_CZic" alt="Clean Data filter form." width="300" align="right"/>
+<img src="http://www.clipular.com/c/5619929945210880.png?k=sjUNkE18izAjr0Z2m2gGdGnOe5g" alt="Clean Data filter form." width="300" align="right"/>
 
 The **Clean data filter** on the [[Recipe page]] automatically fixes small formatting inconsistencies with dates, numbers, character case, and whitespace.
 
@@ -7,6 +7,8 @@ The **Clean data filter** on the [[Recipe page]] automatically fixes small forma
 Each of the options takes a list of [[Tag patterns]], separated by commas, like "sector-code,subsector". The hash sign "#" is optional.
 
 **Normalise whitespace:** clean the whitespace in the matching columns. Removes any leading and trailing whitespace, and converts all internal whitespace (spaces, tabs, newlines, etc.) to a single space, so that (for example) " Food   Security " becomes "Food Security".
+
+**Standardise lat/lon:** attempt to parse any latitude and longitude values in columns identified by the hashtag provided (_#geo_ is a good choice) and standardise them into a decimal format. Will operate only if the attribute _+lat_, _+lon_, or _+coord_ is present in the actual column (doesn't need to be in the pattern).
 
 **Convert to uppercase:** convert the matching column(s) to uppercase, so that (for example) "WaSH" becomes "WASH".
 
