@@ -74,6 +74,7 @@ date | no | Tag patterns for columns that will have dates normalised. | "date"
 date_format | no | [strftime](http://en.cppreference.com/w/c/chrono/strftime) format string for output dates. | "%Y-%m-%d" (ISO 8601 date, e.g. "2018-01-05").
 number | no | Tag patterns for columns that will have numbers normalised. | "inneed,affected,population"
 number_format | no | [printf-style format string](https://docs.python.org/3/library/string.html#formatspec) for output numbers. Do _not_ include a leading "%" | "0.2f" (two decimal places, e.g. 3.00).
+latlon | no | Tag patterns for columns that will have lat/lon normalised. The attributes +lat, +lon, and +coord will control the normalisation type. | "geo"
 queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be cleaned. | "sector=wash"
 
 
@@ -91,7 +92,7 @@ Property | Required | Description | Example
 filter | yes | The filter type | Always "count"
 patterns | yes | [[Tag patterns]] for the rows to count (list, or single string with patterns comma-separated). | "adm1,org"
 aggregators | no | A single string or list of strings describing [[aggregators|Aggregators]]. If omitted, the filter will use the aggregator "count() as Count#meta+count" by default, simply counting unique combinations of patterns. | "sum(#targeted)"
-queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be counted (ignore any that don't match at least one query). | "sector=wash"
+queries | no | A list of one or more [[row query|Row queries]] to filter rows that will be counted (ignore any that don't match at least one query). | "sector=wash"
 
 ### [[Deduplicate rows filter]] properties
 
