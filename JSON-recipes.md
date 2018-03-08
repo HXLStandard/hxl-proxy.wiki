@@ -43,7 +43,7 @@ Property | Required | Description | Example
 filter | yes | The filter type | always "append"
 append_source | yes | The URL (or [[JSON data source|JSON data sources]]) for the dataset to append | "http://example.org/data.csv"
 add_columns | no |If true, include columns that are in the _append_source_ but not the original (default False). | True
-queries | no |A [[row query|Row queries]] or list of row queries to filter rows added from the _append_source_ | "date>2010"
+queries | no |One or more [[Row queries]] to filter rows added from the _append_source_ | "date>2010"
 
 ### Cache filter properties
 
@@ -75,7 +75,7 @@ date_format | no | [strftime](http://en.cppreference.com/w/c/chrono/strftime) fo
 number | no | Tag patterns for columns that will have numbers normalised. | "inneed,affected,population"
 number_format | no | [printf-style format string](https://docs.python.org/3/library/string.html#formatspec) for output numbers. Do _not_ include a leading "%" | "0.2f" (two decimal places, e.g. 3.00).
 latlon | no | Tag patterns for columns that will have lat/lon normalised. The attributes +lat, +lon, and +coord will control the normalisation type. | "geo"
-queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be cleaned. | "sector=wash"
+queries | no | One or more [[Row queries]] to filter rows that will be cleaned. | "sector=wash"
 
 
 ### [[Count rows filter]] properties
@@ -92,7 +92,7 @@ Property | Required | Description | Example
 filter | yes | The filter type | Always "count"
 patterns | yes | [[Tag patterns]] for the rows to count (list, or single string with patterns comma-separated). | "adm1,org"
 aggregators | no | A single string or list of strings describing [[aggregators|Aggregators]]. If omitted, the filter will use the aggregator "count() as Count#meta+count" by default, simply counting unique combinations of patterns. | "sum(#targeted)"
-queries | no | A list of one or more [[Row queries]] to filter rows that will be counted (ignore any that don't match at least one query). | "sector=wash"
+queries | no | One or more [[Row queries]] to filter rows that will be counted (ignore any that don't match at least one query). | "sector=wash"
 
 ### [[Deduplicate rows filter]] properties
 
@@ -104,7 +104,7 @@ Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "dedup"
 patterns | no | [[Tag patterns]] for the columns to consider for deduplication (if omitted, consider all columns). | "org,country,adm1,sector"
-queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be ignored during deduplication. | "sector=wash"
+queries | no | One or more [[Row queries]] to filter rows that will be ignored during deduplication. | "sector=wash"
 
 ### [[Explode data filter]] properties
 
@@ -130,7 +130,7 @@ Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "fill"
 pattern | no | A [[tag pattern|Tag patterns]] matching the column(s) that should be filled (if omitted, fill all). | "#affected"
-queries | no | A [[row query|Row queries]] or list of row queries to filter rows that will be ignored during filling. | "sector=wash"
+queries | no | One or more [[Row queries]] to filter rows that will be ignored during filling. | "sector=wash"
 
 ### [[Merge columns filter]] properties
 
@@ -148,7 +148,7 @@ keys | yes | [[Tag patterns]] for the columns to use as shared keys between the 
 tags | yes | [[Tag patterns]] matching the columns that will be copied over from the _merge_source._ | "affected,population"
 replace | no | If True, attempt to replace existing columns in the source dataset, instead of adding new ones. | False
 overwrite | no | If True (and _replace_ is also True), overwrite fields in the source dataset even when there's already a value in them (otherwise, write only when the field is empty). | True
-queries | no | A [[row query|Row queries]] or list of row queries to filter rows that considered from the _merge_source._ | "sector=wash"
+queries | no | One or more [[Row queries]] to filter rows that considered from the _merge_source._ | "sector=wash"
 
 ### [[Rename column filter]] properties
 
@@ -180,7 +180,7 @@ original | yes | The original string or regular expression to replace. | "Oxfm"
 replacement | yes | The new string to substitute. | "Oxfam"
 pattern | no | [[Tag pattern|Tag patterns]] for the column(s) where the replacement should take place. If omitted, replace in all columns.
 is_regex | no | If True, interpret _pattern_ as a regular expression. | False
-queries | no | A [[row query|Row queries]] or list of row queries to filter rows where replacement can take place. | "sector=wash"
+queries | no | One or more [[Row queries]] to filter rows where replacement can take place. | "sector=wash"
 
 ### [[Replace data (mapping table) filter]] properties
 
@@ -193,7 +193,7 @@ Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "replace_data_map"
 map_source | yes | The URL (or [[JSON data source|JSON data sources]]) for the dataset containing a [[replacement map|Replacement maps]]. | "http://example.org/replacement-map.csv"
-queries | no | A [[row query|Row queries]] or list of row queries to filter rows where replacement can take place. | "sector=wash"
+queries | no | One or more [[Row queries]] to filter rows where replacement can take place. | "sector=wash"
 
 ### [[Sort rows filter]] properties
 
