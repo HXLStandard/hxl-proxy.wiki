@@ -22,6 +22,8 @@ Each of the options takes a list of [[Tag patterns]], separated by commas, like 
 
 **Number format:** (applies only if tags supplied for _Standardise numbers._) A [printf]() format string for numbers, excluding the leading "%", such as ``0.2f`` for two decimal places. Use for rounding numbers, adding leading zeros, etc. The exact string supported are documented in the [Format Specification Mini-Language](https://docs.python.org/3.4/library/string.html#formatspec) Note that using "d" to round an floating-point will fail, and result in no cleaning; the correct format string to round to zero (or more) decimal places is ``.0f``
 
+**Purge bad dates, numbers, and lat/lon during cleaning:** If checked, whenever the filter can't clean a number, date, or lat/lon, it will remove the value from the dataset (by default, the value is left untouched). This option will ignore values in columns that aren't being cleaned.
+
 **Clean data only in rows matching this query:** skip cleaning in any rows that don't match this [[row query|Row queries]]. For example, the row query "org=unicef" would perform the cleaning only where the _#org_ column had the value "unicef" (case-insensitive).
 
 ## Typical use cases
