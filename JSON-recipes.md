@@ -75,6 +75,7 @@ date_format | no | [strftime](http://en.cppreference.com/w/c/chrono/strftime) fo
 number | no | Tag patterns for columns that will have numbers normalised. | "inneed,affected,population"
 number_format | no | [printf-style format string](https://docs.python.org/3/library/string.html#formatspec) for output numbers. Do _not_ include a leading "%" | "0.2f" (two decimal places, e.g. 3.00).
 latlon | no | Tag patterns for columns that will have lat/lon normalised. The attributes +lat, +lon, and +coord will control the normalisation type. | "geo"
+purge | no | If true, remove any dates, numbers, or lat/lon that can't be cleaned during parsing. | True
 queries | no | One or more [[Row queries]] to filter rows that will be cleaned. | "sector=wash"
 
 
