@@ -28,7 +28,7 @@ Unlike the web form, the JSON version allows you to add multiple columns in a si
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | "add_columns"
-specs | yes | A specification or list of specifications in the format _header:tagspec=fixed value_ | "Country#country+code=SYR"
+specs | yes | A specification or list of specifications in the format _header:tagspec=fixed value_ | "Country#country+code=SYR". Note that fixed values may include substitution patterns inside double braces to pull values from other columns, e.g. "X-{{#country+code}}"
 before | no | If true, place the new column at the left rather than right of existing columns | True
 
 ### [[Append datasets filter]] properties
