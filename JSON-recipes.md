@@ -41,7 +41,7 @@ before | no | If true, place the new column at the left rather than right of exi
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | always "append"
-append_source | yes | The URL (or [[JSON data source|JSON data sources]]) for the dataset to append | "http://example.org/data.csv"
+append_source | yes | The URL or JSON source (see [[JSON data sources]]) for the dataset to append | "http://example.org/data.csv"
 add_columns | no |If true, include columns that are in the _append_source_ but not the original (default False). | True
 queries | no |One or more [[Row queries]] to filter rows added from the _append_source_ | "date>2010"
 
