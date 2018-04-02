@@ -144,7 +144,7 @@ queries | no | One or more [[Row queries]] to filter rows that will be ignored d
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "merge_data"
-merge_source | yes | The URL (or [[JSON data source|JSON data sources]]) for the dataset to from which to merge extra columns. | "http://example.org/data.csv"
+merge_source | yes | The URL or JSON source (see [[JSON data sources]]) for the dataset to from which to merge extra columns. | "http://example.org/data.csv"
 keys | yes | [[Tag patterns]] for the columns to use as shared keys between the two datasets. | "adm1+code,adm2+code"
 tags | yes | [[Tag patterns]] matching the columns that will be copied over from the _merge_source._ | "affected,population"
 replace | no | If True, attempt to replace existing columns in the source dataset, instead of adding new ones. | False
