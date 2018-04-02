@@ -193,7 +193,7 @@ queries | no | One or more [[Row queries]] to filter rows where replacement can 
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "replace_data_map"
-map_source | yes | The URL or JSON source (see [[JSON data sources]]) for the dataset containing a [[replacement map|Replacement maps]]. | "http://example.org/replacement-map.csv"
+map_source | yes | The URL or JSON source (see [[JSON data sources]]) for the dataset containing a replacement map (see [[Replacement maps]]). | "http://example.org/replacement-map.csv"
 queries | no | One or more [[Row queries]] to filter rows where replacement can take place. | "sector=wash"
 
 ### [[Sort rows filter]] properties
