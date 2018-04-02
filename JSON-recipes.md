@@ -179,7 +179,7 @@ Property | Required | Description | Example
 filter | yes | The filter type | Always "replace_data"
 original | yes | The original string or regular expression to replace. | "Oxfm"
 replacement | yes | The new string to substitute. | "Oxfam"
-pattern | no | [[Tag pattern|Tag patterns]] for the column(s) where the replacement should take place. If omitted, replace in all columns.
+pattern | no | a tag pattern (see [[Tag patterns]]) for the column(s) where the replacement should take place. If omitted, replace in all columns.
 is_regex | no | If True, interpret _pattern_ as a regular expression. | False
 queries | no | One or more [[Row queries]] to filter rows where replacement can take place. | "sector=wash"
 
