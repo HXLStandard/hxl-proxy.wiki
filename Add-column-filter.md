@@ -24,7 +24,11 @@ Other examples of fixed values include a dataset from a single source (e.g. the 
 
 ## Examples
 
-### Before
+### 1. Fixed values
+
+Adding the column "#country" with the fixed value "Foolandia":
+
+#### Before
 
 | #org         | #sector   | #output+activities |
 | ------------ | --------- | ------------------ |
@@ -32,10 +36,31 @@ Other examples of fixed values include a dataset from a single source (e.g. the 
 | UNICEF       | Education | 23                 |
 | MSF          | Health    | 12                 |
 
-### After
+#### After
 
 | #org         | #sector   | #output+activities | #country  |
 | ------------ | --------- | ------------------ | --------- |
 | Red Cross    | Shelter   | 15                 | Foolandia |
 | UNICEF       | Education | 23                 | Foolandia |
 | MSF          | Health    | 12                 | Foolandia |
+
+### 2. Using substitutions
+
+Adding the column "#org +fullname" with the value "Foolandia {{#sector}} Cluster":
+
+#### Before
+
+| #org         | #sector   | #output+activities |
+| ------------ | --------- | ------------------ |
+| Red Cross    | Shelter   | 15                 |
+| UNICEF       | Education | 23                 |
+| MSF          | Health    | 12                 |
+
+#### After
+
+| #org         | #sector   | #output+activities | #sector +fullname  |
+| ------------ | --------- | ------------------ | --------- |
+| Red Cross    | Shelter   | 15                 | Foolandia Shelter Cluster |
+| UNICEF       | Education | 23                 | Foolandia Education Cluster |
+| MSF          | Health    | 12                 | Foolandia Health Cluster |
+
