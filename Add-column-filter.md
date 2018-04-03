@@ -46,7 +46,7 @@ Adding the column "#country" with the fixed value "Foolandia":
 
 ### 2. Using substitutions
 
-Adding the column "#org +fullname" with the value "Foolandia {{#sector}} Cluster":
+Adding the column "#org +fullname" with the value "Foolandia {{#sector}} Cluster", and setting the _Add to front_ flag:
 
 #### Before
 
@@ -58,9 +58,9 @@ Adding the column "#org +fullname" with the value "Foolandia {{#sector}} Cluster
 
 #### After
 
-| #org         | #sector   | #output+activities | #sector +fullname  |
-| ------------ | --------- | ------------------ | --------- |
-| Red Cross    | Shelter   | 15                 | Foolandia Shelter Cluster |
-| UNICEF       | Education | 23                 | Foolandia Education Cluster |
-| MSF          | Health    | 12                 | Foolandia Health Cluster |
+| #sector +fullname           | #org      | #sector   | #output+activities |
+| --------------------------- | --------- | ----------| ------------------ |
+| Foolandia Shelter Cluster   | Red Cross | Shelter   | 15                 |
+| Foolandia Education Cluster | UNICEF    | Education | 23                 |
+| Foolandia Health Cluster    | MSF       | Health    | 12                 |
 
