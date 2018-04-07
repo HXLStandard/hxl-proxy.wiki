@@ -48,11 +48,13 @@ UNICEF | Protection | Plains | X002 | 8000
 
 ## Use cases
 
-From a large 3W, extract all the activities for a specific cluster, organisation, country, etc.
+From a large 3W, extract all the activities for a specific cluster, organisation, country, etc. (e.g. "#sector=WASH")
 
-Choose exceptional (large or small) values.
+Choose exceptional (large or small) values (e.g. "#affected>1000000")
 
-Select only activities with a #status of "active".
+Select only activities with a specific status (e.g. "#status=active")
 
-Choose all activities with a #date before 2016-01-01.
+Choose all activities before a specific a #date (e.g. "#date<2016-01-01")
+
+Select only rows for the latest year in the dataset (e.g. "#date+year is max")
  
