@@ -6,10 +6,12 @@ The schema is itself a HXL dataset, using the following hashtags:
 
 Schema tag | Required | Description | Example
 --- | --- | --- | ---
-#valid_tag | yes | A [[tag pattern|tag patterns]] for the hashtag being described, including the "#" character. | #sector
+#valid_tag | yes | A tag pattern (see [[tag patterns]]) for the hashtag being described, including the "#" character. | #sector
 #valid_required | no | Without the +min or +max attributes, a truthy value (like "1") means simply that the value is required. | 1
 #valid_required+min | no | The minimum number of times a non-empty value for the tag must appear in each row of the dataset. Defaults to no minimum. | 1
 #valid_required+max | no | The maximum number of times a non-empty value for the tag may appear in each row of the dataset. Defaults to no maximum. | 5
+#valid_unique | no | Require individual values in all matching columns to be unique throughout the document | true
+#valid_unique+key | no | Define a comma-separated list of [[tag patterns]] that determines whether two rows match, and report any duplicate rows using a compound key made up of matching values from the row. | #org,#adm1+code,#sector
 #valid_datatype | no | The type of data expected in the column under the HXL tag. Currently-allowed values are "text", "number", "url", "email", and "phone" ("date" coming soon). Defaults to no type checking. | number
 #valid_value+min | no | The minimum value allowed when <var>#valid_datatype</var> is "number". Defaults to no minimum value. Ignored for non-numeric datatypes. | 100
 #valid_value+max | no | The maximum value allowed when <var>#valid_datatype</var> is "number". Defaults to no maximum value. Ignored for non-numeric datatypes. | 10000
@@ -17,11 +19,13 @@ Schema tag | Required | Description | Example
 #valid_value+list | no | A list of allowed values, separated by "\|". | female\|male
 #valid_value+case | no | A truthy value like "1" if matches for patterns and enumerations should be case-insensitive. | 0
 #valid_value+url | no | The URL of a HXL dataset containing allowed values (possibly thousands of them). Use together with _#valid_value+target_tag_ for the hashtag of the column containing the values. | http://example.org/codes/p-codes.hxl
-#valid_value+target_tag | no | When used together with _#valid_value+url,_ a [[tag pattern|Tag patterns]] for the column containing the allowed values in the external HXL dataset. | #adm1+code
+#valid_value+target_tag | no | When used together with _#valid_value+url,_ a tag pattern (see [[Tag patterns]]) for the column containing the allowed values in the external HXL dataset. | #adm1+code
 #valid_severity | no | The severity of the error, for user feedback. Allowed values are "info", "warning", or "error" (the default). | warning
 #description | no | A human-readable description of the error, to provide user feedback. | It is a good idea to include at least one #sector column in a 3W.
 
 ## Sample schema
+
+The generic core HXL schema is available on HDX at https://data.humdata.org/dataset/hxl-core-schemas
 
 Here is a simple sample schema:
 
