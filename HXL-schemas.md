@@ -12,6 +12,7 @@ Schema tag | Required | Description | Example
 #valid_required+max | no | The maximum number of times a non-empty value for the tag may appear in each row of the dataset. Defaults to no maximum. | 5
 #valid_unique | no | Require individual values in all matching columns to be unique throughout the document | true
 #valid_unique+key | no | Define a comma-separated list of [[tag patterns]] that determines whether two rows match, and report any duplicate rows using a compound key made up of matching values from the row. | #org,#adm1+code,#sector
+#valid_correlation | no | Define a comma-separated list of [[tag patterns]] that should always have values that match #valid_tag. | #adm1,#adm2 (for #adm3)
 #valid_datatype | no | The type of data expected in the column under the HXL tag. Currently-allowed values are "text", "number", "url", "email", and "phone" ("date" coming soon). Defaults to no type checking. | number
 #valid_value+min | no | The minimum value allowed when <var>#valid_datatype</var> is "number". Defaults to no minimum value. Ignored for non-numeric datatypes. | 100
 #valid_value+max | no | The maximum value allowed when <var>#valid_datatype</var> is "number". Defaults to no maximum value. Ignored for non-numeric datatypes. | 10000
