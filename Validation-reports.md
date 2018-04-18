@@ -20,7 +20,7 @@ Property | Description | Type
 **validator** | Title of the validation engine. | text
 **timestamp** | When the validation was run. | text (ISO 8601 timestamp)
 **data_url** | Dataset being validated. | text (URL)
-**schema_url** | Validation schema used (if any). | text (URL)
+**schema_url** | Validation schema used (if any). See [[HXL schemas]]. | text (URL)
 **stats** | Total number of locations where issues were found | [Stats object](#stats-object)
 **issues** | List of all top-level issues found (may be an empty list) | array of [Issue objects](#issue-object)
 
