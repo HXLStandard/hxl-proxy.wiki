@@ -2,7 +2,7 @@
 
 The **Validation page** allows you to use a [[HXL schema|HXL schemas]] to check a HXL-tagged dataset automatically and provide interactive feedback.  The default schema is very permissive, but you can create domain-specific schemas that report errors where certain columns (e.g. #activity) are missing, blank, or out of range.
 
-The link "Download as JSON" at the top of the page allows you to download the report as a machine-readable JSON [[Validation report]].
+The link "Download as JSON" at the top of the page allows you to download the report as a machine-readable JSON [[Validation report|Validation reports]].
 
 ## Options
 
