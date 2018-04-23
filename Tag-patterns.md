@@ -4,11 +4,15 @@ You use a **Tag pattern** to select one or more columns in a HXL dataset. The ta
 
 As with regular attributes, internal whitespace is optional, so "#country+code-dest" and "#country +code -dest" have the same meaning. Order of attributes is not significant.
 
+You can also use a _wildcard_ character (*) for the tag portion to match any hashtag. The attribute rules still apply. Example:
+
+    #* +f -children
+
 ## Matching rules
 
-1. The hashtag portion of the pattern must always match the hashtag specification.
-2. Any attribute beginning with "+" in the pattern must be present in the target hashtag specification.
-3. Any attribute beginning with "-" in the pattern must _not_ be present in the target hashtag specification.
+1. The hashtag portion of the pattern must always match the hashtag specification unless the pattern uses a wildcard ("#*").
+2. Any attribute beginning with "+" in the pattern must be present in the target hashtag specification (even if the hashtag portion is a wildcard).
+3. Any attribute beginning with "-" in the pattern must _not_ be present in the target hashtag specification (even if the hashtag portion is a wildcard).
 4. Any attribute not included in the pattern may optionally be present in target hashtag specification.
 
 ## Examples
@@ -19,3 +23,5 @@ Pattern  | Description | Matching hashtags | Non-matching hashtags
 #country +code | The core hashtag must be #country, and at least the +code attribute must be present | #country  +code, #country +iso3 +code | #country, #country +iso3
 #country -code | The core hashtag must be #country, and the +code attribute must _not_ be present | #country, #country +name | #country +code, #country +iso3 +code
 #country -dest +code | The core hashtag must be #country, the +dest attribute must _not_ be present, and the +code attribute must be present | #country +code, #country +source +code | #country +dest +name, #country +dest +code
+\* | Match any data column | #country +code, #affected +f | <none>
+\* +code -source | Match any column that has the attribute +code and does *not* have the attribute +source, regardless of the main hashtag | #country+dest+code | #country+source+code
