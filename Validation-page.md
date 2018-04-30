@@ -4,6 +4,8 @@ The **Validation page** allows you to use a [[HXL schema|HXL schemas]] to check 
 
 The link "Download as JSON" at the top of the page allows you to download the report as a machine-readable JSON [[Validation report|Validation reports]].
 
+The HXL Proxy also recognises a GET or POST parameter _schema\_content_ containing extra inline schema content, though there is currently no UI support for that.
+
 ## Options
 
 **Change schema:** you can provide the URL of a custom schema that providers stricter checking and more-targetted feedback, and can use the choosers for HDX, Google Sheets, or Dropbox to locate it.
