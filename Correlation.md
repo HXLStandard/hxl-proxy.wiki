@@ -1,4 +1,4 @@
-The ``#valid_correlation`` test in [[HXL schemas]] allows you to test whether one value is always aligned with another one. The test is one-way: it will check that the values of the columns matched by the [[tag patterns]] in _#valid_correlation_ always correspond to the same value in the column matched by the tag pattern in _#valid_tag_, but not the other way around. A couple of examples will help make it clear.
+The **#valid_correlation** test in [[HXL schemas]] allows you to test whether one value is always aligned with another one. The test is one-way: it will check that the values of the columns matched by the [[tag patterns]] in _#valid_correlation_ always correspond to the same value in the column matched by the tag pattern in _#valid_tag_, but not the other way around. A couple of examples will help make it clear.
 
 ## 1:1 correspondences
 
