@@ -19,6 +19,7 @@ Schema tag | Required | Description | Example
 #valid_value+min | no | The minimum value allowed when <var>#valid_datatype</var> is "number". Defaults to no minimum value. Ignored for non-numeric datatypes. | 100
 #valid_value+max | no | The maximum value allowed when <var>#valid_datatype</var> is "number". Defaults to no maximum value. Ignored for non-numeric datatypes. | 10000
 #valid_value+regex | no | A [regular expression pattern](https://docs.python.org/3/howto/regex.html) that the value must match. | ^([0-9])(,[0-9])*$
+#valid_value+spelling | no | If truthy, look for deviant spellings in the column(s) specified. Makes no assumption about language in use, etc, but just detects rare spellings that are similar to more-common spellings. Suggest using at a _warning_ or _info_ level. Uses #valid_value+case if specified | true
 #valid_value+list | no | A list of allowed values, separated by "\|". | female\|male
 #valid_value+case | no | A truthy value like "1" if matches for patterns and enumerations should be case-insensitive. | 0
 #valid_value+url | no | The URL of a HXL dataset containing allowed values (possibly thousands of them). Use together with _#valid_value+target_tag_ for the hashtag of the column containing the values. (Note: if the URL points to an unavailable resource, or to one that can't be parsed as HXL, there will be only a single error mentioning that.) | http://example.org/codes/p-codes.hxl
