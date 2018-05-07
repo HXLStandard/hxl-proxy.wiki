@@ -14,7 +14,7 @@ Schema tag | Required | Description | Example
 #valid_unique+key | no | Define a comma-separated list of [[tag patterns]] that determines whether two rows match, and report any duplicate rows using a compound key made up of matching values from the row. | #org,#adm1+code,#sector
 #valid_correlation | no | Define a comma-separated list of [[tag patterns]] that should always have values that should always have the same values for any given value of #valid_tag. See the [[note on correlation\|Correlation]] for more information. | #adm1,#adm2 (for #adm3)
 #valid_datatype | no | The type of data expected in the column under the HXL tag. Currently-allowed values are "text", "number", "url", "email", and "phone" ("date" coming soon). Defaults to no type checking. | number
-#valid_datatype+consistent | no | Test for consistent datatypes in a column. Test first for dates (only if tagged #date), then for numbers, then for strings. Ignores empty values. | true
+#valid_datatype+consistent | no | Test for consistent datatypes in a column. Test first for dates (only if tagged #date), then for numbers, then for strings. Ignores empty values. Recommend using this test with a status of "info" or "warning", since it is purely heuristic. | true
 #valid_value+whitespace | no | Reports an error for any irregular whitespace (allows no leading or trailing space, and only single internal space characters) when set to a truthy value. | true
 #valid_value+min | no | The minimum value allowed when <var>#valid_datatype</var> is "number". Defaults to no minimum value. Ignored for non-numeric datatypes. | 100
 #valid_value+max | no | The maximum value allowed when <var>#valid_datatype</var> is "number". Defaults to no maximum value. Ignored for non-numeric datatypes. | 10000
