@@ -65,9 +65,10 @@ suggested_value | The value that the validation engine expected to find, if know
     "validator": "HXL Proxy",
     "timestamp": "2018-04-11T18:29:13.483789",
     "data_url": "http://example.org/data.csv",
+    "is_valid": false,
     "stats": {
         "info": 0,
-        "warning": 1,
+        "warning": 2,
         "error": 0,
         "total": 2
     },
