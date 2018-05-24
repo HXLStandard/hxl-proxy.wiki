@@ -1,8 +1,10 @@
-The HXL Proxy supports a simple transactional API for validation at the endpoint ``/actions/validate``
+The HXL Proxy supports a simple transactional API for validation.
 
-Supported method: POST
+**Endpoint:** ``/actions/validate``
 
-The result will have the CORS header "Access-allow-origin: *" set to allow browser-side inclusion.
+**HTTP method:** POST
+
+The result will have the CORS header ``Access-allow-origin: *`` set to allow browser-side inclusion.
 
 ## Parameters
 One of these two is required, and they are mutually-exclusive:
