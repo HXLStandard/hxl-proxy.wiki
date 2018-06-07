@@ -8,7 +8,7 @@ You can use the _tag pattern_ and _row queries_ options below to be selective ab
 
 ## Options
 
-**JSONPath expression:** a [JSONPath](http://goessner.net/articles/JsonPath/) expression identifying the data to extract, e.g. "foo.bar[3]".
+**JSONPath expression:** a [JSONPath](http://goessner.net/articles/JsonPath/) expression identifying the data to extract, e.g. ``foo.bar[3]``
 
 **Tag patterns:** a list of [[Tag patterns]] for the columns to consider. If omitted, the filter will apply to all columns.
 
@@ -16,7 +16,7 @@ You can use the _tag pattern_ and _row queries_ options below to be selective ab
 
 ## Example
 
-Extracting in the #status column using the JSONPath "metadata.status".
+Extracting in the #status column using the JSONPath ``metadata.status``
 
 ### Before
 
