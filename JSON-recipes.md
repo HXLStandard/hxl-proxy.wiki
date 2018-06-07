@@ -133,6 +133,22 @@ filter | yes | The filter type | Always "fill"
 pattern | no | A tag pattern (see [[Tag patterns]]) matching the column(s) that should be filled (if omitted, fill all). | "#affected"
 queries | no | One or more [[Row queries]] to filter rows that will be ignored during filling. | "sector=wash"
 
+### [[JSONPath filter]] properties
+
+```
+{ "filter": "jsonpath",
+  "path": "a.b[2]",
+  "pattern": "#affected",
+  "queries": "sector=wash"}
+```
+
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "jsonpath"
+path | yes | A [JSONPath](http://goessner.net/articles/JsonPath/) expression | "data.values[3]"
+pattern | no | A tag pattern (see [[Tag patterns]]) matching the column(s) that should be filled (if omitted, fill all). | "#affected"
+queries | no | One or more [[Row queries]] to filter rows that will be ignored during filling. | "sector=wash"
+
 ### [[Merge columns filter]] properties
 
 ```
