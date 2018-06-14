@@ -1,4 +1,5 @@
 <img src="http://www.clipular.com/c/5838143129649152.png?k=BsMV8FE0U0rMWshgBIFf-CMUGos" alt="HXL Proxy data source page" width="300" align="right"/>
+
 The **Source page** is the normal starting page when working with the HXL Proxy's interactive interface. The HXL Proxy can read from any publicly-accessible online data source. It understands data in four formats:
 
 1. Comma-separated values: will attempt to detect the field separator in use (comma, tab, semicolon, colon, or vertical bar), and will default to UTF-8 as the character encoding, if not provided in an HTTP response.
