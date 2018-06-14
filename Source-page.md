@@ -1,8 +1,10 @@
 <img src="http://www.clipular.com/c/5838143129649152.png?k=BsMV8FE0U0rMWshgBIFf-CMUGos" alt="HXL Proxy data source page" width="300" align="right"/>
-The **Source page** is the normal starting page when working with the HXL Proxy's interactive interface. The HXL Proxy can read from any publicly-accessible online data source. It understands data in two formats:
+The **Source page** is the normal starting page when working with the HXL Proxy's interactive interface. The HXL Proxy can read from any publicly-accessible online data source. It understands data in four formats:
 
-1. Comma-separated values (expects "," as the separator, and UTF-8 as the character encoding).
+1. Comma-separated values: will attempt to detect the field separator in use (comma, tab, semicolon, colon, or vertical bar), and will default to UTF-8 as the character encoding, if not provided in an HTTP response.
 2. Excel .xls or .xlsx format (allows specifying a tab by number).
+3. A [JSON array of arrays](http://hxlstandard.org/standard/tagging/#tagging.json.arrays), with each row representing a row of tabular data, including headers and HXL hashtags.
+4. A [JSON array of objects](http://hxlstandard.org/standard/tagging/#tagging.json.objects), where the object properties will be transformed into rows.
 
 The [HXL Proxy home page](https://proxy.hxlstandard.org) allows you to enter a URL directly (e.g. for CSV data from an API), or to choose from HDX, Google Drive, or Dropbox using an interactive browser.
 
