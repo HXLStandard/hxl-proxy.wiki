@@ -56,7 +56,7 @@ row (*) | 0-based number of the row where the issue occurred, counting from the 
 source_row | 0-based number of the raw row in the source dataset, including headers and the hashtag row. | int
 col (*) | 0-based number of the column where the issue occurred, counting from the left. **Required** for “column” and "cell" scope; optional otherwise. | int
 hashtag (*) | HXL hashtag related to the issue (could match zero or multiple columns). **Required** for “document” scope; optional otherwise. | text (HXL hashtag + attributes)
-error_value | The error value that appeared in the output, if available. | text
+location_value | The error value that appeared in the output, if available. | text
 suggested_value | The value that the validation engine expected to find, if known. | text
 
 ## Example
