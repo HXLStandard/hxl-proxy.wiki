@@ -45,6 +45,20 @@ append_source | yes | The URL or JSON source (see [[JSON data sources]]) for the
 add_columns | no |If true, include columns that are in the _append_source_ but not the original (default False). | True
 queries | no |One or more [[Row queries]] to filter rows added from the _append_source_ | "date>2010"
 
+### [[Append datasets filter]] (external list) properties
+
+```
+{ "filter": "append_external_list",
+  "source_list_url": "http://example.org/list-of-sources.csv" }
+```
+
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | always "append_external_list"
+source_list_url | yes | The URL or JSON source (see [[JSON data sources]]) for the list of dataset URLs to append (in a column tagged #x_source) | "http://example.org/list-of-sources.csv"
+add_columns | no |If true, include columns that are in the _append_source_ but not the original (default False). | True
+queries | no |One or more [[Row queries]] to filter rows added from the _append_source_ | "date>2010"
+
 ### Cache filter properties
 
 (This filter caches the complete dataset for repeated processing. Not generally used inside the HXL proxy.)
