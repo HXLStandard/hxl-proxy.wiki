@@ -1,10 +1,12 @@
-<img src="http://www.clipular.com/c/6139640593776640.png?k=rh06r1e3vzkicGustlwNPdAHb6g" alt="Append datasets filter form." width="300" align="right"/>
+<img src="http://www.clipular.com/c/4762421085077504.png?k=PHjFc96l6h0fxvTsFefkN2NlJjQ" alt="Append datasets filter form." width="300" align="right"/>
 
 The **Append datasets filter** on the [[Recipe page]] lets you combine multiple datasets of the (roughly) same type to make a longer dataset. This filter is especially useful when several different organisations are collecting data (e.g. for a 3W or assessment), and you need to combine their separate datasets into a single master dataset.
 
 The current dataset (the one you chose on the [[Source page]], with any transformations from previous recipe steps) is the master template. The datasets you choose here will be appended, with columns rearranged to the same order as in the master. If any columns from the master are missing in the appended datasets, they'll simply be left blank.
 
 The best practice is to make the master an empty template, arranging the columns in the correct order, and then to append all of the other datasets.
+
+See also [[Append datasets (external list) filter]] if you want to maintain a list of the datasets outside of the HXL Proxy.
 
 ## Options
 
@@ -13,6 +15,8 @@ The best practice is to make the master an empty template, arranging the columns
 **URL of additional dataset:** enter the URL of one dataset to append. There are choosers here for HDX, Google Drive, and Dropbox, just as there are on the [[Source page]].
 
 **Add another URL:** add a form field for an additional dataset to append.
+
+**Append only rows matching this query:** a [[row query|Row queries]] to filter the rows that will be appended from the other datasets (e.g. "#sector=WASH").
 
 ## Typical use case
 
