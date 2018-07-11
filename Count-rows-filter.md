@@ -17,10 +17,10 @@ Each _aggregator_ produces one column of output. You may add up to 20 aggregator
 **Aggregate type:** (required) You may choose one of the five aggregate types:
 
 1. _Count_ counts the number of unique combinations of the hashtag patterns specified under "Name and hashtag for count column". This is useful for operations like counting the number of activities for an organisation, sector, or district.
-2. _Sum_ computes the total of the numeric values for a specific column, for each unique hashtag combination. You could use this aggregate, for example, to total the number of people in need for each district.
-3. _Average_ computes the mean value for a specific column, for each unique hashtag combination. You could use this aggregate, for example, to calculate the average number of beneficiaries per activity per district.
-4. _Minimum_ computes the smallest numeric value for a specific column, for each unique hashtag combination.
-5. _Maximum_ computes the largest numeric value for a specific column, for each unique hashtag combination
+2. _Sum_ computes the total of the numeric values for a specific column, for each unique hashtag combination. You could use this aggregate, for example, to total the number of people in need for each district. It will ignore any non-numeric values.
+3. _Average_ computes the mean value for a specific column, for each unique hashtag combination. You could use this aggregate, for example, to calculate the average number of beneficiaries per activity per district. It will ignore any non-numeric values.
+4. _Minimum_ computes the smallest value for a specific column, for each unique hashtag combination. It works with numbers, dates, or strings (case-insensitive).
+5. _Maximum_ computes the largest value for a specific column, for each unique hashtag combination. It works with numbers, dates, or strings (case-insensitive).
 
 **Source column:** (required for all aggregates except _Count_) A [[tag pattern|Tag patterns]] for a column containing numeric values, e.g. "#affected".
 
