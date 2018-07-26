@@ -14,7 +14,7 @@ Each of the options takes a list of [[Tag patterns]], separated by commas, like 
 
 **Convert to lowercase:** convert the matching column(s) to lowercase, so that (for example) "MarketPlace" becomes "marketplace".
 
-**Standardise dates:** attempt to convert any dates found in the matching column(s) to standard ISO 8601 date format YYYY-MM-DD, so that (for example) "5/13/16" becomes "2016-05-13" (see _Date format_ below if you want to change the default). If the HXL Proxy cannot convert the date, it leaves the original contents unchanged. **Note:** some dates, such as "5/6/2013", are ambiguous ("2013-05-06" or "2013-06-05"?). The HXL Proxy will take its best guess, but it is best to review the data afterwards.
+**Standardise dates:** attempt to convert any dates found in the matching column(s) to standard ISO 8601 date format YYYY-MM-DD, so that (for example) "5/13/16" becomes "2016-05-13" (see _Date format_ below if you want to change the default). If the HXL Proxy cannot convert the date, it leaves the original contents unchanged. **Note:** some dates, such as "5/6/2013", are ambiguous ("2013-05-06" or "2013-06-05"?). The HXL Proxy will scan to see whether unambiguous instances of DDMM or MMDD are more common, and will use that as default (preferring international DDMM in the case of a tie).
 
 **Date format:** (applies only if tags supplied for _Standardise dates._). A [strftime](http://en.cppreference.com/w/c/chrono/strftime) format string for dates, such as ``%Y/%m`` to generate dates like "2016/03". If you leave this blank, you will get dates in YYYY-MM-DD format ("%Y-%m-%d"), which is what you should normally use.
 
