@@ -21,6 +21,7 @@ Each _aggregator_ produces one column of output. You may add up to 20 aggregator
 3. _Average_ computes the mean value for a specific column, for each unique hashtag combination. You could use this aggregate, for example, to calculate the average number of beneficiaries per activity per district. It will ignore any non-numeric values.
 4. _Minimum_ computes the smallest value for a specific column, for each unique hashtag combination. It works with numbers, dates, or strings (case-insensitive).
 5. _Maximum_ computes the largest value for a specific column, for each unique hashtag combination. It works with numbers, dates, or strings (case-insensitive).
+6. _Concatenate_ joins all unique values for a specific column, separated by "|". It is case-sensitive, but normalises whitespace.
 
 **Source column:** (required for all aggregates except _Count_) A [[tag pattern|Tag patterns]] for a column containing numeric values, e.g. "#affected".
 
