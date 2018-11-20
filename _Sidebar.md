@@ -19,3 +19,5 @@
   * [[JSON taggers]]
   * [[JSON data format]]
   * [[Validation service]]
+  * [[Hashing service]]
+  * [[HXL test service]]
