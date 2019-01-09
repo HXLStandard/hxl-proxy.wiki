@@ -8,7 +8,7 @@ If you want to add multiple columns, create multiple steps using this filter.
 
 **Tag for new column:** the HXL hashtag (and optional attributes) that will appear at the top of the new column, e.g. "Source".
 
-**Fixed value for new column:** (optional) the value that will appear in every cell of the new column, e.g. "United Nations Development Programme". You can substitute values for other columns by surrounding them in double braces; for example, "X-{{#country+code}}" will include "X-" followed by the value of #country+code in each row (e.g. "X-GIN", "X-SEN", etc). You can also include a full [[row formula]] inside the double braces.
+**Fixed value for new column:** (optional) the value that will appear in every cell of the new column, e.g. "United Nations Development Programme". You can substitute values for other columns by surrounding them in double braces; for example, "X-{{#country+code}}" will include "X-" followed by the value of #country+code in each row (e.g. "X-GIN", "X-SEN", etc). You can also include a full [[row formula|row formulas]] inside the double braces.
 
 **Display header for new column:** (optional) the text header that will appear above the new HXL hashtag, e.g. "Source".
 
