@@ -8,7 +8,7 @@ If you want to add multiple columns, create multiple steps using this filter.
 
 **Tag for new column:** the HXL hashtag (and optional attributes) that will appear at the top of the new column, e.g. "Source".
 
-**Fixed value for new column:** (optional) the value that will appear in every cell of the new column, e.g. "United Nations Development Programme". You can substitute values for other columns by surrounding them in double braces; for example, "X-{{#country+code}}" will include "X-" followed by the value of #country+code in each row (e.g. "X-GIN", "X-SEN", etc).
+**Fixed value for new column:** (optional) the value that will appear in every cell of the new column, e.g. "United Nations Development Programme". You can substitute values for other columns by surrounding them in double braces; for example, "X-{{#country+code}}" will include "X-" followed by the value of #country+code in each row (e.g. "X-GIN", "X-SEN", etc). You can also include a full [[row formula]] inside the double braces.
 
 **Display header for new column:** (optional) the text header that will appear above the new HXL hashtag, e.g. "Source".
 
@@ -64,3 +64,23 @@ Adding the column "#org +fullname" with the value "Foolandia {{#sector}} Cluster
 | Foolandia Education Cluster | UNICEF    | Education | 23                 |
 | Foolandia Health Cluster    | MSF       | Health    | 12                 |
 
+### 3. Using a full formula
+
+Adding the column "#affected +total" with the [[formula|Row formulas]] "{{sum(#affected)}}", which will add the values of all columns with a hashtag matching the pattern "#affected" in each row:
+
+#### Before
+
+| #adm1           | #affected +f +children | #affected +f +adults | #affected +m +children | #affected +m +adults |
+| --------------- | ---------------------- | -------------------- | ---------------------- | -------------------- |
+| Coast Region    | 203                    | 578                  | 185                    | 318                  |
+| Mountain Region | 518                    | 1024                 | 2193                   | 1722                 |
+| Plains Region   | 18                     | 35                   | 13                     | 27                   |
+
+#### After
+
+| #adm1           | #affected +f +children | #affected +f +adults | #affected +m +children | #affected +m +adults | #affected+total |
+| --------------- | ---------------------- | -------------------- | ---------------------- | -------------------- | --------------- |
+| Coast Region    | 203                    | 578                  | 185                    | 318                  | 1284            |
+| Mountain Region | 518                    | 1024                 | 2193                   | 1722                 | 5457            |
+| Plains Region   | 18                     | 35                   | 13                     | 27                   | 93           
+                |
