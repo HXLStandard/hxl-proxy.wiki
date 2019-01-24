@@ -88,6 +88,10 @@ The result is the average (mean) of all numeric values in the expanded parameter
 
 The result is a string joining all of the values in the expanded parameter list except for the first one, which the function uses as a separator. For example ``join("|", #sector)`` will produce a concatenated string of values of all the #sector columns in the row, separated by "|". Unlike other functions, this one does _not_ ignore empty values, but will also include them in the concatenated string.
 
+### datedif(date1, date2[, unit])
+
+The result is the difference between the two dates. The number is always positive and rounded to the nearest integer, and will depend on the unit specified: "D" for days, "W" for weeks, "M" for months (using 30-day periods), or "Y" for years (using 365-day periods). The default is "D" if you do not provide a unit.
+
 ## Examples
 
 TODO
