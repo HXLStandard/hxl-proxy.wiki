@@ -84,6 +84,10 @@ The result is the maximum value in the expanded parameter list. If all of the no
 
 The result is the average (mean) of all numeric values in the expanded parameter list, or an empty value (_not_ 0) if there are none. The function ignores non-numeric cells, and takes the average of only the numeric ones.
 
+### round(value)
+
+If the argument is a number, round it to the nearest integer.
+
 ### join(separator, value...)
 
 The result is a string joining all of the values in the expanded parameter list except for the first one, which the function uses as a separator. For example ``join("|", #sector)`` will produce a concatenated string of values of all the #sector columns in the row, separated by "|". Unlike other functions, this one does _not_ ignore empty values, but will also include them in the concatenated string.
