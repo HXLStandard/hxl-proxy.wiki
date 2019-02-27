@@ -24,6 +24,7 @@ Property | Description | Type
 **is_valid** | True if the validation succeeded with no issues. | boolean
 **stats** | Total number of locations where issues were found | [Stats object](#stats-object)
 **issues** | List of all top-level issues found (may be an empty list) | array of [Issue objects](#issue-object)
+**external_issues** | Issues that aren't intrinsic to the data itself, and may be temporary (e.g. can't load external vocabulary) | array of [Issue objects](#issue_object)
 
 ### Stats object
 
@@ -32,6 +33,7 @@ Property | Description | Type
 **info** | Number of info-level issues (advisory only). | int
 **warning** | Number of warning-level issues (non-fatal errors) | int
 **error** | Number of error-level issues (fatal errors) | int
+**external** | Number of external issues (not intrinsic to data) | int
 **total** | Total number of issues (info+warning+error) | int
 
 ### Issue object
@@ -70,6 +72,7 @@ suggested_value | The value that the validation engine expected to find, if know
         "info": 0,
         "warning": 2,
         "error": 0,
+        "external": 0,
         "total": 2
     },
     "issues": [
@@ -97,7 +100,8 @@ suggested_value | The value that the validation engine expected to find, if know
                     "suggested_value": "Kiev"
                 }
             ]
-        }
+        },
+        "external_issues": []
     ]
 }
 ```
