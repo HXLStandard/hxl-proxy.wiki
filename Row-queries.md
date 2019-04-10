@@ -1,4 +1,4 @@
-The HXL Proxy's [[filters|Recipe page#Filters]] uses **row queries** to select (or skip) certain rows in a dataset. They are most common in the [[Select rows]] filter, but can also appear to control where other filters apply. Here is a sample query:
+The HXL Proxy's [[filters|Recipe page#Filters]] uses **row queries** to select (or skip) certain rows in a dataset. They are most common in the [[Select rows filter]], but can also appear to control where other filters apply. Here is a sample query:
 
 ```
 org+name=unicef
