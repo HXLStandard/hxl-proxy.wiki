@@ -4,10 +4,45 @@ The [HXL Proxy](https://proxy.hxlstandard.org) is a service-side web application
 
 The Proxy is a [Python3](https://www.python.org) application using the lightweight [Flask](http://flask.pocoo.org/) Python web framework, which builds on the [Werkzeug](https://palletsprojects.com/p/werkzeug/) library. Flask and Werkzeug use the standard Python [Web Server Gateway Interface](https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface) (WSGI), which allows the Proxy to work under any major HTTP server, including Apache or Nginx.
 
-For reading, transforming, and validating HXL data, the Proxy relies on its sister package [libhxl-python](https://github.com/HXLStandard/libhxl-python) (downloadable from PyPi as simply [libhxl](https://pypi.org/project/libhxl/)). Unlike with its other dependencies, the Proxy is always tightly coupled to a _specific_ libhxl release (e.g. HXL Proxy release 1.10 required libhxl release 4.10). The Proxy exists primarily as a web wrapper around libhxl.
+For reading, transforming, and validating HXL data, the Proxy relies on its sister package **[libhxl-python](https://github.com/HXLStandard/libhxl-python)** (downloadable from PyPi as simply [libhxl](https://pypi.org/project/libhxl/)). Unlike with its other dependencies, the Proxy is always tightly coupled to a _specific_ libhxl release (e.g. HXL Proxy release 1.10 required libhxl release 4.10). The Proxy exists primarily as a web wrapper around libhxl.
 
 The HXL Proxy can function entirely as a stateless web application, taking all of its configuration from the request URL. However, for convenience, the Proxy can also store its recipe in a database, accessed by a short hash (this approach also allows users to change a recipe without changing the URL). The Proxy can store the saved recipes in either a [SQLite3](https://sqlite.org/index.html) database (useful for testing) or a [MySQL](https://mysql.com) database. (It would be simple to add others, such as PostgreSQL, if desired.)
 
 For the HTML frontend, the Proxy relies on the [Jinja2](http://jinja.pocoo.org/) Python template engine and the [Bootstrap](https://getbootstrap.com/) HTML/CSS/Javascript toolkit, which makes heavy use of the [JQuery](https://jquery.com/) Javascript library.
 
-You can find all Python library dependencies in the [requirements.txt](https://github.com/HXLStandard/libhxl-python/blob/master/requirements.txt) file.
+You can find all Python library dependencies in the [requirements.txt](https://github.com/HXLStandard/hxl-proxy/blob/master/requirements.txt) file.
+
+## Modules
+
+### hxl\_proxy
+[hxl\_proxy/\_\_init\_\_.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/__init__.py)
+
+### hxl\_proxy.auth
+[hxl\_proxy/auth.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/auth.py)
+
+### hxl\_proxy.controllers
+[hxl\_proxy/controllers.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/controllers.py)
+
+### hxl\_proxy.dao
+[hxl\_proxy/dao.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/dao.py)
+
+### hxl\_proxy.default\_config
+[hxl\_proxy/default\_config.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/default_config.py)
+
+### hxl\_proxy.exceptions
+[hxl\_proxy/exceptions.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/exceptions.py)
+
+### hxl\_proxy.filters
+[hxl\_proxy/filters.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/filters.py)
+
+### hxl\_proxy.pcodes
+[hxl\_proxy/pcodes.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/pcodes.py)
+
+### hxl\_proxy.preview
+[hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/preview.py)
+
+### hxl\_proxy.reverse_proxied
+[hxl\_proxy/reverse\_proxied.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/reverse_proxied.py)
+
+### hxl\_proxy.util
+[hxl\_proxy/util.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/util.py)
