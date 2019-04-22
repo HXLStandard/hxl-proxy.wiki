@@ -13,6 +13,7 @@
   * [[Map page]]
   * [[Validation page]]
 * **For coders**
+  * [[Code walkthrough]]
   * [[API]]
   * [[JSON recipes]]
   * [[JSON data sources]]
