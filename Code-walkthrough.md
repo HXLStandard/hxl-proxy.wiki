@@ -1,7 +1,6 @@
 The [HXL Proxy](https://proxy.hxlstandard.org) is a service-side web application following standard [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) and [REST](https://en.m.wikipedia.org/wiki/Representational_state_transfer) design patterns. Its primary goal is to act as a **data proxy**, accepting HTTP requests for [HXL-hashtagged](http://hxlstandard.org) datasets, fetching the source data from elsewhere, transforming it according to a **recipe**, then returning the transformed data as the HTTP response. To clients, this process is transparent, and it appears that they are simply downloading static CSV or JSON data.
 
-## Major component technologies
-
+## Major components
 The Proxy is a [Python3](https://www.python.org) application using the lightweight [Flask](http://flask.pocoo.org/) Python web framework, which builds on the [Werkzeug](https://palletsprojects.com/p/werkzeug/) library. Flask and Werkzeug use the standard Python [Web Server Gateway Interface](https://en.wikipedia.org/wiki/Web_Server_Gateway_Interface) (WSGI), which allows the Proxy to work under any major HTTP server, including Apache or Nginx.
 
 For reading, transforming, and validating HXL data, the Proxy relies on its sister package **[libhxl-python](https://github.com/HXLStandard/libhxl-python)** (downloadable from PyPi as simply [libhxl](https://pypi.org/project/libhxl/)). Unlike with its other dependencies, the Proxy is always tightly coupled to a _specific_ libhxl release (e.g. HXL Proxy release 1.10 required libhxl release 4.10). The Proxy exists primarily as a web wrapper around libhxl.
@@ -17,7 +16,6 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 ## Flows
 
 ### Typical code flow
-
 1. The HTTP server forwards a GET or POST request via WSGI, and Flask translates the request into a call to one of the controllers in the hxl\_proxy.controllers module.
 2. The controller constructs a hxl\_proxy.recipes.Recipe object, which holds the information necessary to download and process the data. The _Recipe_ class may call out to the hxl\_proxy.dao class to load a saved recipe from the database.
 3. The controller function processes any extra HTTP GET arguments for display, etc.
@@ -26,7 +24,6 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 6. The templates activate the filter chain and make callbacks to functions (mostly in hxl\_proxy.util) to render the data.
 
 ### Atypical code flows
-
 When there is an atypical situation like an error or missing information, the hxl\_proxy.controllers module will catch an exception at the top level and take appropriate action:
 
 * A _hxl\_proxy.exceptions.RedirectException_ will trigger a redirect to a different page in the Proxy. Code can throw this exception to interrupt normal processing and jump immediately to somewhere else (e.g. if there are hashtags missing, and the user needs to go to the /data/tagger page)
@@ -36,7 +33,6 @@ When there is an atypical situation like an error or missing information, the hx
 * Any other exception will result in an error message being displayed, _except_ that the /data/edit page will catch the exceptions itself so that users can still edit the form to fix a problem.
 
 ## Modules
-
 The most-important module to understand is [hxl\_proxy.controllers](#module-hxl_proxycontrollers). It contains _all_ of the Flask controller functions for each HTTP request, and acts as the beginning and end of every flow. Other high-priority modules include [hxl\_proxy.recipes](#module-hxl_proxyrecipes), which defines the class to hold a recipe object (the instructions for tagging and transformation); [hxl\_proxy.filters](#module-hxl_proxyfilters), which interprets the recipe to construct a tagger and HXL filter chain; and [hxl\_proxy.util](#module-hxl_proxyutil), which contains many helper functions for all stages of the Proxy.
 
 ### Module: hxl\_proxy
