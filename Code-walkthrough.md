@@ -10,6 +10,8 @@ The HXL Proxy can function entirely as a stateless web application, taking all o
 
 For the HTML frontend, the Proxy relies on the [Jinja2](http://jinja.pocoo.org/) Python template engine and the [Bootstrap](https://getbootstrap.com/) HTML/CSS/Javascript toolkit, which makes heavy use of the [JQuery](https://jquery.com/) Javascript library.
 
+For catching, the Proxy uses two libraries: [requests-cache](https://github.com/reclosedev/requests-cache) for caching _incoming_ data, and [flask-caching](https://pythonhosted.org/Flask-Caching/) for caching _outgoing_ data or web pages.
+
 You can find all Python library dependencies in the [requirements.txt](https://github.com/HXLStandard/hxl-proxy/blob/master/requirements.txt) file.
 
 ## Flows
@@ -35,44 +37,53 @@ When there is an atypical situation like an error or missing information, the hx
 
 ## Modules
 
-The most-important module to understand is [hxl\_proxy.controllers](#hxl_proxycontrollers---controllers-for-incoming-http-requests). It contains _all_ of the Flask controller functions for each HTTP request, and acts as the beginning and end of every flow. Other high-priority modules include [hxl\_proxy.recipes](#hxl_proxyrecipes), which defines the class to hold a recipe object (the instructions for tagging and transformation); [hxl\_proxy.filters](#hxl_proxyfilters---build-libhxl-tagger-and-filter), which interprets the recipe to construct a tagger and HXL filter chain; and [hxl\_proxy.util](#hxl_proxyutil---miscellaneous-utility-functions), which contains many helper functions for all stages of the Proxy.
+The most-important module to understand is [hxl\_proxy.controllers](#module-hxl_proxycontrollers). It contains _all_ of the Flask controller functions for each HTTP request, and acts as the beginning and end of every flow. Other high-priority modules include [hxl\_proxy.recipes](#module-hxl_proxyrecipes), which defines the class to hold a recipe object (the instructions for tagging and transformation); [hxl\_proxy.filters](#module-hxl_proxyfilters), which interprets the recipe to construct a tagger and HXL filter chain; and [hxl\_proxy.util](#module-hxl_proxyutil), which contains many helper functions for all stages of the Proxy.
 
-### ``hxl_proxy`` - top-level module variables
-[hxl\_proxy/\_\_init\_\_.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/__init__.py)
+### Module: hxl\_proxy
+Source code: [hxl\_proxy/\_\_init\_\_.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/__init__.py)
 
-### ``hxl_proxy.auth`` - OAuth2 authentication support 
-[hxl\_proxy/auth.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/auth.py)
+### Module: hxl\_proxy.auth
+Source code: [hxl\_proxy/auth.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/auth.py)
 
-### ``hxl_proxy.controllers`` - controllers for incoming HTTP requests
-[hxl\_proxy/controllers.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/controllers.py)
+### Module: hxl_proxy.controllers
+Source code: [hxl\_proxy/controllers.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/controllers.py)
 
-### ``hxl_proxy.dao`` - database access
-[hxl\_proxy/dao.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/dao.py)
+### Module: hxl\_proxy.dao
+Source code: [hxl\_proxy/dao.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/dao.py)
 
-### ``hxl_proxy.default_config`` - default configuration
-[hxl\_proxy/default\_config.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/default_config.py)
+### Module: hxl\_proxy.default_config
+Source code: [hxl\_proxy/default\_config.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/default_config.py)
 
-### ``hxl_proxy.exceptions`` - Proxy-specific exceptions
-[hxl\_proxy/exceptions.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/exceptions.py)
+### Module: hxl\_proxy.exceptions
+Source code: [hxl\_proxy/exceptions.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/exceptions.py)
 
-### ``hxl_proxy.filters`` - build libhxl tagger and filter
-[hxl\_proxy/filters.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/filters.py)
+### Module: hxl\_proxy.filters
+Source code: [hxl\_proxy/filters.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/filters.py)
 
-### ``hxl_proxy.pcodes`` - fetch P-code data from iTOS
-[hxl\_proxy/pcodes.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/pcodes.py)
+### Module: hxl\_proxy.pcodes
+Source code: [hxl\_proxy/pcodes.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/pcodes.py)
 
-### ``hxl_proxy.preview`` - wrapper class to preview partial datasets
-[hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/preview.py)
+### Module: hxl\_proxy.preview
+Source code: [hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/preview.py)
 
-### hxl\_proxy.recipes
+### Module: hxl\_proxy.recipes
 Source code: [``hxl_proxy/preview.py``](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/recipes.py)
 
 This module defines the hxl\_proxy.recipes.Recipe class. This new class does the work of figuring out a recipe from some combination of a recipe_id (a short hash) and GET parameters on the command line, and includes some business logic—the goal is to centralise input logic, instead of having it scattered around in different functions and modules. Future business logic around recipes should go here instead of into functions in the hxl\_proxy.util module
 
 Most of the controllers in hxl\_proxy.controllers will construct a Recipe object near the beginning of their processing. A Recipe can serialise itself into a dict for saving via the hxl\_proxy.dao module, or deserialise itself from a dict for restoring a saved recipe.
 
-### ``hxl_proxy.reverse_proxied`` - subpath-deployment support
-[hxl\_proxy/reverse\_proxied.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/reverse_proxied.py)
+### Module: hxl\_proxy.reverse_proxied
+Source code: [hxl\_proxy/reverse\_proxied.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/reverse_proxied.py)
 
-### ``hxl_proxy.util`` - miscellaneous utility functions
-[hxl\_proxy/util.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/util.py)
+### Module: hxl_proxy.util
+Source code: [hxl\_proxy/util.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/util.py)
+
+## Templates
+
+_TODO_
+
+## Caching
+
+_TODO_
+
