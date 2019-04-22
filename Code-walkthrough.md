@@ -12,6 +12,17 @@ For the HTML frontend, the Proxy relies on the [Jinja2](http://jinja.pocoo.org/)
 
 You can find all Python library dependencies in the [requirements.txt](https://github.com/HXLStandard/hxl-proxy/blob/master/requirements.txt) file.
 
+## Flows
+
+### Typical data flow
+
+1. The HTTP server forwards a GET or POST request via WSGI, and Flask translates the request into a call to one of the controllers in the hxl\_proxy.controllers module.
+2. The controller constructs a hxl\_proxy.recipes.Recipe object, which holds the information necessary to download and process the data. The _Recipe_ class may call out to the hxl\_proxy.dao class to load a saved recipe from the database.
+3. The controller function processes any extra HTTP GET arguments for display, etc.
+4. The controller sends the recipe to the _hxl\_proxy.filters.setup_filters_ function to create a libhxl source, (optional) tagger, and filter chain. (The filter chain is usually lazy, and won't do any processing until requested.)
+5. The controller sends the filter chain and any other parameters to Jinja2 via a _flask.Response_ object, or else returns rendered JSON or CSV if the user has requested machine readable data.
+6. The templates activate the filter chain and make callbacks to functions (mostly in hxl\_proxy.util) to render the data.
+
 ## Modules
 
 The most-important module to understand is [hxl\_proxy.controllers](#hxl_proxycontrollers---controllers-for-incoming-http-requests). It contains _all_ of the Flask controller functions for each HTTP request, and acts as the beginning and end of every flow. Other high-priority modules include [hxl\_proxy.recipes](#hxl_proxyrecipes), which defines the class to hold a recipe object (the instructions for tagging and transformation); [hxl\_proxy.filters](#hxl_proxyfilters---build-libhxl-tagger-and-filter), which interprets the recipe to construct a tagger and HXL filter chain; and [hxl\_proxy.util](#hxl_proxyutil---miscellaneous-utility-functions), which contains many helper functions for all stages of the Proxy.
