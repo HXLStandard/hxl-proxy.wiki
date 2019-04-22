@@ -14,7 +14,7 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 
 ## Modules
 
-The most-important module to understand is [hxl\_proxy.controllers](#hxl_proxycontrollers---controllers-for-incoming-http-requests). It contains _all_ of the Flask controller functions for each HTTP request, and acts as the beginning and end of every flow. Other high-priority modules include [hxl\_proxy.recipes](#hxl_proxyrecipes---manage-hxl-transformation-recipes), which defines the class to hold a recipe object (the instructions for tagging and transformation); [hxl\_proxy.filters](#hxl_proxyfilters---build-libhxl-tagger-and-filter), which interprets the recipe to construct a tagger and HXL filter chain; and [hxl\_proxy.util](#hxl_proxyutil---miscellaneous-utility-functions), which contains many helper functions for all stages of the Proxy.
+The most-important module to understand is [hxl\_proxy.controllers](#hxl_proxycontrollers---controllers-for-incoming-http-requests). It contains _all_ of the Flask controller functions for each HTTP request, and acts as the beginning and end of every flow. Other high-priority modules include [hxl\_proxy.recipes](#hxl_proxyrecipes), which defines the class to hold a recipe object (the instructions for tagging and transformation); [hxl\_proxy.filters](#hxl_proxyfilters---build-libhxl-tagger-and-filter), which interprets the recipe to construct a tagger and HXL filter chain; and [hxl\_proxy.util](#hxl_proxyutil---miscellaneous-utility-functions), which contains many helper functions for all stages of the Proxy.
 
 ### ``hxl_proxy`` - top-level module variables
 [hxl\_proxy/\_\_init\_\_.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/__init__.py)
@@ -43,8 +43,12 @@ The most-important module to understand is [hxl\_proxy.controllers](#hxl_proxyco
 ### ``hxl_proxy.preview`` - wrapper class to preview partial datasets
 [hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/preview.py)
 
-### ``hxl\_proxy.recipes`` - manage HXL transformation recipes
-[hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/recipes.py)
+### hxl\_proxy.recipes
+Source code: [``hxl_proxy/preview.py``](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/recipes.py)
+
+This module defines the hxl\_proxy.recipes.Recipe class. This new class does the work of figuring out a recipe from some combination of a recipe_id (a short hash) and GET parameters on the command line, and includes some business logic—the goal is to centralise input logic, instead of having it scattered around in different functions and modules. Future business logic around recipes should go here instead of into functions in the hxl\_proxy.util module
+
+Most of the controllers in hxl\_proxy.controllers will construct a Recipe object near the beginning of their processing. A Recipe can serialise itself into a dict for saving via the hxl\_proxy.dao module, or deserialise itself from a dict for restoring a saved recipe.
 
 ### ``hxl_proxy.reverse_proxied`` - subpath-deployment support
 [hxl\_proxy/reverse\_proxied.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/reverse_proxied.py)
