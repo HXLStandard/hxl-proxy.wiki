@@ -14,6 +14,8 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 
 ## Modules
 
+The most-important module to understand is [hxl\_proxy.controllers](#hxl_proxycontrollers---controllers-for-incoming-http-requests). It contains _all_ of the Flask controller functions for each HTTP request, and acts as the beginning and end of every flow. Other high-priority modules include [hxl\_proxy.recipes](#hxl_proxyrecipes---manage-hxl-transformation-recipes), which defines the class to hold a recipe object (the instructions for tagging and transformation); [hxl\_proxy.filters](#hxl_proxyfilters---build-libhxl-tagger-and-filter), which interprets the recipe to construct a tagger and HXL filter chain; and [hxl\_proxy.util](#hxl_proxyutil---miscellaneous-utility-functions), which contains many helper functions for all stages of the Proxy.
+
 ### ``hxl_proxy`` - top-level module variables
 [hxl\_proxy/\_\_init\_\_.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/__init__.py)
 
@@ -40,6 +42,9 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 
 ### ``hxl_proxy.preview`` - wrapper class to preview partial datasets
 [hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/preview.py)
+
+### ``hxl\_proxy.recipes`` - manage HXL transformation recipes
+[hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/recipes.py)
 
 ### ``hxl_proxy.reverse_proxied`` - subpath-deployment support
 [hxl\_proxy/reverse\_proxied.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/reverse_proxied.py)
