@@ -14,7 +14,7 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 
 ## Flows
 
-### Typical data flow
+### Typical code flow
 
 1. The HTTP server forwards a GET or POST request via WSGI, and Flask translates the request into a call to one of the controllers in the hxl\_proxy.controllers module.
 2. The controller constructs a hxl\_proxy.recipes.Recipe object, which holds the information necessary to download and process the data. The _Recipe_ class may call out to the hxl\_proxy.dao class to load a saved recipe from the database.
@@ -22,6 +22,16 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 4. The controller sends the recipe to the _hxl\_proxy.filters.setup_filters_ function to create a libhxl source, (optional) tagger, and filter chain. (The filter chain is usually lazy, and won't do any processing until requested.)
 5. The controller sends the filter chain and any other parameters to Jinja2 via a _flask.Response_ object, or else returns rendered JSON or CSV if the user has requested machine readable data.
 6. The templates activate the filter chain and make callbacks to functions (mostly in hxl\_proxy.util) to render the data.
+
+### Atypical code flows
+
+When there is an atypical situation like an error or missing information, the hxl\_proxy.controllers module will catch an exception at the top level and take appropriate action:
+
+* A _hxl\_proxy.exceptions.RedirectException_ will trigger a redirect to a different page in the Proxy. Code can throw this exception to interrupt normal processing and jump immediately to somewhere else (e.g. if there are hashtags missing, and the user needs to go to the /data/tagger page)
+* A _hxl.io.HXLAuthorizationException_ will trigger a redirect to the /data/save page, and prompt the user to enter an authorisation token (e.g. for CKAN) and save the recipe.
+* A _werkzeug.exceptions.Unauthorized_ exception will trigger a redirect to /data/<recipe_id>/login and prompt for a password to edit a protected page for a saved dataset (e.g. the /data/<recipe_id>/edit, /data/<recipe_id>/tagger, /data/<recipe_id>/source, or /data/<recipe_id>/save page).
+* A _requests.exceptions.SSLError_ will trigger a redirect to /data/source or /data/<recipe_id>/source to give the user an option to disable strict SSL certificate checking.
+* Any other exception will result in an error message being displayed, _except_ that the /data/edit page will catch the exceptions itself so that users can still edit the form to fix a problem.
 
 ## Modules
 
