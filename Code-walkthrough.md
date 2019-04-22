@@ -41,7 +41,7 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 ### ``hxl_proxy.preview`` - wrapper class to preview partial datasets
 [hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/preview.py)
 
-### ``hxl_proxy.reverse_proxied`` - support for running the Proxy in a subpath
+### ``hxl_proxy.reverse_proxied`` - subpath-deployment support
 [hxl\_proxy/reverse\_proxied.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/reverse_proxied.py)
 
 ### ``hxl_proxy.util`` - miscellaneous utility functions
