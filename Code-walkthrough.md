@@ -1,0 +1,5 @@
+The [HXL Proxy](https://proxy.hxlstandard.org) is a service-side web application following standard [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) and [REST](https://en.m.wikipedia.org/wiki/Representational_state_transfer) design patterns. Its primary goal is to act as a **data proxy**, accepting HTTP requests for datasets, fetching the source data from elsewhere, transforming it according to a **recipe**, then returning the transformed data as the HTTP response. To clients, this process is transparent, and it appears that they are simply downloading static CSV or JSON data.
+
+## Major component technologies
+
+The Proxy is a [Python3](https://www.python.org) application using the lightweight [Flask](http://flask.pocoo.org/) web framework, which builds on the [Werkzeug](https://palletsprojects.com/p/werkzeug/) library. Flask and Werkzeug use the standard Python [Web Server Gateway Interface](WSGI), which allows the Proxy to work under any major HTTP server, including Apache or Nginx.
