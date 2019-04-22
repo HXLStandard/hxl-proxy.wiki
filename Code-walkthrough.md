@@ -14,35 +14,35 @@ You can find all Python library dependencies in the [requirements.txt](https://g
 
 ## Modules
 
-### hxl\_proxy
+### ``hxl_proxy`` - top-level module variables
 [hxl\_proxy/\_\_init\_\_.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/__init__.py)
 
-### hxl\_proxy.auth
+### ``hxl_proxy.auth`` - OAuth2 authentication support 
 [hxl\_proxy/auth.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/auth.py)
 
-### hxl\_proxy.controllers
+### ``hxl_proxy.controllers`` - controllers for incoming HTTP requests
 [hxl\_proxy/controllers.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/controllers.py)
 
-### hxl\_proxy.dao
+### ``hxl_proxy.dao`` - database access
 [hxl\_proxy/dao.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/dao.py)
 
-### hxl\_proxy.default\_config
+### ``hxl_proxy.default_config`` - default configuration
 [hxl\_proxy/default\_config.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/default_config.py)
 
-### hxl\_proxy.exceptions
+### ``hxl_proxy.exceptions`` - Proxy-specific exceptions
 [hxl\_proxy/exceptions.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/exceptions.py)
 
-### hxl\_proxy.filters
+### ``hxl_proxy.filters`` - build libhxl tagger and filter
 [hxl\_proxy/filters.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/filters.py)
 
-### hxl\_proxy.pcodes
+### ``hxl_proxy.pcodes`` - fetch P-code data from iTOS
 [hxl\_proxy/pcodes.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/pcodes.py)
 
-### hxl\_proxy.preview
+### ``hxl_proxy.preview`` - wrapper class to preview partial datasets
 [hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/preview.py)
 
-### hxl\_proxy.reverse_proxied
+### ``hxl_proxy.reverse_proxied`` - support for running the Proxy in a subpath
 [hxl\_proxy/reverse\_proxied.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/reverse_proxied.py)
 
-### hxl\_proxy.util
+### ``hxl_proxy.util`` - miscellaneous utility functions
 [hxl\_proxy/util.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/util.py)
