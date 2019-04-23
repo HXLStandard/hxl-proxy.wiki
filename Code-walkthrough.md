@@ -1,3 +1,5 @@
+**Audience:** software developers who wish to contribute code to the HXL Proxy.
+
 The [HXL Proxy](https://proxy.hxlstandard.org) is a service-side web application following standard [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) and [REST](https://en.m.wikipedia.org/wiki/Representational_state_transfer) design patterns. Its primary goal is to act as a **data proxy**, accepting HTTP requests for [HXL-hashtagged](http://hxlstandard.org) datasets, fetching the source data from elsewhere, transforming it according to a **recipe**, then returning the transformed data as the HTTP response. To clients, this process is transparent, and it appears that they are simply downloading static CSV or JSON data.
 
 ## 1. Dependencies
