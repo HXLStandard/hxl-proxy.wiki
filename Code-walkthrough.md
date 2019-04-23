@@ -38,32 +38,36 @@ The most-important module to understand is [hxl\_proxy.controllers](#module-hxl_
 ### Module: hxl\_proxy
 Source code: [hxl\_proxy/\_\_init\_\_.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/__init__.py)
 
-_TODO_
+The top-level module creates the Flask application, loads the site configuration, and sets up the output cache. It will rarely be necessary to edit this file.
 
 ### Module: hxl\_proxy.auth
 Source code: [hxl\_proxy/auth.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/auth.py)
 
-_TODO_
+Support for OAuth2 remote authentication via Humanitarian.ID. H.ID support is currently inactive.
 
 ### Module: hxl_proxy.controllers
 Source code: [hxl\_proxy/controllers.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/controllers.py)
 
-_TODO_
+The main starting point for making changes or tracing the code flow. This module defines the top level controller functions and error handlers that call all of the other code in the HXL Proxy. Controllers are marked with the Flask @app.route decorator.
 
 ### Module: hxl\_proxy.dao
 Source code: [hxl\_proxy/dao.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/dao.py)
 
-_TODO_
+Database access. All code for accessing a SQLite3 or MySQL database is grouped in this module, for easy update. It contains [CRUD](https://en.wikipedia.org/wiki/Create%2C_read%2C_update_and_delete) functions for saved recipes and for user profiles (the user profiles are linked to Humanitarian.ID logins, and not currently in use).
+
+Any future database-access functions should go in this module, and no other module should ever have direct database dependencies.
+
+Note that the this module also uses the hxl\_proxy/schema-mysql.sql and hxl\_proxy/schema-sqlite3.sql files to set up new, blank databases.
 
 ### Module: hxl\_proxy.default_config
 Source code: [hxl\_proxy/default\_config.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/default_config.py)
 
-_TODO_
+A generic configuration file that fills in default values, which the user can override with a custom config file. The top-level hxl\_proxy module loads this default config.
 
 ### Module: hxl\_proxy.exceptions
 Source code: [hxl\_proxy/exceptions.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/exceptions.py)
 
-_TODO_
+HXL-Proxy-specific exceptions. Currently contains only hxl\_proxy.exceptions.RedirectException for forcing an HTTP redirect. Add other exceptions to this module.
 
 ### Module: hxl\_proxy.filters
 Source code: [hxl\_proxy/filters.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/filters.py)
