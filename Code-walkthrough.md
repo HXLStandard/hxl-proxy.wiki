@@ -74,17 +74,17 @@ HXL-Proxy-specific exceptions. Currently contains only hxl\_proxy.exceptions.Red
 ### Module: hxl\_proxy.filters
 Source code: [hxl\_proxy/filters.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/filters.py)
 
-_TODO_
+Functions for parsing recipes to create a libhxl-python tagger and filter chain. The main entry point is the _setup\_filters_ function, which returns a hxl.model.Source object for further processing. The [[filters]] do all of the transformation work, and most data-related controllers use this module after building a recipe.
 
 ### Module: hxl\_proxy.pcodes
 Source code: [hxl\_proxy/pcodes.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/pcodes.py)
 
-_TODO_
+Functions for reading P-code (geocode) data from the iTOS web service and converting it to simple, HXL-hashtagged spreadsheets, via the /pcodes endpoint. Not part of the core HXL Proxy functionality. You can usually ignore this module.
 
 ### Module: hxl\_proxy.preview
 Source code: [hxl\_proxy/preview.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/preview.py)
 
-_TODO_
+Holds a single class hxl\_proxy.preview.PreviewFilter that reads only a limited number of rows of data and then stops. Used in the /data/edit page, and also on the main /data page to avoid excessively-long datasets.
 
 ### Module: hxl\_proxy.recipes
 Source code: [``hxl_proxy/preview.py``](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/recipes.py)
@@ -96,12 +96,12 @@ Most of the controllers in hxl\_proxy.controllers will construct a Recipe object
 ### Module: hxl\_proxy.reverse_proxied
 Source code: [hxl\_proxy/reverse\_proxied.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/reverse_proxied.py)
 
-_TODO_
+Special support for using the HXL Proxy in a subpath. Note that the Proxy is not fully designed for subpath deployment — the main backend functions will work, but some links will fail. You can usually ignore this module.
 
 ### Module: hxl_proxy.util
 Source code: [hxl\_proxy/util.py](https://github.com/HXLStandard/hxl-proxy/blob/master/hxl_proxy/util.py)
 
-_TODO_
+This module is a bit of a dumping ground for different kinds of support functions, including (but not limited to) template-support rendering functions. Reorganisation is ongoing.
 
 ## 4. Templates
 
