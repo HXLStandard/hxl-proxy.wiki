@@ -36,7 +36,7 @@ Goal | Suggestions
 Remove duplicate rows | Use the [[Deduplicate rows filter]] to keep only the first copy of each row. If you have a combination of columns that form a unique identifier (e.g. #meta+id or #org+code), use those as tags to look at.
 Normalise values for sorting and charting | Use the [[Clean data filter]] to standardise the representation of dates and numbers, and to remove extra whitespace.
 Find outlier values (potential typos) | Use the [[Count rows filter]] to display the number of times each value appears in a column, then optionally use the [[Sort rows filter]] to bring the rarest occurrences to the top.
-Fix an error or variant that keeps appearing in input data | Start a [[replacement map|replacement maps]] (perhaps as a Google Sheet or spreadsheet in a shared Dropbox folder), then use the [[Replace data (mapping table) filter]] to fix values automatically.
+Fix an error or variant that keeps appearing in input data | Start a [[replacement map\|replacement maps]] (perhaps as a Google Sheet or spreadsheet in a shared Dropbox folder), then use the [[Replace data (mapping table) filter]] to fix values automatically.
 Fix spelling variations in district names | Use the [[Merge columns filter]] to pull standardised spellings from another dataset, with #adm1+code as the merge key, and #adm1+name as the column to copy. Select the "Use existing columns" and "Overwrite existing values" options to replace the current spellings in your source dataset.
 
 ## Interoperability
