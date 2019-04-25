@@ -45,4 +45,4 @@ Goal | Suggestions
 --- | ---
 Compare data from different countries, where the country is not specified | For each input dataset, use the [[Add column filter]] to add #country+name and #country+code as fixed values to every row before [[merging|Merge columns filter]] or [[appending|Append datasets filter]] the data. A similar approach works for any value left implied in the dataset, including #source, #sector, #org, or even #date.
 Pull population data for districts from a different dataset | Ensure that the sources have a shared key, such as a P-code in the #adm1+code column, then use the [[Merge columns filter]] to pull data from other datasets into your source dataset.
-Check that the organisation identifiers in a dataset are correct | Use a [[HXL schema|HXL schemas]] and the [[Validation page]] to check the #org+code column against values in a separate, master dataset listing organisation names and codes.
+Check that the organisation identifiers in a dataset are correct | Use a [[HXL schema\|HXL schemas]] and the [[Validation page]] to check the #org+code column against values in a separate, master dataset listing organisation names and codes.
