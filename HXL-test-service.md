@@ -1,4 +1,4 @@
-The ```HXL test service``` at https://proxy.hxlstandard.org/hxl-test.json checks whether a URL points to a well-formed HXL dataset (one readable by the Proxy).
+The ```HXL test service``` at https://proxy.hxlstandard.org/api/hxl-test.json checks whether a URL points to a well-formed HXL dataset (one readable by the Proxy).
 
 | Parameter | Is required? | Description |
 | -- | -- | -- |
