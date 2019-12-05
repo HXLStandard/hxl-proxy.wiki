@@ -9,7 +9,7 @@ The HXL Proxy's **Data-preview service** generates a raw (non-HXL-processed) pre
 
 The results include a CORS header to allow in-browser Javascript use.
 
-== Example ==
+## Examples
 
 Preview a Google Sheet, all rows, and return the results as JSON:
 
