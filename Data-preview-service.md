@@ -11,6 +11,14 @@ The results include a CORS header to allow in-browser Javascript use.
 
 == Example ==
 
-Preview a Google Sheet, first two rows, and return the results as JSON:
+Preview a Google Sheet, all rows, and return the results as JSON:
 
 https://proxy.hxlstandard.org/api/data-preview.json?url=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1ytPD-f4a8CbNKTfMS3EqZOpBo9LWCk_NDKxJCgmpXA8%2Fedit%23gid%3D1101521524
+
+Same as the above, but with CSV output (UTF-8 character encoding):
+
+https://beta.proxy.hxlstandard.org/api/data-preview.csv?url=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1ytPD-f4a8CbNKTfMS3EqZOpBo9LWCk_NDKxJCgmpXA8%2Fedit%23gid%3D1101521524
+
+JSON output, but limited to just the first 2 rows:
+
+https://proxy.hxlstandard.org/api/data-preview.json?rows=2&url=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1ytPD-f4a8CbNKTfMS3EqZOpBo9LWCk_NDKxJCgmpXA8%2Fedit%23gid%3D1101521524
