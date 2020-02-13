@@ -1,9 +1,9 @@
-The HXL Proxy's ``hashing service`` generates an MD5 hash for either an entire HXL dataset, or just the header and hashtag rows. The service is located at https://proxy.hxlstandard.org/api/hash and takes the following parameters:
+The HXL Proxy's **Hashing service** at ``/api/hash`` generates an MD5 hash for either an entire HXL dataset, or just the header and hashtag rows. The service takes the following parameters:
 
 | Parameter | Is required? | Description |
 | -- | -- | -- |
-| url | yes | URL of the HXL dataset to hash |
-| headers_only | no | If provided ("on"), hash only the last header row and the hashtag row |
+| **url** | yes | URL of the HXL dataset to hash |
+| _headers_only_ | no | If provided ("on"), hash only the last header row and the hashtag row |
 
 ## Output
 
