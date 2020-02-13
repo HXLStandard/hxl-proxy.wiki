@@ -1,4 +1,4 @@
-The HXL Proxy's **Data-preview service** generates a raw (non-HXL-processed) preview of any tabular data source that the HXL Proxy can read. The service is located at https://proxy.hxlstandard.org/api/data-preview.json (for JSON output) and https://proxy.hxlstandard.org/api/data-preview.csv (for CSV output), and accepts the following GET parameters:
+The HXL Proxy's **Data-preview service** at ``/api/data-preview.csv`` and ``/api/data-preview.json`` generates a raw (non-HXL-processed) preview of any tabular data source that the HXL Proxy can read. The service accepts the following GET parameters:
 
 | Parameter | Is required? | Description |
 | -- | -- | -- |
@@ -8,6 +8,8 @@ The HXL Proxy's **Data-preview service** generates a raw (non-HXL-processed) pre
 | _force_ | no | If the value is "on", skip caching (defaults to a one-hour cache for both input and output) |
 
 The results include a CORS header to allow in-browser Javascript use.
+
+To get a list of all the sheets in a Microsoft Excel workbook, use the [[Data preview sheets]] API endpoint.
 
 ## Examples
 
