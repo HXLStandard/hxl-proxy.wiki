@@ -1,4 +1,4 @@
-The HXL Proxy's **Data-preview-sheets service** returns a preview of the sheets names for any tabular data source that the HXL Proxy can read. If the data source is a csv or Google Sheets it will output a "Default" name. For a data source with multiple sheets the HXL Proxy will generate a list with sheets names. Note there is no data preview in the output, only the sheets names. The service is located at https://proxy.hxlstandard.org/api/data-preview-sheets.json (for JSON output) and https://proxy.hxlstandard.org/api/data-preview-sheets.csv (for CSV output), and accepts the following GET parameters:
+The HXL Proxy's **Data-preview-sheets service** returns a list of the sheet indices and names in a Microsoft Excel workbook. The service is located at https://proxy.hxlstandard.org/api/data-preview-sheets.json (for JSON output) and https://proxy.hxlstandard.org/api/data-preview-sheets.csv (for CSV output), and accepts the following GET parameters:
 
 | Parameter | Is required? | Description |
 | -- | -- | -- |
@@ -7,13 +7,17 @@ The HXL Proxy's **Data-preview-sheets service** returns a preview of the sheets 
 
 The results include a CORS header to allow in-browser Javascript use.
 
+Note that there is no data preview in the output, only the sheet names and indices (you can get the contents of each sheet using the [[Data preview service]]). If the data source not a Microsoft Excel file, the service will list a single sheet with the name "Default."
+
 ## Examples
+List the sheets in the Excel workbook at https://data.humdata.org/dataset/mpi-in-syria in JSON format:
 
-Preview a Google Sheet, all rows, and return the results as JSON:
+https://proxy.hxlstandard.org/api/data-preview-sheets.json?url=https%3A%2F%2Fdata.humdata.org%2Fdataset%2Fmpi-in-syria
 
-https://proxy.hxlstandard.org/api/data-preview-sheets.json?url=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1ytPD-f4a8CbNKTfMS3EqZOpBo9LWCk_NDKxJCgmpXA8%2Fedit%23gid%3D1101521524
+List the same sheets with the output in CSV format (UTF-8 character encoding):
 
-Same as the above, but with CSV output (UTF-8 character encoding):
+https://proxy.hxlstandard.org/api/data-preview-sheets.csv?url=https%3A%2F%2Fdata.humdata.org%2Fdataset%2Fmpi-in-syria
 
-https://proxy.hxlstandard.org/api/data-preview-sheets.csv?url=https%3A%2F%2Fdocs.google.com%2Fspreadsheets%2Fd%2F1ytPD-f4a8CbNKTfMS3EqZOpBo9LWCk_NDKxJCgmpXA8%2Fedit%23gid%3D1101521524
+Retrieve the contents of the first sheet (index 0) using the [[Data preview service]] API endpoint:
 
+https://proxy.hxlstandard.org/api/data-preview.json?sheet=0&url=https%3A%2F%2Fdata.humdata.org%2Fdataset%2Fmpi-in-syria
