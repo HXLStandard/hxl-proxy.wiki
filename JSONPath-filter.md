@@ -14,6 +14,8 @@ You can use the _tag pattern_ and _row queries_ options below to be selective ab
 
 **Apply only to rows matching this query:** a [[row query|Row queries]] matching the rows to consider. If omitted, the filter will apply to all rows.
 
+**Flatten:** if there are multiple results for the path, instead of printing a JSON list, use a flat text list separated with " | ".
+
 ## Example
 
 Extracting in the #status column using the JSONPath ``metadata.status``
