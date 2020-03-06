@@ -147,6 +147,20 @@ filter | yes | The filter type | Always "fill"
 pattern | no | A tag pattern (see [[Tag patterns]]) matching the column(s) that should be filled (if omitted, fill all). | "#affected"
 queries | no | One or more [[Row queries]] to filter rows that will be ignored during filling. | "sector=wash"
 
+### [[Explode data filter]] properties
+
+```
+{ "filter": "implode",
+  "label_pattern": "#date+year",
+  "value_pattern": "#affected" }
+```
+
+Property | Required | Description | Example
+--- | --- | --- | ---
+filter | yes | The filter type | Always "implode"
+label_pattern | yes | Tag pattern to match the column holding labels. | "#date+year"
+value_pattern | yes | Tag pattern to match the column holding values. | "#affected"
+
 ### [[JSONPath filter]] properties
 
 ```
