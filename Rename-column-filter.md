@@ -1,4 +1,4 @@
-<img src="http://www.clipular.com/c/5058862810136576.png?k=YwhJ5GP-6iP612aoidIHcadEKPE" alt="Rename column filter form" width="300" align="right"/>
+<img src="./screenshots/rename-filter.png" alt="Rename column filter form" width="300" align="right"/>
 
 The **Rename column filter** on the [[Recipe page]] allows you to change the hashtag and header text for columns that match a [[tag pattern|tag patterns]].
 
@@ -8,9 +8,11 @@ This filter is especially common after complex filters like the [[Count rows fil
 
 **Original tag or pattern:** (required) the [[tag pattern|tag patterns]] for the column to rename. The HXL Proxy will rename _all_ matching columns.
 
-**New tag:** (require) the new hashtag and attributes to use for the column.
+**Choose only columns with this header:** in addition to filtering on the tag pattern, also filter by text header (case- and whitespace-insensitive).
 
-**New display header:** the new text header to show above the hashtag.
+**New tag:** (required) the new hashtag and attributes to use for the column.
+
+**New display header:** the new text header to show above the hashtag. If omitted, keep the existing header.
 
 ## Example
 
