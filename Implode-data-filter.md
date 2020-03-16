@@ -16,9 +16,13 @@ Note that only one labels column and one values column is allowed. The Proxy wil
 
 ## Example
 
+Labels column: #date+year
+
+Values column: #inneed
+
 ### Before (narrow data)
 
-District | -- | -- 
+District | Year | People in need 
 --- | --- | ---
 \#adm1 | #date+year | #inneed
 Coast | 2010 | 5000
