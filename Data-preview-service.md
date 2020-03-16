@@ -4,6 +4,7 @@ The HXL Proxy's **Data-preview service** at ``/api/data-preview.csv`` and ``/api
 | -- | -- | -- |
 | **url** | yes | URL of the dataset to preview (must be publicly readable) |
 | _sheet_ | no | The zero-based index of the sheet/tab to preview, if the source is an Excel workbook (defaults to 0 for the first sheet). Note that this does _not_ apply to Google Sheets; use the full URL with the hash to get a specific tab |
+| _filename_ | no | The download filename (defaults to data-preview.csv or data-preview.json) |
 | _rows_ | no | The maximum number of rows to return (defaults to -1, for all) |
 | _force_ | no | If the value is "on", skip caching (defaults to a one-hour cache for both input and output) |
 
