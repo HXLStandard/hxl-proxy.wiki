@@ -1,4 +1,4 @@
-<img src="./screenshots/home-page.png" alt="HXL Proxy home page" style="float: right; width: 300px; border: 1px solid;" />
+<img src="./screenshots/home-page.png" alt="HXL Proxy home page" width="300" align="right" />
 
 Welcome to the **[HXL Proxy](https://proxy.hxlstandard.org)**, a tool for cleaning, transforming, merging, and validating data tagged using the [Humanitarian Exchange Language](http://hxlstandard.org) (HXL) standard. 
 

@@ -1,4 +1,4 @@
-<img src="./screenshots/home-page.png" alt="HXL Proxy home page" style="float: right; width: 300px; border: 1px solid;" />
+<img src="./screenshots/home-page.png" alt="HXL Proxy home page" width="300" align="right" />
 
 The **Source page** is the normal starting page when working with the HXL Proxy's interactive interface. The HXL Proxy can read from any publicly-accessible online data source. It understands several [[File formats]].
 
