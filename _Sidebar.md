@@ -1,5 +1,4 @@
 * **[[Home]]**
-* **[[What's new?|Changes]]**
 * **[[Use cases]]**
 * **Core workflow**
   * [[Source page]]
@@ -16,7 +15,6 @@
   * [[HXL schemas]]
   * [[Replacement maps]]
 * **For coders**
-  * [[Code walkthrough]]
   * [[API]]
   * [[JSON recipes]]
   * [[JSON data sources]]

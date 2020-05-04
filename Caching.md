@@ -10,4 +10,6 @@ Note that you will _always_ see the latest output version when you're working on
 
 The associated URL parameter is _force,_ so adding "&force=on" to a HXL Proxy link will also turn off caching.
 
- 
+## P-codes
+
+The [[P-code service]] caches for 7 days, to reduce the load on the upstream API.
