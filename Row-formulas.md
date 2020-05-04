@@ -92,6 +92,10 @@ If the argument is a number, round it to the nearest integer.
 
 The result is a string joining all of the values in the expanded parameter list except for the first one, which the function uses as a separator. For example ``join("|", #sector)`` will produce a concatenated string of values of all the #sector columns in the row, separated by "|". Unlike other functions, this one does _not_ ignore empty values, but will also include them in the concatenated string.
 
+### today()
+
+Resolves to the current date in YYYY-MM-DD format. Does not make reference to any data in the row. You can use this to add a fixed column with the current date, or on the right side of a [[row query|row queries]] to test against the current date, e.g. "#date+end <= {{ today() }}"
+
 ### datedif(date1, date2[, unit])
 
 The result is the difference between the two dates. The number is always positive and rounded to the nearest integer, and will depend on the unit specified: "D" for days, "W" for weeks, "M" for months (using 30-day periods), or "Y" for years (using 365-day periods). The default is "D" if you do not provide a unit.
