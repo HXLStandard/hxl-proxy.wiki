@@ -8,10 +8,13 @@
     * _[[Filters]]_
   * [[View page]]
   * [[Save page]]
-* **Visualisation**
-  * [[Chart page]]
-  * [[Map page]]
-  * [[Validation page]]
+* **Special topics**
+  * [[Caching]]
+  * [[Tag patterns]]
+  * [[Row queries]]
+  * [[Row formulas]]
+  * [[HXL schemas]]
+  * [[Replacement maps]]
 * **For coders**
   * [[Code walkthrough]]
   * [[API]]
