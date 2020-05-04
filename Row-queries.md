@@ -6,6 +6,12 @@ org+name=unicef
 
 This query selects every row where the value "unicef" (case-insensitive) appears in a column that matches the tag pattern "org+name" (note that the tag pattern omits the initial '#' &mdash; it is optional in queries and most other places that tag patterns appear.)  
 
+In place of a literal value on the right, you can also use a [[row formula|row formulas]]. For example, this row query will select every row where the value of the _#targeted_ column is less than half the value of the _#affected_ column:
+
+```
+#targeted < {{ #affected / 2 }}
+```
+
 ## Operators
 
 The following operators are available:
