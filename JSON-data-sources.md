@@ -8,10 +8,10 @@ The [JSON](https://en.wikipedia.org/wiki/JSON) representation is an object (dict
 
 Property | Required | Description | Example
 --- | --- | --- | ---
-input | yes | A [[URL|Special URL handling]] or another embedded source. | http://www.example.org/data.csv
+input | yes | A [[URL\|Special URL handling]] or another embedded source. | http://www.example.org/data.csv
 sheet_index | no | The zero-based index of the tab to use in an Excel workbook. | 1
-tagger | no | A [[JSON tagger|JSON taggers]] for adding hashtags to a non-HXL source. | ``{"specs": {"Cluster":"#sector", "Organisation": "#org"}}``
-recipe | no | A [[JSON recipe|JSON recipes]] for transforming the source. | ``[{"filter": "count", "patterns": "adm1"}]``
+tagger | no | A [[JSON tagger\|JSON taggers]] for adding hashtags to a non-HXL source. | ``{"specs": {"Cluster":"#sector", "Organisation": "#org"}}``
+recipe | no | A [[JSON recipe\|JSON recipes]] for transforming the source. | ``[{"filter": "count", "patterns": "adm1"}]``
 
 
 ## Example
