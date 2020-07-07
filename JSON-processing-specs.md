@@ -31,7 +31,7 @@ with open("my-spec.json", "r") as input:
 
 ## Properties
 
-The processing spec is a [JSON](https://en.wikipedia.org/wiki/JSON) object with the following top-level properties (only _input_ is required): following properties:
+The processing spec is a [JSON](https://en.wikipedia.org/wiki/JSON) object with the following top-level properties, many of which are similar to the options on the [[Source|Source page]] and [[Recipe|Recipe page]] pages (the only required property is _input_):
 
 Property | JSON dataype | Description
 -- | -- | --
@@ -41,7 +41,7 @@ timeout | int | The number of seconds to wait before timing out a web connection
 verify_ssl | boolean | If false, don't verify SSL certificates (useful for self-signed certs). Defaults to true.
 http_headers | object | Custom HTTP headers to add to the request for the dataset (such as _Authorization_). The object's properties are the headers, and the values are the header values.
 encoding | string | Character encoding to use for CSV data, such as "utf-8" (will attempt to detect by default).
-tagger | object | A [[JSON tagger\|JSON taggers]] object defining HXL hashtags and attributes to add to an untagged dataset, similar to the [[Tagger]]. 
+tagger | object | A [[JSON tagger\|JSON taggers]] object defining HXL hashtags and attributes to add to an untagged dataset, similar to the [[Tagger page]]. 
 recipe | array | A list of zero or more [[JSON filter\|JSON recipes]] object(s) configuring filters to apply to the dataset.
 
 (There is an additional property, _allow\_local_, that is available only in the commandline script or Python library. If true, it will allow _input_ to be a local filename instead of a URL.)
