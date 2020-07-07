@@ -20,6 +20,7 @@
   * [[JSON data format]]
   * [[Validation service]]
 * **Additional API services**
+  * [[Process JSON spec]]
   * [[Hashing service]]
   * [[HXL test service]]
   * [[P-code service]]
