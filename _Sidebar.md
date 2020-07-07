@@ -16,9 +16,7 @@
   * [[Replacement maps]]
 * **For coders**
   * [[API]]
-  * [[JSON recipes]]
-  * [[JSON data sources]]
-  * [[JSON taggers]]
+  * [[JSON processing specs]]
   * [[JSON data format]]
   * [[Validation service]]
 * **Additional API services**
