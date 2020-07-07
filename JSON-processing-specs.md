@@ -20,6 +20,15 @@ Every [[filter|Filters]] in the HXL Proxy is also available in the JSON processi
 $ hxlspec spec.json > output.csv
 ```
 
+Alternatively, you can import a spec in your own Python code list this, and then operate on it like any other dataset:
+
+```
+import hxl.io, json
+
+with open("my-spec.json", "r") as input:
+    dataset = hxl.io.from_spec(json.load(input))
+```
+
 ## Properties
 
 The processing spec is a [JSON](https://en.wikipedia.org/wiki/JSON) object with the following top-level properties (only _input_ is required): following properties:
