@@ -1,8 +1,6 @@
 _(For coders)_
 
-A **JSON tagger** is a [JSON](https://en.wikipedia.org/wiki/JSON) specification for adding [HXL hashtags](http://hxlstandard.org) to an untagged dataset.
-
-Currently, you can use a JSON tagger for the _tagger_ property of a [[JSON data source|JSON data sources]]. Soon, you will also be able to provide it directly to the HXL Proxy via a &tagger HTTP parameter.
+A **JSON tagger** is a [JSON](https://en.wikipedia.org/wiki/JSON) specification for adding [HXL hashtags](http://hxlstandard.org) to an untagged dataset, an optional part of a [[JSON processing spec|JSON processing specs]] (the value of the top-level _tagger_ property).
 
 ## Properties
 
@@ -16,13 +14,24 @@ match_all | no | If the value is truthy, the keys in the _specs_ property must m
 
 ## Example
 
+The value of the _tagger_ property in the [[processing spec|JSON processing specs]] is the tagging info:
+
 ```
 {
-    "default_tag": "affected+label",
-    "match_all": 1,
-    "specs": {
-        "country": "#country+name",
-        "country code": "#country+code"
-    }
+    "input": "http://example.org/untagged-dataset.csv",
+    "tagger": {
+        "default_tag": "affected+label",
+        "match_all": 1,
+        "specs": {
+            "country": "#country+name",
+            "country code": "#country+code"
+        }
+    },
+    "recipe": [
+        {
+            "filter": "count",
+            "patterns": "sector"
+        }
+    ]
 }
 ````
