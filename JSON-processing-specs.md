@@ -1,47 +1,38 @@
 _(For coders)_
 
-A **JSON data source** is a JSON encoding for including a separate HXL source URL and transformation recipe inside a higher-level [[JSON recipe|JSON recipes]]. You can use a JSON data source wherever you would include the URL of a HXL dataset.
+A **JSON processing spec** allows to to specify the entire processing chain for a HXL dataset as a [JSON](https://en.wikipedia.org/wiki/JSON) object. Here is a simple example:
+
+```
+{
+    "input": "https://docs.google.com/spreadsheets/d/1ytPD-f4a8CbNKTfMS3EqZOpBo9LWCk_NDKxJCgmpXA8/edit#gid=1101521524",
+    "recipe": [
+        {
+            "filter": "count",
+            "patterns": "sector"
+        }
+    ]
+}
+```
+
+Every [[filter|Filters]] in the HXL Proxy is also available in the JSON processing spec. The advantage of these specs is that you can store and version-control them outside of the HXL Proxy, and can easily roll back changes when there's a problem. The [[Process JSON spec]] API endpoint allows you to execute the processing specs on the HXL Proxy and get the results, or you can use the _hxlspec_ command from the Python [Python libhxl package](https://pypi.org/project/libhxl/), like this:
+
+```
+$ hxlspec spec.json > output.csv
+```
 
 ## Properties
 
-The [JSON](https://en.wikipedia.org/wiki/JSON) representation is an object (dictionary) with the following properties:
+The processing spec is a [JSON](https://en.wikipedia.org/wiki/JSON) object with the following top-level properties (only _input_ is required): following properties:
 
-Property | Required | Description | Example
---- | --- | --- | ---
-input | yes | A [[URL\|Special URL handling]] or another embedded source. | http://www.example.org/data.csv
-sheet_index | no | The zero-based index of the tab to use in an Excel workbook. | 1
-tagger | no | A [[JSON tagger\|JSON taggers]] for adding hashtags to a non-HXL source. | ``{"specs": {"Cluster":"#sector", "Organisation": "#org"}}``
-recipe | no | A [[JSON recipe\|JSON recipes]] for transforming the source. | ``[{"filter": "count", "patterns": "adm1"}]``
+Property | JSON dataype | Description
+-- | -- | --
+**input** | string (URL) | (required) the URL of the dataset to use.
+sheet_index | int | If _input_ points to an Excel workbook, this specifies which sheet to use (starting from 1). If unspecified, use the first sheet with HXL hashtags.
+timeout | int | The number of seconds to wait before timing out a web connection.
+verify_ssl | boolean | If false, don't verify SSL certificates (useful for self-signed certs). Defaults to true.
+http_headers | object | Custom HTTP headers to add to the request for the dataset (such as _Authorization_). The object's properties are the headers, and the values are the header values.
+encoding | string | Character encoding to use for CSV data, such as "utf-8" (will attempt to detect by default).
+tagger | object | A [[JSON tagger\|JSON taggers]] object defining HXL hashtags and attributes to add to an untagged dataset, similar to the [[Tagger]]. 
+recipe | array | A list of zero or more [[JSON filter\|JSON recipes]] object(s) configuring filters to apply to the dataset.
 
-
-## Example
-
-The following [[JSON recipe|JSON recipes]] includes one [[Append datasets filter]] that references the appended dataset directly by URL:
-
-```
-[
-    {
-        "filter": "append",
-        "append_source": "http://example.org/data.csv"
-    }
-] 
-```
-
-If we needed to transform (or even [[tag|JSON taggers]]) that dataset before appending it, we could replace the URL with a JSON data spec (in this case, we want to append only the rows that refer to the WASH sector):
-
-```
-[
-    {
-        "filter": "append",
-        "append_source": {
-            "input": "http://example.org/data.csv",
-            "recipe": [
-                {
-                    "filter": "with_rows",
-                    "queries": "sector=wash"
-                }
-            ]
-        }
-    }
-] 
-```
+(There is an additional property, _allow\_local_, that is available only in the commandline script or Python library. If true, it will allow _input_ to be a local filename instead of a URL.)
