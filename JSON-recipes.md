@@ -4,13 +4,36 @@ As an alternative to using the web forms linked from the [[Filters]] article, ad
 
 ```
 [
-    { "filter": 'with_rows',
-      "queries": ['org=unicef'] },
-
-    { "filter": 'count',
-      "tags": 'adm1+name'}
+    {
+        "filter": "with_rows",
+        "queries": "org=unicef"
+    },
+    { 
+        "filter": "count",
+        "tags": "#adm1+name"
+    }
 ]
 ```
+
+For the [[Process JSON spec]] service, you embed the list of filters as the value of the _recipe_ property in a [[JSON processing spec|JSON processing specs]]:
+
+```
+{
+    "input": "http://example.org/dataset.csv",
+    "recipe": [
+        {
+            "filter": "with_rows",
+            "queries": "org=unicef"
+        },
+        { 
+            "filter": "count",
+            "tags": "#adm1+name"
+        }
+    ]
+}
+```
+
+In both cases, the HXL Proxy will apply the filters in the order you list them, using the output from one as the input to the next. The output of the last filter will be the result of the processing chain.
 
 ## Filter properties
 
