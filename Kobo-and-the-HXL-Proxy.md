@@ -2,7 +2,7 @@ The HXL Proxy is able to read HXL-hashtagged survey results directly from https:
 
 1. Log into https://kobo.humanitarianresponse.info
 
-2. Navigate to https://kobo.humanitarianresponse.info/#/account-settings then scroll down to "API token", click the eye-shaped icon to make the token visible, then copy it. The token will be a 40-character sequence of apparently-random letters and digits like this: ``098f6bcd4621d373cade4e832627b4f62145971c`` (save for future use; it will be the same for all your Kobo surveys).
+2. Navigate to https://kobo.humanitarianresponse.info/#/account-settings then scroll down to "API token", click the eye-shaped icon to make the token visible, and copy it. The token will be a 40-character sequence of apparently-random letters and digits like this: ``098f6bcd4621d373cade4e832627b4f62145971c`` (save for future use; it will be the same for all your Kobo surveys).
 
 3. Still in Kobo, navigate to your survey's landing page. It should look like this: ``https://kobo.humanitarianresponse.info/#/forms/<asset_id>/summary`` (where <asset_id> is a different sequence of apparently-random characters).
 
