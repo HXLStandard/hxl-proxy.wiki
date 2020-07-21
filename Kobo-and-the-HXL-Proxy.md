@@ -8,7 +8,7 @@ The HXL Proxy is able to read HXL-hashtagged survey results directly from https:
 
 4. Paste the survey URL (from the browser address bar) into the [[Source page]] of the HXL Proxy in a different tab.
 
-5. The Proxy will immediately redirect you to the [[Save page]] and prompt you to create a new saved recipe. In addition to the use form fields, you will see a new one _Authorisation token (for Kobo or HDX)_ — in this field, enter "Token" followed by your API token from step 2 (e.g. "Token 098f6bcd4621d373cade4e832627b4f62145971c").
+5. The Proxy will immediately redirect you to the [[Save page]] and prompt you to create a new saved recipe. In addition to the usual form fields, you will see a new one _Authorisation token (for Kobo or HDX)_ — in this field, enter "Token" followed by your API token from step 2 (e.g. "Token 098f6bcd4621d373cade4e832627b4f62145971c").
 
 6. When you save, you will have a regular HXL Proxy saved recipe with a public read-only link. You can use the [[Recipe page]] to aggregate or remove sensitive data before sharing the link. The original survey data and the link to it will be hidden.
 
