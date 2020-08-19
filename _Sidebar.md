@@ -7,6 +7,8 @@
     * _[[Filters]]_
   * [[View page]]
   * [[Save page]]
+* **Tutorials**
+  * [[Working with Kobo]]
 * **Special topics**
   * [[Caching]]
   * [[Tag patterns]]
