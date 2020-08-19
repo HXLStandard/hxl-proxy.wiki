@@ -37,4 +37,22 @@ Visit https://proxy.hxlstandard.org/data/source and enter the survey URL into th
 
 ![Source page (screenshot)](https://raw.githubusercontent.com/wiki/HXLStandard/hxl-proxy/screenshots/proxy-kobo-source.png)
 
+## 4. Create your saved recipe
+
+Because the Kobo form requires authentication, the HXL Proxy will take you directly to the [[Save recipe page]]. At a minimum, you will need to enter a title for your recipe, and a password for modifying it. You also need to enter your Kobo API token (e.g. ``f402c62f611a95a40b4f6c47ab17f8e2e374ed``) into the "Authorisation token" field, with the word "TOKEN" before it. Then select "Save".
+
+![Save page (screenshot)](https://raw.githubusercontent.com/wiki/HXLStandard/hxl-proxy/screenshots/proxy-kobo-save.png)
+
+## 5. Save your short link
+
+After you save your recipe, you will see a display of your data, with a short link like https://proxy.hxlstandard.org/data/ea84e3
+
+![View page (screenshot)](https://raw.githubusercontent.com/wiki/HXLStandard/hxl-proxy/screenshots/proxy-kobo-view.png)
+
+Bookmark this URL, so that you can retrieve it later. This is a link you can share publicly, and it includes direct download links for CSV and JSON versions of you data. Before you share the link, however, you will likely need to add some recipe filters to make the data suitable for public use. See [[Recipe page]] and [[Privacy and protection use cases|Use-cases#user-content-privacy-and-protection]] for details.
+
+## 6. Share
+
+After you have applied suitable filters, you may share the links, use them to drive visualisations or dashboards, etc. To reduce the load on the Kobo server, the HXL Proxy will not create exports closer than four hours apart, so it can take up to four hours for new survey results to appear in the data from the HXL Proxy.
+
 
