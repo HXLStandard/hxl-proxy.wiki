@@ -39,7 +39,7 @@ Visit https://proxy.hxlstandard.org/data/source and enter the survey URL into th
 
 ## 4. Create your saved recipe
 
-Because the Kobo form requires authentication, the HXL Proxy will take you directly to the [[Save recipe page]]. At a minimum, you will need to enter a title for your recipe, and a password for modifying it. You also need to enter your Kobo API token (e.g. ``f402c62f611a95a40b4f6c47ab17f8e2e374ed``) into the "Authorisation token" field, with the word "TOKEN" before it. Then select "Save".
+Because the Kobo form requires authentication, the HXL Proxy will take you directly to the [[Save recipe page]]. At a minimum, you will need to enter a title for your recipe, and a password for modifying it. You also need to enter your Kobo API token with the word "TOKEN" before it (e.g. ``TOKEN f402c62f611a95a40b4f6c47ab17f8e2e374ed``) into the "Authorisation token" field. Then select "Save".
 
 <img src="https://raw.githubusercontent.com/wiki/HXLStandard/hxl-proxy/screenshots/proxy-kobo-save.png" alt="Save page (screenshot)" width="600" />
 
