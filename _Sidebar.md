@@ -8,7 +8,7 @@
   * [[View page]]
   * [[Save page]]
 * **Tutorials**
-  * [[Working with Kobo surveys]]
+  * [[Kobo surveys]]
 * **Special topics**
   * [[Caching]]
   * [[Tag patterns]]
