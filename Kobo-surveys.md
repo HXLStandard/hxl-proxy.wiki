@@ -51,6 +51,8 @@ After you save your recipe, you will see a display of your data, with a short li
 
 Bookmark this URL, so that you can retrieve it later. This is a link you can share publicly, and it includes direct download links for CSV and JSON versions of you data. Before you share the link, however, you will likely need to add some recipe filters to make the data suitable for public use. See [[Recipe page]] and [[Privacy and protection use cases|Use-cases#user-content-privacy-and-protection]] for details.
 
+> **Note:** If you have not defined HXL hashtags in your Kobo survey schema, the HXL Proxy will take you to the [[Tagger page]] first.
+
 ## 6. Share
 
 After you have applied suitable filters, you may share the links, use them to drive visualisations or dashboards, etc. Users will not be able to see your private Kobo API token or the link to the original survey data
