@@ -16,8 +16,25 @@ When you select the "eye" icon on the right, the token will become visible. Copy
 
 ## 2. Find the URL of your Kobo survey
 
-When you're logged into Kobo, you will find a list of your surveys at https://kobo.humanitarianresponse.info/#/forms Select that one that you'd like to open with the HXL Proxy.
+When you're logged into Kobo, you will find a list of your surveys at https://kobo.humanitarianresponse.info/#/forms Select the one that you'd like to open with the HXL Proxy.
 
 ![Kobo survey list (screenshot)](https://raw.githubusercontent.com/wiki/HXLStandard/hxl-proxy/screenshots/kobo-survey-list.png)
+
+When you have opened the survey, it will look like this:
+
+![Kobo survey page (screenshot)](https://raw.githubusercontent.com/wiki/HXLStandard/hxl-proxy/screenshots/kobo-survey-page.png)
+
+Copy and save the URL of this web page, which will be in the format ``https://kobo.humanitarianresponse.info/#/forms/445e3cd1032b85fa7ad15d/summary`` (where "``445e3cd1032b85fa7ad15d``" is the unique identifier for your survey).
+
+## 3. Open the survey in the HXL Proxy
+
+Now you have the two critical pieces of information that you need for the HXL Proxy to read your survey data:
+
+1. Your personal API access token (example: ``f402c62f611a95a40b4f6c47ab17f8e2e374ed``)
+2. The URL of your Kobo survey page (example: ``https://kobo.humanitarianresponse.info/#/forms/445e3cd1032b85fa7ad15d/summary``)
+
+Visit https://proxy.hxlstandard.org/data/source and enter the survey URL into the field and select "Next":
+
+![Source page (screenshot)](https://raw.githubusercontent.com/wiki/HXLStandard/hxl-proxy/screenshots/proxy-kobo-source.png)
 
 
