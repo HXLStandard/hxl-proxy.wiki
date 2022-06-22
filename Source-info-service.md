@@ -2,7 +2,7 @@ The **Source info service** at ``/api/source-info`` returns information about th
 
 ## Invocation
 
-The endpoint accepts a GET request with the [[Common API parameters]] (the _url_ parameter is the only required one) and returns a JSON object containing general information about the workbook, together with a list of JSON objects with information about each sheet. 
+The endpoint accepts a GET request with the [[common input options|Common input options]] (the _url_ parameter is the only required one) and returns a JSON object containing general information about the workbook, together with a list of JSON objects with information about each sheet. 
 
 ### Example
 
