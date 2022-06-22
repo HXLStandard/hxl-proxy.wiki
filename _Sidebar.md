@@ -23,7 +23,7 @@
   * [[Validation service]]
 * **Additional API services**
   * [[Process JSON spec]]
-  * [[Excel spreadsheet info service]]
+  * [[Source info service]]
   * [[Hashing service]]
   * [[HXL test service]]
   * [[P-code service]]
