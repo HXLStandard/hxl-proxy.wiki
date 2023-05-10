@@ -27,7 +27,6 @@ Goal | Suggestions
 --- | ---
 Combine input data from multiple reporting organisations. | Create a master template, then use the [[Append datasets filter]] to pull in each organisation's dataset from a location on the web (such as [HDX](https://data.humdata.org) or a Dropbox folder).
 Give partner organisations feedback on their datasets. | Use the [[Validation page]] together with a custom [[HXL schema|HXL schemas]] to create a dashboard for each provider, as long as they keep uploading their data to the same URL (e.g. in a Dropbox folder).
-Publish a link that always has your latest data. | Use the [[Save page]] to create a short link. You can edit the [[recipe|Recipe page]] later, and the link won't change.
 
 ## Data cleaning
 
