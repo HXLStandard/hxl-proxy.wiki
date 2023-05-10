@@ -13,5 +13,3 @@ This page is a permalink, and the contents will update whenever the data source 
 You can copy the CSV or JSON link to get a permanent link to the output data that you can share elsewhere (as a resource on [HDX](https://data.humdata.org), input for an online [D3](https://en.wikipedia.org/wiki/D3.js) visualisation, etc.).
 
 You can use the tabs to go back and edit the [[source|Source page]], [[recipe|Recipe page]], and (if needed) [[tagging|Tagger page]].
-
-You can [[save the recipe|Save page]] as a short link, adding a custom title and description.
