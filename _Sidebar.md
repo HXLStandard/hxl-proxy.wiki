@@ -6,7 +6,6 @@
   * [[Recipe page]]
     * _[[Filters]]_
   * [[View page]]
-  * [[Save page]]
 * **Tutorials**
   * [[Kobo surveys]]
 * **Special topics**
