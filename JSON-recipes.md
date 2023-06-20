@@ -280,15 +280,15 @@ reverse | no | If True, reverse the sort order (defaults to False). | True
 
 ```
 { "filter": "with_columns",
-  "whitelist": "org,sector,adm1+name" }
+  "includes": "org,sector,adm1+name" }
 ```
 
-Corresponds to the [[Cut columns filter]] with the _whitelist_ parameter specified.
+Corresponds to the [[Cut columns filter]] with the _includes_ parameter specified.
 
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "with_columns"
-whitelist | yes | [[Tag patterns]] for the columns to include. | "org,sector,adm1+name"
+includes | yes | [[Tag patterns]] for the columns to include. | "org,sector,adm1+name"
 
 ### With rows filter properties
 
@@ -308,15 +308,15 @@ queries | yes | [[Row queries]] for the rows to include (list or single string).
 
 ```
 { "filter": "without_columns",
-  "blacklist": "contact+email" }
+  "excludes": "contact+email" }
 ```
 
-Corresponds to the [[Cut columns filter]] with the _blacklist_ parameter specified.
+Corresponds to the [[Cut columns filter]] with the _excludes_ parameter specified.
 
 Property | Required | Description | Example
 --- | --- | --- | ---
 filter | yes | The filter type | Always "without_columns"
-blacklist | yes | [[Tag patterns]] for the columns to exclude. | "contact+email"
+excludes | yes | [[Tag patterns]] for the columns to exclude. | "contact+email"
 skip_untagged | no | also remove all columns without HXL hashtags. | True
 
 ### Without rows filter properties
